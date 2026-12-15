@@ -1,0 +1,582 @@
+"""
+Robô de pauta do GameFrame.
+
+Fluxo diário:
+  1. COLETA      – lê os feeds RSS de cada editoria (Brasil, Mundo, Card Games).
+  2. AGRUPAMENTO – junta matérias de fontes diferentes que falam do mesmo assunto.
+  3. CONFERÊNCIA – só segue adiante o assunto confirmado por 2+ fontes
+                   ou publicado por uma fonte marcada como confiável.
+  4. REDAÇÃO     – o Gemini escreve uma matéria NOVA, em PT-BR, na voz do portal,
+                   usando as fontes apenas como base factual (sem copiar texto).
+  5. ORIGINALIDADE – checagem automática de trechos copiados (n-gramas); se o
+                   texto se parecer demais com a fonte, é reescrito ou descartado.
+  6. PUBLICAÇÃO  – grava em site/data/noticias.json (o site lê esse arquivo).
+
+Uso:
+  python robo/coletor.py             # roda tudo (precisa da chave grátis do Gemini: GEMINI_API_KEY)
+  python robo/coletor.py --simular   # só coleta/agrupa/confere e mostra a pauta, sem IA e sem gravar
+"""
+
+from __future__ import annotations
+
+import argparse
+import datetime as dt
+import hashlib
+import html
+import json
+import re
+import os
+import sys
+import time
+import unicodedata
+import urllib.error
+import urllib.parse
+import urllib.request
+from email.utils import parsedate_to_datetime
+from pathlib import Path
+
+import feedparser
+
+RAIZ = Path(__file__).resolve().parent.parent
+ARQ_FONTES = RAIZ / "robo" / "fontes.json"
+ARQ_NOTICIAS = RAIZ / "site" / "data" / "noticias.json"
+
+MODELOS = ["gemini-3.8-flash", "gemini-3.6-flash"]  # grátis no plano Free; o 2º é reserva
+INICIO_MODELO = 0  # sobe para 1 quando o principal falha, e o resto da rodada usa o reserva
+PAUSA_ENTRE_CHAMADAS = 6     # segundos entre pedidos à IA
+MAX_NOTICIAS_GUARDADAS = 400
+JANELA_HORAS = 48
+LIMITE_COPIA = 0.06  # fração máxima de sequências de 6 palavras iguais às da fonte
+
+EDITORIAS = {
+    "brasil": "Brasil – cenário brasileiro de games (lançamentos no BR, estúdios nacionais, preços, eSports BR, eventos como BGS)",
+    "mundo": "Mundo – notícias internacionais da indústria de games",
+    "cards": "Card Games – TCGs e card games digitais (Pokémon TCG, Magic, Yu-Gi-Oh!, One Piece, Lorcana, Hearthstone, Marvel Snap...)",
+}
+
+STOPWORDS = set(
+    "a o os as de da do das dos e em no na nos nas um uma para por com que se ao à é "
+    "the of and to in on for with is at by from an its it this that new".split()
+)
+
+
+# ----------------------------------------------------------------- utilidades
+def limpar_html(texto: str) -> str:
+    texto = re.sub(r"<[^>]+>", " ", texto or "")
+    return re.sub(r"\s+", " ", html.unescape(texto)).strip()
+
+
+def normalizar(texto: str) -> str:
+    texto = unicodedata.normalize("NFKD", texto.lower())
+    texto = "".join(c for c in texto if not unicodedata.combining(c))
+    return re.sub(r"[^a-z0-9 ]+", " ", texto)
+
+
+def tokens(titulo: str) -> set[str]:
+    return {t for t in normalizar(titulo).split() if t not in STOPWORDS and len(t) > 2}
+
+
+def similaridade(a: set[str], b: set[str]) -> float:
+    comuns = len(a & b)
+    if comuns < 3:  # títulos curtos com 1-2 palavras iguais não são o mesmo assunto
+        return 0.0
+    return comuns / len(a | b)
+
+
+def slugify(texto: str) -> str:
+    s = normalizar(texto).strip().replace(" ", "-")
+    s = re.sub(r"-+", "-", s)[:70].strip("-")
+    return s or "noticia"
+
+
+def baixar(url: str) -> bytes:
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; GameFrameBot/1.0)"})
+    with urllib.request.urlopen(req, timeout=20) as r:
+        return r.read()
+
+
+def meta_tag(bruto: str, *nomes: str) -> str:
+    """Valor de uma <meta property|name=...> em qualquer ordem de atributos."""
+    for tag in re.findall(r"(?is)<meta\b[^>]*>", bruto):
+        attrs = {k.lower(): v for k, _, v in re.findall(r'(?is)([\w:-]+)\s*=\s*(["\'])(.*?)\2', tag)}
+        if (attrs.get("property") or attrs.get("name") or "").lower() in nomes and attrs.get("content"):
+            return html.unescape(attrs["content"]).strip()
+    return ""
+
+
+IMAGEM_RUIM = re.compile(r"(logo|favicon|avatar|sprite|placeholder|default|blank|1x1|pixel|\.svg|\.gif)", re.I)
+
+
+def imagem_valida(url: str) -> str:
+    url = html.unescape(url or "").strip()
+    if url.startswith("//"):
+        url = "https:" + url
+    if not url.startswith("https://") or IMAGEM_RUIM.search(url):
+        return ""
+    # miniaturas pequenas (ex.: ?w=300) viram a versão grande, boa para manchete
+    return re.sub(r"([?&](?:w|width)=)([1-5]\d{2})\b", r"\g<1>1200", url)
+
+
+def ler_pagina(url: str) -> tuple[str, str]:
+    """Texto da matéria original (só contexto para a IA) e a imagem de compartilhamento (og:image)."""
+    if not url or "news.google.com" in url:  # links do Google Notícias são redirecionamentos por JavaScript
+        return "", ""
+    try:
+        bruto = baixar(url)[:1_500_000].decode("utf-8", errors="replace")
+    except Exception:
+        return "", ""
+    imagem = imagem_valida(meta_tag(bruto, "og:image", "og:image:secure_url", "twitter:image"))
+    bruto = re.sub(r"(?is)<(script|style|nav|footer|aside|header|form)[^>]*>.*?</\1>", " ", bruto)
+    m = re.search(r"(?is)<article[^>]*>(.*?)</article>", bruto)
+    miolo = m.group(1) if m else bruto
+    pars = [limpar_html(x) for x in re.findall(r"(?is)<p[^>]*>(.*?)</p>", miolo)]
+    texto = " ".join(x for x in pars if len(x) > 60)
+    if len(texto) < 200:
+        d = meta_tag(bruto, "og:description", "description")
+        texto = (texto + " " + d).strip()
+    return texto[:3500], imagem
+
+
+def enriquecer(grupo: list[dict]) -> None:
+    """Completa as fontes que só têm manchete com o texto da matéria original e busca uma imagem."""
+    tem_imagem = any(i.get("imagem") for i in grupo)
+    for i in grupo[:4]:
+        if "texto" in i:
+            continue
+        precisa_texto = len(i["resumo"]) < 600
+        if precisa_texto or not tem_imagem:
+            texto, img = ler_pagina(i["link"])
+            i["texto"] = texto if precisa_texto else ""
+            if img and not i.get("imagem"):
+                i["imagem"] = img
+                tem_imagem = True
+        else:
+            i["texto"] = ""
+
+
+def escolher_imagem(grupo: list[dict]) -> dict | None:
+    """Imagem da manchete: de uma fonte confiável, se houver; sempre com crédito e link."""
+    for i in sorted(grupo, key=lambda x: not x["confiavel"]):
+        if i.get("imagem"):
+            return {"url": i["imagem"], "credito": i["fonte"], "link": i["link"]}
+    return None
+
+
+def imagem_parecida(materia: dict, grupo: list[dict], pool: list[dict]) -> dict | None:
+    """A mesma notícia publicada por outro veículo (de qualquer editoria) que tenha imagem."""
+    alvos = [tokens(materia["titulo"])] + [i["tokens"] for i in grupo[:3]]
+    melhor, nota = None, 0.0
+    for i in pool:
+        n = max(similaridade(i["tokens"], a) for a in alvos)
+        if n > nota:
+            melhor, nota = i, n
+    if melhor and nota >= 0.3:
+        return {"url": melhor["imagem"], "credito": melhor["fonte"], "link": melhor["link"]}
+    return None
+
+
+def imagem_steam(jogo: str) -> dict | None:
+    """Arte oficial de divulgação do jogo na Steam, só se o nome bater com o jogo citado na notícia."""
+    jogo = (jogo or "").strip()
+    if len(jogo) < 3:
+        return None
+    url = "https://store.steampowered.com/api/storesearch/?" + urllib.parse.urlencode({"term": jogo, "l": "english", "cc": "BR"})
+    try:
+        itens = json.loads(baixar(url)).get("items", [])
+    except Exception:
+        return None
+    alvo = normalizar(jogo).split()
+    nomes = [(it, normalizar(it.get("name", "")).split()) for it in itens[:5]]
+    exatos = [it for it, nome in nomes if nome == alvo]
+    # sem nome idêntico, aceita só variação pequena (ex.: "STAR WARS: ..." ou "... Remastered")
+    edicao = {"remastered", "remake", "definitive", "edition", "complete", "goty", "enhanced", "deluxe", "classic", "hd", "tm"}
+    parecidos = [it for it, nome in nomes if nome and set(alvo) <= set(nome) and set(nome) - set(alvo) <= edicao]
+    for it in (exatos or parecidos)[:1]:
+        return {
+            "url": f"https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/{it['id']}/header.jpg",
+            "credito": "Divulgação via Steam",
+            "link": f"https://store.steampowered.com/app/{it['id']}/",
+            "jogo": it.get("name", ""),
+        }
+    return None
+
+
+def imagem_do_rss(e) -> str:
+    for m in list(e.get("media_content", [])) + list(e.get("media_thumbnail", [])):
+        if imagem_valida(m.get("url", "")):
+            return imagem_valida(m["url"])
+    for l in e.get("links", []):
+        if l.get("rel") == "enclosure" and str(l.get("type", "")).startswith("image") and imagem_valida(l.get("href", "")):
+            return imagem_valida(l["href"])
+    html_bruto = " ".join([e.get("summary", "")] + [c.get("value", "") for c in e.get("content", [])])
+    for src in re.findall(r'(?is)<img[^>]+src=["\']([^"\']+)', html_bruto):
+        if imagem_valida(src):
+            return imagem_valida(src)
+    return ""
+
+
+def data_item(entry) -> dt.datetime:
+    for campo in ("published", "updated"):
+        if entry.get(campo):
+            try:
+                d = parsedate_to_datetime(entry[campo])
+                return d if d.tzinfo else d.replace(tzinfo=dt.timezone.utc)
+            except (TypeError, ValueError):
+                pass
+    return dt.datetime.now(dt.timezone.utc)
+
+
+# ------------------------------------------------------------------- 1. coleta
+def coletar(fontes: list[dict]) -> list[dict]:
+    agora = dt.datetime.now(dt.timezone.utc)
+    itens = []
+    for f in fontes:
+        try:
+            feed = feedparser.parse(baixar(f["url"]))
+        except Exception as e:  # feed fora do ar não derruba o robô
+            print(f"   ! falhou {f['nome']}: {e}")
+            continue
+        n = 0
+        for e in feed.entries[:40]:
+            quando = data_item(e)
+            if agora - quando > dt.timedelta(hours=JANELA_HORAS):
+                continue
+            titulo = limpar_html(e.get("title", ""))
+            fonte_real = f["nome"]
+            # Google Notícias põe o veículo no fim do título: "Título - Veículo"
+            if "news.google.com" in f["url"] and " - " in titulo:
+                titulo, fonte_real = titulo.rsplit(" - ", 1)
+            if not titulo:
+                continue
+            itens.append({
+                "titulo": titulo,
+                "resumo": limpar_html(max([e.get("summary", "")] + [c.get("value", "") for c in e.get("content", [])], key=len))[:4000],
+                "link": e.get("link", ""),
+                "imagem": imagem_do_rss(e),
+                "fonte": fonte_real,
+                "confiavel": bool(f.get("confiavel")),
+                "data": quando.isoformat(),
+                "tokens": tokens(titulo),
+            })
+            n += 1
+        print(f"   - {f['nome']}: {n} itens")
+    return itens
+
+
+# ------------------------------------------- 2. agrupamento + 3. conferência
+def agrupar(itens: list[dict]) -> list[list[dict]]:
+    grupos: list[list[dict]] = []
+    for it in sorted(itens, key=lambda x: x["data"], reverse=True):
+        for g in grupos:
+            if max(similaridade(it["tokens"], o["tokens"]) for o in g) >= 0.35:
+                g.append(it)
+                break
+        else:
+            grupos.append([it])
+    return grupos
+
+
+def conferido(grupo: list[dict]) -> bool:
+    fontes_distintas = {normalizar(i["fonte"]) for i in grupo}
+    return len(fontes_distintas) >= 2 or any(i["confiavel"] for i in grupo)
+
+
+def pontuar(grupo: list[dict]) -> float:
+    fontes_distintas = len({normalizar(i["fonte"]) for i in grupo})
+    direta = any("news.google.com" not in i["link"] for i in grupo)  # fonte direta = texto completo e imagem
+    return fontes_distintas * 4 + any(i["confiavel"] for i in grupo) + 1.5 * direta + 0.5 * any(i.get("imagem") for i in grupo)
+
+
+NAO_NOTICIA = re.compile(r"\b(podcast|replay|review|an[aá]lise|unboxing|quiz|hor[oó]scopo|free to watch|watch on|cupom|cupons|sitewide)\b|\d+% off\b", re.I)
+
+
+GAMES = re.compile(
+    r"\b(jogos?|games?|gamers?|gaming|videogames?|video games?|consoles?|playstation|ps[45]|xbox|nintendo|switch ?2?|steam|"
+    r"e-?sports?|cblol|valorant|cs ?2|counter-strike|league of legends|lol|free fire|minecraft|fortnite|roblox|gta|"
+    r"rpg|mmo|dlc|gameplay|trailer|remake|remaster|tcg|card games?|cartas?|decks?|magic|mtg|pok[eé]mon|yu-gi-oh|lorcana|"
+    r"hearthstone|marvel snap|one piece card|riot|ubisoft|capcom|sega|bandai|rockstar|blizzard|activision|bethesda|"
+    r"epic games|square enix|konami|nexon|krafton|pubg|halo|zelda|mario|metroid|bungie|kotor|indie|est[uú]dio)\b", re.I)
+
+
+def e_noticia(grupo: list[dict]) -> bool:
+    """Filtros baratos antes da IA (economizam a cota grátis): precisa ser sobre games e não ser podcast/review."""
+    if any(NAO_NOTICIA.search(i["titulo"]) for i in grupo):
+        return False
+    return any(GAMES.search(i["titulo"] + " " + i["resumo"][:400]) for i in grupo)
+
+
+def ja_publicado(grupo: list[dict], publicadas: list[dict]) -> bool:
+    links = {i["link"] for i in grupo}
+    for p in publicadas:
+        if links & {f["link"] for f in p.get("fontes", [])}:
+            return True
+        alvo = tokens(p.get("titulo_fonte", ""))
+        if any(similaridade(i["tokens"], alvo) >= 0.5 for i in grupo):
+            return True
+    return False
+
+
+def fontes_unicas(grupo: list[dict]) -> list[dict]:
+    """Um link por veículo, preferindo o link direto ao redirecionamento do Google Notícias."""
+    por_nome: dict[str, dict] = {}
+    for i in grupo:
+        k = normalizar(i["fonte"]).strip()
+        atual = por_nome.get(k)
+        if not atual or ("news.google.com" in atual["link"] and "news.google.com" not in i["link"]):
+            por_nome[k] = {"nome": i["fonte"], "link": i["link"]}
+    return list(por_nome.values())[:6]
+
+
+# --------------------------------------------------------- 5. originalidade
+def ngramas(texto: str, n: int = 6) -> set[tuple]:
+    p = normalizar(texto).split()
+    return {tuple(p[i:i + n]) for i in range(len(p) - n + 1)}
+
+
+def taxa_copia(gerado: str, fonte: str) -> float:
+    g = ngramas(gerado)
+    return len(g & ngramas(fonte)) / len(g) if g else 0.0
+
+
+# ---------------------------------------------------------------- 4. redação
+SISTEMA = """Você é redator do GameFrame, portal brasileiro de notícias de games.
+Voz do portal: português do Brasil, direto, bem-humorado na medida, sem clickbait e sem exagero.
+Contextualize para o leitor brasileiro quando fizer sentido (preço em reais, lançamento no Brasil, horário de Brasília, cena nacional).
+
+Regras inegociáveis:
+- Escreva uma matéria ORIGINAL. As fontes são só base factual: nunca copie frases ou parágrafos, nem traduza literalmente. Reestruture, resuma e explique com suas palavras.
+- Use SOMENTE fatos presentes nas fontes. Não invente números, datas, preços, falas ou detalhes. Se algo não estiver claro, não afirme.
+- Se o assunto ainda não foi confirmado oficialmente (vazamento, rumor, "segundo insiders"), deixe isso explícito no texto e marque tipo "rumor".
+- Citações diretas só se estiverem nas fontes, curtas e atribuídas.
+- Se o material for curto, escreva uma NOTA CURTA (2 parágrafos) só com o que está confirmado, sem encher linguiça. Material curto não é motivo para recusar.
+- Marque publicar=false só se o material não for sobre games/card games, for propaganda/oferta patrocinada, não tiver nenhum fato noticioso claro (ex.: podcast, review, guia, lista de ofertas) ou for sobre filme/série sem ligação com games."""
+
+ESQUEMA = {
+    "type": "object",
+    "properties": {
+        "publicar": {"type": "boolean"},
+        "motivo": {"type": "string", "description": "Por que publicar ou não, em uma frase."},
+        "titulo": {"type": "string", "description": "Título próprio, até 90 caracteres."},
+        "linha_fina": {"type": "string", "description": "Subtítulo de uma frase."},
+        "corpo": {"type": "array", "items": {"type": "string"}, "description": "2 a 6 parágrafos."},
+        "tipo": {"type": "string", "enum": ["noticia", "lancamento", "anuncio", "rumor", "esports", "atualizacao", "promocao", "evento"]},
+        "tags": {"type": "array", "items": {"type": "string"}, "description": "Até 5 tags curtas (jogos, plataformas, empresas)."},
+        "jogo": {"type": "string", "description": "Nome oficial, em inglês, do único jogo central da notícia (ex.: 'Grand Theft Auto VI'). Vazio se a notícia não for sobre um jogo específico."},
+    },
+    "required": ["publicar", "motivo", "titulo", "linha_fina", "corpo", "tipo", "tags", "jogo"],
+}
+
+
+class CotaEsgotada(Exception):
+    """A cota grátis do dia acabou: para a rodada sem quebrar nada."""
+
+
+GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/interactions"
+
+
+def chamar_gemini(chave: str, pedido: str) -> dict:
+    """Tenta cada modelo grátis em ordem; se um estiver sobrecarregado ou sem cota, passa para o próximo."""
+    global INICIO_MODELO
+    cota_zerada = INICIO_MODELO
+    for n, modelo in enumerate(MODELOS[INICIO_MODELO:], start=INICIO_MODELO):
+        corpo = {
+            "model": modelo,
+            "system_instruction": SISTEMA,
+            "input": pedido,
+            "response_format": {"type": "text", "mime_type": "application/json", "schema": ESQUEMA},
+            "generation_config": {"thinking_level": "low", "max_output_tokens": 8192},
+        }
+        req = urllib.request.Request(
+            GEMINI_URL,
+            data=json.dumps(corpo).encode(),
+            method="POST",
+            headers={"x-goog-api-key": chave, "Content-Type": "application/json", "Api-Revision": "2026-05-20"},
+        )
+        for tentativa in range(2):
+            try:
+                with urllib.request.urlopen(req, timeout=240) as r:  # o plano grátis pode demorar
+                    return json.loads(r.read())
+            except urllib.error.HTTPError as e:
+                try:
+                    erro = json.loads(e.read()).get("error", {})
+                except (ValueError, AttributeError):
+                    erro = {}
+                codigo = str(erro.get("code") or erro.get("status") or "")
+                if e.code == 429 and codigo in ("quota_exceeded", "RESOURCE_EXHAUSTED"):
+                    cota_zerada += 1
+                    print(f"     ~ cota do dia esgotada no {modelo}")
+                    INICIO_MODELO = max(INICIO_MODELO, min(n + 1, len(MODELOS) - 1))
+                    break
+                if e.code in (429, 500, 503):
+                    if tentativa == 0:
+                        print(f"     ~ {modelo} ocupado ({e.code} {codigo}), tentando de novo em 30s")
+                        time.sleep(30)
+                        continue
+                    print(f"     ~ {modelo} segue ocupado, passando para o modelo reserva")
+                    INICIO_MODELO = max(INICIO_MODELO, min(n + 1, len(MODELOS) - 1))  # resto da rodada vai direto ao reserva
+                    break
+                raise RuntimeError(f"erro da API ({e.code} {codigo}): {erro.get('message', '')[:200]}")
+            except (TimeoutError, urllib.error.URLError) as e:
+                print(f"     ~ {modelo} não respondeu ({e}), passando para o modelo reserva")
+                break
+    if cota_zerada == len(MODELOS):
+        raise CotaEsgotada("todos os modelos grátis atingiram a cota do dia")
+    INICIO_MODELO = 0  # todos ocupados: no próximo pedido volta a tentar o principal, que pode ter se recuperado
+    raise RuntimeError("todos os modelos grátis estão indisponíveis agora")
+
+
+def redigir(chave: str, editoria: str, grupo: list[dict], aviso_extra: str = "") -> dict | None:
+    material = "\n\n".join(
+        f"[Fonte {k + 1}] {i['fonte']} ({i['data'][:10]})\nTítulo: {i['titulo']}\nResumo: {i['resumo'] or '(sem resumo)'}"
+        + (f"\nTrecho da matéria original: {i['texto']}" if i.get("texto") else "")
+        for k, i in enumerate(grupo[:6])
+    )
+    pedido = (
+        f"Editoria: {EDITORIAS[editoria]}\n\nMaterial apurado de {len(grupo)} fonte(s):\n\n{material}\n\n"
+        "Escreva a matéria do GameFrame sobre esse assunto." + (f"\n\nATENÇÃO: {aviso_extra}" if aviso_extra else "")
+    )
+    try:
+        resp = chamar_gemini(chave, pedido)
+    except (RuntimeError, urllib.error.URLError, TimeoutError) as e:
+        print(f"     ! {e}")
+        return None
+    finally:
+        time.sleep(PAUSA_ENTRE_CHAMADAS)  # respeita o limite por minuto do plano grátis
+
+    if resp.get("status") != "completed":
+        print(f"     ! resposta descartada (status {resp.get('status')})")
+        return None
+    saidas = [s for s in resp.get("steps", []) if s.get("type") == "model_output"]
+    texto = "".join(c.get("text", "") for c in (saidas[-1].get("content", []) if saidas else []) if c.get("type") == "text")
+    try:
+        materia = json.loads(texto)
+    except json.JSONDecodeError:
+        print("     ! JSON inválido na resposta")
+        return None
+    materia.setdefault("jogo", "") if isinstance(materia, dict) else None
+    if not isinstance(materia, dict) or any(k not in materia for k in ESQUEMA["required"]):
+        print("     ! resposta sem todos os campos")
+        return None
+    if materia["tipo"] not in ESQUEMA["properties"]["tipo"]["enum"]:
+        materia["tipo"] = "noticia"
+    return materia
+
+
+# ---------------------------------------------------------------- principal
+def main() -> None:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--simular", action="store_true", help="não chama a IA nem grava nada")
+    ap.add_argument("--por-editoria", type=int, default=5, help="máximo de matérias novas por editoria")
+    ap.add_argument("--so", choices=list(EDITORIAS), nargs="+", help="rodar só estas editorias (ex.: --so cards)")
+    args = ap.parse_args()
+
+    fontes = json.loads(ARQ_FONTES.read_text(encoding="utf-8"))
+    publicadas = json.loads(ARQ_NOTICIAS.read_text(encoding="utf-8")) if ARQ_NOTICIAS.exists() else []
+    publicadas = [p for p in publicadas if not p.get("exemplo")]  # conteúdo de demonstração sai na 1ª rodada
+
+    chave = ""
+    if not args.simular:
+        # chave local opcional: arquivo .env na raiz do projeto com GEMINI_API_KEY=... (fica fora do git)
+        env = RAIZ / ".env"
+        if env.exists():
+            for linha in env.read_text(encoding="utf-8-sig").splitlines():
+                if "=" in linha and not linha.lstrip().startswith("#"):
+                    k, v = linha.split("=", 1)
+                    os.environ.setdefault(k.strip(), v.strip().strip('"').strip("'"))
+        chave = os.environ.get("GEMINI_API_KEY", "")
+        if not chave:
+            sys.exit("Falta a chave GEMINI_API_KEY (no arquivo .env ou nos secrets do GitHub).")
+
+    cota_acabou = False
+    novas = []
+    # coleta tudo antes: assim uma notícia sem foto pode usar a de outro veículo, mesmo de outra editoria
+    coletados = {}
+    for editoria in args.so or EDITORIAS:
+        print(f"\n== coletando {editoria.upper()} ==")
+        coletados[editoria] = coletar(fontes.get(editoria, []))
+    pool = [i for itens in coletados.values() for i in itens if i.get("imagem")]
+
+    for editoria in args.so or EDITORIAS:
+        if cota_acabou:
+            break
+        print(f"\n== {editoria.upper()} ==")
+        itens = coletados[editoria]
+        grupos = agrupar(itens)
+        aprovados = [g for g in grupos if conferido(g) and e_noticia(g) and not ja_publicado(g, publicadas + novas)]
+        aprovados.sort(key=pontuar, reverse=True)
+        print(f"   {len(itens)} itens -> {len(grupos)} assuntos -> {len(aprovados)} conferidos e inéditos")
+
+        feitas = tentativas = 0
+        for g in aprovados:
+            # pautas recusadas também gastam cota: no máximo 3 tentativas por vaga
+            if feitas >= args.por_editoria or tentativas >= args.por_editoria * 3:
+                break
+            tentativas += 1
+            fontes_g = sorted({i["fonte"] for i in g})
+            print(f"   * {g[0]['titulo'][:80]}  [{', '.join(fontes_g)}]")
+            if args.simular:
+                feitas += 1
+                continue
+
+            enriquecer(g)
+            texto_fonte = " ".join(i["titulo"] + " " + i["resumo"] + " " + i.get("texto", "") for i in g)
+            try:
+                materia = redigir(chave, editoria, g)
+                if materia and materia["publicar"]:
+                    taxa = taxa_copia(" ".join(materia["corpo"]), texto_fonte)
+                    if taxa > LIMITE_COPIA:
+                        print(f"     ~ parecido demais com a fonte ({taxa:.0%}), reescrevendo")
+                        materia = redigir(chave, editoria, g, "a versão anterior ficou parecida demais com a fonte; reescreva com estrutura e frases totalmente suas.")
+                        if materia and taxa_copia(" ".join(materia["corpo"]), texto_fonte) > LIMITE_COPIA:
+                            print("     x descartada por originalidade insuficiente")
+                            continue
+            except CotaEsgotada as e:
+                print(f"\n   ! cota grátis do dia esgotada ({e}). Salvando o que já foi escrito.")
+                cota_acabou = True
+                break
+            if not materia or not materia["publicar"]:
+                if materia:
+                    print(f"     - não publicada: {materia['motivo']}")
+                continue
+
+            # mesma notícia já publicada (ex.: veio em inglês no Mundo e em português no Brasil)?
+            novo = tokens(materia["titulo"])
+            repetida = next((p["titulo"] for p in publicadas + novas if similaridade(novo, tokens(p["titulo"])) >= 0.4), None)
+            if repetida:
+                print(f"     - repetida, já temos: {repetida[:70]}")
+                continue
+
+            agora = dt.datetime.now(dt.timezone.utc)
+            uid = hashlib.sha1(g[0]["link"].encode()).hexdigest()[:8]
+            novas.append({
+                "id": f"{slugify(materia['titulo'])}-{uid}",
+                "editoria": editoria,
+                "titulo": materia["titulo"],
+                "linha_fina": materia["linha_fina"],
+                "corpo": materia["corpo"],
+                "tipo": materia["tipo"],
+                "tags": materia["tags"][:5],
+                "publicado_em": agora.isoformat(timespec="seconds"),
+                "fontes": fontes_unicas(g),
+                "imagem": escolher_imagem(g) or imagem_parecida(materia, g, pool) or imagem_steam(materia.get("jogo", "")),
+                "titulo_fonte": g[0]["titulo"],
+                "conferida_por": len({normalizar(f).strip() for f in fontes_g}),
+            })
+            feitas += 1
+            print(f"     + publicada: {materia['titulo']}")
+
+    if args.simular:
+        print("\n(simulação: nada foi gravado)")
+        return
+    if not novas:
+        print("\nNenhuma matéria nova hoje.")
+        return
+    todas = (novas + publicadas)[:MAX_NOTICIAS_GUARDADAS]
+    ARQ_NOTICIAS.parent.mkdir(parents=True, exist_ok=True)
+    ARQ_NOTICIAS.write_text(json.dumps(todas, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"\n{len(novas)} matérias novas publicadas. Total no ar: {len(todas)}.")
+
+
+if __name__ == "__main__":
+    sys.stdout.reconfigure(encoding="utf-8")
+    main()

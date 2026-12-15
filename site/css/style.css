@@ -1,0 +1,133 @@
+/* GameFrame – cores e tipografia do guia de marca (kit/marca.css) */
+:root{
+  color-scheme:dark;
+  --azul:#163FE4;
+  --noite:#080F26;
+  --sol:#FFDA39;
+  --gelo:#F6F8FF;
+  --apoio:#B4C1DF;
+  --corpo:#D2DBF4;
+  --painel:#111A3A;
+  --linha:#314064;
+  --rosa:#FF4F6D;
+  --texto:Arial,Helvetica,sans-serif;
+  --acento:var(--sol);   /* cor de destaque da editoria */
+  --faixa:var(--azul);   /* fundo da manchete da editoria */
+  --faixa2:#0F2DB0;
+}
+/* cada editoria com cores próprias */
+body[data-ed=brasil]{--acento:#FFDF00;--faixa:#009C3B;--faixa2:#00702A}
+body[data-ed=mundo]{--acento:#FFC2A6;--faixa:#C2361C;--faixa2:#8D2112}
+body[data-ed=cards]{--acento:#C9B6FF;--faixa:#5427C2;--faixa2:#3A1690}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:90px}
+body{margin:0;background:var(--noite);color:var(--gelo);font:16px/1.55 var(--texto);overflow-x:clip}
+img,svg{max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--texto);font-weight:bold;margin:0}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+a:focus-visible,input:focus-visible,button:focus-visible{outline:3px solid var(--sol);outline-offset:2px}
+
+/* topo */
+.topo{position:sticky;top:0;z-index:10;background:var(--azul)}
+.topo-in{max-width:1240px;margin:0 auto;padding:0 max(5vw,16px);display:flex;flex-wrap:wrap;align-items:center;gap:0 28px;min-height:82px}
+.logo{display:flex;align-items:center;padding:12px 0}
+.logo img{width:222px;height:auto;display:block}
+.abas{display:flex;gap:22px;overflow-x:auto;align-self:stretch}
+.abas a{flex:none;display:flex;align-items:center;min-height:44px;padding-top:4px;border-bottom:4px solid transparent;text-decoration:none;font-weight:bold;font-size:15px;white-space:nowrap}
+.abas a:hover,.abas a.on{color:var(--sol);border-color:currentColor}
+body[data-ed] .abas a.on{color:var(--acento)}
+.busca{margin-left:auto;display:flex;align-items:center;gap:10px;background:#ffffff21;padding:0 16px;border-radius:8px}
+.busca svg{flex:none}
+.busca input{font:16px var(--texto);width:190px;height:44px;border:0;background:none;color:#fff}
+.busca input::placeholder{color:#fff}
+.busca input:focus-visible{outline:none}
+.busca:focus-within{outline:3px solid var(--sol)}
+
+/* rótulo de seção com o pixel da marca */
+.rotulo{display:flex;gap:10px;align-items:center;color:var(--acento);text-transform:uppercase;font:bold 13px monospace;letter-spacing:1.5px;margin:0}
+.rotulo::before{content:"";width:10px;height:10px;background:var(--acento);flex:none}
+.titulo-sec{font-size:27px;letter-spacing:-1px;margin:0 0 22px;display:flex;align-items:center;gap:12px}
+.titulo-sec::before{content:"";width:6px;height:19px;background:var(--acento)}
+
+/* destaque: faixa na cor da editoria, de ponta a ponta */
+.faixa{background:linear-gradient(135deg,var(--faixa),var(--faixa2));border-bottom:6px solid var(--acento)}
+.hero{max-width:1240px;margin:0 auto;padding:46px max(5vw,16px);display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:4%;align-items:center}
+.faixa .meta{color:#fff;opacity:.85}
+.hero .capa{border-radius:12px;overflow:hidden;aspect-ratio:2/1;display:block}
+.hero h1{font-size:clamp(32px,3.55vw,52px);letter-spacing:-.05em;line-height:1.04;margin:22px 0}
+.hero h1 a{text-decoration:none}
+.hero h1 a:hover{text-decoration:underline;text-decoration-color:var(--acento)}
+.hero p{color:#fff;opacity:.92;font-size:18px;margin:0 0 22px;max-width:60ch}
+.meta{font-size:14px;color:var(--apoio)}
+.selo{display:inline-block;font:bold 12px var(--texto);padding:3px 9px;border-radius:4px;background:var(--sol);color:var(--noite);margin-right:8px}
+.selo.rumor{background:var(--rosa);color:#fff}
+
+/* grade */
+.grade-wrap{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:48px}
+.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:34px 26px}
+.card{display:flex;flex-direction:column;gap:10px;text-decoration:none}
+.card .capa{border-radius:10px;overflow:hidden;aspect-ratio:2/1;margin-bottom:6px;transition:transform .2s}
+.card:hover .capa{transform:translateY(-3px)}
+.card h3{font-size:22px;letter-spacing:-.7px;line-height:1.15}
+.card:hover h3{text-decoration:underline;text-decoration-color:var(--acento);text-decoration-thickness:3px}
+.card p{margin:0;color:var(--apoio);font-size:15px}
+.lateral .titulo-sec{font-size:22px}
+.lista{list-style:none;margin:0 0 36px;padding:0}
+.lista li{border-top:1px solid var(--linha)}
+.lista a{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;padding:12px 0;text-decoration:none}
+.lista .num{font:bold 28px/1 var(--texto);color:var(--acento);grid-row:span 2}
+.lista b{line-height:1.35}
+.lista a:hover b{text-decoration:underline}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tags button{font:bold 14px var(--texto);border:1px solid var(--linha);background:var(--painel);color:var(--gelo);border-radius:6px;padding:8px 14px;min-height:40px;cursor:pointer}
+.tags button:hover{border-color:var(--acento);color:var(--acento)}
+.vazio{padding:48px 0;color:var(--apoio);font-size:18px}
+.aviso{font-size:13px;color:var(--apoio);text-align:center;margin:0;padding:10px 16px;background:var(--painel)}
+.carregando{padding:80px 16px;text-align:center;color:var(--apoio)}
+
+/* matéria */
+.materia{max-width:760px;margin:0 auto}
+.materia .capa{border-radius:12px;overflow:hidden;aspect-ratio:21/9;margin:18px 0 30px}
+.materia h1{font-size:clamp(32px,4.4vw,48px);letter-spacing:-.04em;line-height:1.05;margin:16px 0 12px}
+.materia .fina{font-size:20px;color:var(--corpo);margin:0 0 14px;line-height:1.45}
+.materia .texto p{font-size:18px;line-height:1.75;margin:0 0 1.1em;color:var(--corpo)}
+.fontes{margin-top:36px;padding:20px 22px;border-radius:12px;background:var(--painel)}
+.fontes ul{margin:0;padding-left:20px}
+.fontes li{margin:4px 0}
+.fontes a{color:var(--acento)}
+.voltar{display:inline-flex;align-items:center;min-height:44px;font-weight:bold;text-decoration:none;color:var(--acento)}
+
+/* imagem da manchete sobre a capa ilustrada */
+.capa{position:relative;background:var(--painel)}
+.capa svg{display:block}
+.capa img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.credito{position:absolute;right:0;bottom:0;font:13px/1 var(--texto);color:#fff;background:#080F26cc;padding:5px 8px;border-top-left-radius:6px;text-decoration:none}
+a.credito:hover{text-decoration:underline}
+
+/* como fazemos */
+.sobre{max-width:860px;margin:0 auto}
+.sobre h1{font-size:clamp(32px,4.4vw,48px);letter-spacing:-.04em;margin:16px 0 12px}
+.sobre .lead{font-size:20px;color:var(--corpo)}
+.sobre p{color:var(--corpo)}
+.passos{list-style:none;padding:0;margin:28px 0;display:grid;gap:14px;counter-reset:p}
+.passos li{counter-increment:p;display:grid;grid-template-columns:56px 1fr;gap:2px 16px;padding:18px;border-radius:12px;background:var(--painel)}
+.passos li::before{content:counter(p);grid-row:span 2;width:56px;height:56px;border-radius:8px;background:var(--azul);color:var(--sol);font:bold 28px/56px var(--texto);text-align:center}
+.passos b{font-size:20px}
+.passos span{color:var(--apoio)}
+
+/* rodapé */
+.rodape{border-top:1px solid var(--linha);margin-top:48px}
+.rodape-in{max-width:1240px;margin:0 auto;padding:32px max(5vw,16px);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;font-size:14px;color:var(--apoio)}
+.rodape img{width:180px;display:block;margin-bottom:8px}
+
+@media(max-width:1000px){
+  .topo-in{padding-top:12px;gap:8px 22px}
+  .busca{order:2;flex:1 1 100%;margin:0 0 12px}.busca input{width:100%}
+  .hero,.grade-wrap{grid-template-columns:minmax(0,1fr)}
+  .hero{padding-top:26px;padding-bottom:26px}
+}
+@media(max-width:600px){.logo img{width:170px}.abas{gap:16px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}

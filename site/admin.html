@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Painel GameFrame</title>
+<meta name="claude:search" content="Painel administrativo do portal GameFrame. O administrador entra com um token do GitHub e aperta um botão para rodar o robô de notícias, escolhendo quantas matérias por editoria, e acompanha o status das últimas execuções. Tela azul com logo GameFrame e cartão branco central.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+<style>
+:root{--bg:#fff;--ink:var(--noite);--bg2:#EEF1FF;--mute:#4A5280;--azul2:var(--noite)}
+body{background:var(--azul);min-height:100vh}
+.cx{color-scheme:light;--linha:#D9DEF5}
+.adm{max-width:640px;margin:0 auto;padding:32px 16px 64px}
+.adm .logo{margin-bottom:24px;display:inline-block}.adm .logo img{width:222px;display:block}
+.cx{background:var(--bg);color:var(--ink);border-radius:20px;padding:clamp(20px,4vw,32px);box-shadow:0 24px 0 -12px var(--azul2)}
+.cx h1{font-size:32px;letter-spacing:-1px;margin-bottom:6px}
+.cx>p{color:var(--mute);margin:0 0 20px}
+label{display:block;font-weight:600;margin:14px 0 6px}
+input[type=text],input[type=password],select{width:100%;height:48px;font:16px var(--texto);padding:0 14px;border:1px solid var(--linha);border-radius:12px;background:var(--bg2);color:var(--ink)}
+.chk{display:flex;align-items:center;gap:10px;font-weight:400;margin-top:16px}
+.chk input{width:20px;height:20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border:0;border-radius:999px;font:bold 17px var(--texto);cursor:pointer;background:var(--ama);color:var(--azul2);margin-top:20px}
+.btn:disabled{opacity:.55;cursor:wait}
+.btn.sec{background:transparent;color:var(--mute);border:1px solid var(--linha);font:bold 15px var(--texto);min-height:44px}
+.grande{width:100%;min-height:72px;font-size:22px}
+.msg{margin:14px 0 0;padding:12px 14px;border-radius:12px;background:var(--bg2)}
+.msg.erro{background:#ff4f6d22;color:light-dark(#a3102b,#ffb3c0)}
+.msg.ok{background:#1a8a6a22;color:light-dark(#0e5c46,#9be8cf)}
+.hoje{display:flex;align-items:center;gap:12px;padding:14px 16px;border-radius:14px;background:var(--bg2);margin:4px 0 8px;font-weight:600}
+.hoje i{width:14px;height:14px;border-radius:50%;background:#9aa3c7;flex:none}
+.hoje.sim i{background:#1a8a6a}.hoje.nao i{background:var(--ama)}
+.runs{list-style:none;padding:0;margin:8px 0 0}
+.runs li{display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center;padding:12px 0;border-top:1px solid var(--linha)}
+.runs a{font-weight:600;color:light-dark(var(--azul),var(--ama))}
+.st{font:bold 13px var(--texto);padding:3px 10px;border-radius:999px;background:var(--bg2)}
+.st.success{background:#1a8a6a;color:#fff}.st.failure,.st.cancelled{background:var(--rosa);color:#fff}.st.run{background:var(--ama);color:var(--azul2)}
+.topo2{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+h2{font-size:20px;margin:28px 0 4px}
+details{margin-top:18px;color:var(--mute)}
+details ol{padding-left:20px}
+</style>
+</head>
+<body>
+<div class="adm">
+  <a class="logo" href="./"><img src="img/logo.svg" alt="GameFrame, voltar ao site" width="222" height="31"></a>
+
+  <section class="cx" id="v-login">
+    <h1>Painel do admin</h1>
+    <p>Entre com seu token do GitHub para controlar o robô de notícias.</p>
+    <form id="f-login">
+      <label for="repo">Repositório (usuário/repositório)</label>
+      <input id="repo" type="text" placeholder="seu-usuario/gameframe" autocomplete="username" required>
+      <label for="token">Token do GitHub</label>
+      <input id="token" type="password" placeholder="github_pat_…" autocomplete="current-password" required>
+      <label class="chk"><input id="lembrar" type="checkbox" checked> Lembrar neste aparelho</label>
+      <button class="btn" id="b-entrar" type="submit">Entrar</button>
+      <p class="msg erro" id="m-login" hidden></p>
+    </form>
+    <details>
+      <summary>Como criar o token (uma vez só)</summary>
+      <ol>
+        <li>No GitHub: foto do perfil → Settings → Developer settings → Personal access tokens → <b>Fine-grained tokens</b> → Generate new token.</li>
+        <li>Repository access: <b>Only select repositories</b> → escolha só o repositório do GameFrame.</li>
+        <li>Permissions → Repository permissions → <b>Actions: Read and write</b>. Não precisa de mais nada.</li>
+        <li>Gere, copie e cole aqui. Guarde num gerenciador de senhas: ele é a sua senha de admin.</li>
+      </ol>
+    </details>
+  </section>
+
+  <section class="cx" id="v-painel" hidden>
+    <div class="topo2"><h1>Robô de notícias</h1><button class="btn sec" id="b-sair" type="button">Sair</button></div>
+    <p id="p-repo"></p>
+    <div class="hoje" id="hoje"><i></i><span>Verificando a rodada de hoje…</span></div>
+    <label for="qtd">Matérias novas por editoria</label>
+    <select id="qtd"><option value="3">3 (econômico)</option><option value="5" selected>5 (padrão)</option><option value="8">8 (dia cheio)</option></select>
+    <button class="btn grande" id="b-rodar" type="button">Rodar o robô agora</button>
+    <p class="msg" id="m-painel" hidden></p>
+    <h2>Últimas execuções</h2>
+    <ul class="runs" id="runs"><li>Carregando…</li></ul>
+  </section>
+</div>
+
+<script>
+{
+const WF = 'publicar.yml', CHAVE = 'gameframe-admin';
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+let sessao = null, timer = null;
+
+function gh(caminho, opt = {}) {
+  return fetch(`https://api.github.com/repos/${sessao.repo}${caminho}`, {
+    ...opt,
+    headers: { Authorization: `Bearer ${sessao.token}`, Accept: 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28', ...(opt.headers || {}) },
+  });
+}
+function aviso(el, txt, tipo) { el.textContent = txt; el.className = `msg ${tipo || ''}`; el.hidden = !txt; }
+const hojeLocal = () => new Date().toLocaleDateString('sv-SE');
+const STATUS = { queued: 'Na fila', in_progress: 'Rodando', waiting: 'Aguardando', pending: 'Aguardando', success: 'Concluído', failure: 'Falhou', cancelled: 'Cancelado', skipped: 'Pulado' };
+
+async function entrar(s, salvar) {
+  sessao = s;
+  const r = await gh('');
+  if (r.status === 401) throw new Error('Token inválido ou expirado.');
+  if (r.status === 404) throw new Error('Repositório não encontrado, ou o token não tem acesso a ele.');
+  if (!r.ok) throw new Error(`O GitHub respondeu ${r.status}. Tente de novo.`);
+  const w = await gh(`/actions/workflows/${WF}`);
+  if (!w.ok) throw new Error('Não achei o workflow do robô nesse repositório (publicar.yml), ou o token não tem a permissão Actions.');
+  try { salvar ? localStorage.setItem(CHAVE, JSON.stringify(s)) : localStorage.removeItem(CHAVE); } catch (e) {}
+  $('v-login').hidden = true; $('v-painel').hidden = false;
+  $('p-repo').textContent = `Conectado a ${s.repo}`;
+  carregarRuns();
+}
+
+async function carregarRuns() {
+  clearTimeout(timer);
+  try {
+    const r = await gh(`/actions/workflows/${WF}/runs?per_page=8`);
+    if (!r.ok) throw new Error();
+    const { workflow_runs: runs = [] } = await r.json();
+    const robo = runs.filter(x => x.event !== 'push');
+    const rodando = robo.some(x => x.status !== 'completed');
+    const okHoje = robo.some(x => x.conclusion === 'success' && new Date(x.created_at).toLocaleDateString('sv-SE') === hojeLocal());
+    const h = $('hoje');
+    h.className = `hoje ${rodando ? '' : okHoje ? 'sim' : 'nao'}`;
+    h.lastElementChild.textContent = rodando ? 'O robô está trabalhando agora…' : okHoje ? 'As notícias de hoje já foram publicadas.' : 'O robô ainda não rodou com sucesso hoje.';
+    $('b-rodar').disabled = rodando;
+    $('runs').innerHTML = robo.map(x => {
+      const st = x.status === 'completed' ? x.conclusion : x.status;
+      const cls = x.status === 'completed' ? x.conclusion : 'run';
+      const quando = new Date(x.created_at).toLocaleString('pt-BR', { dateStyle: 'short', timeStyle: 'short' });
+      const origem = x.event === 'schedule' ? 'automática' : 'manual';
+      return `<li><span class="st ${esc(cls)}">${esc(STATUS[st] || st)}</span><span>${esc(quando)} · ${origem}</span><a href="${esc(x.html_url)}" target="_blank" rel="noopener">Ver log</a></li>`;
+    }).join('') || '<li>Nenhuma execução ainda.</li>';
+    if (rodando) timer = setTimeout(carregarRuns, 10000);
+  } catch (e) {
+    $('runs').innerHTML = '<li>Não consegui carregar as execuções.</li>';
+  }
+}
+
+$('f-login').addEventListener('submit', async e => {
+  e.preventDefault();
+  const s = { repo: $('repo').value.trim().replace(/^https:\/\/github\.com\//, '').replace(/\/$/, ''), token: $('token').value.trim() };
+  if (!/^[\w.-]+\/[\w.-]+$/.test(s.repo)) return aviso($('m-login'), 'Use o formato usuario/repositorio.', 'erro');
+  $('b-entrar').disabled = true; aviso($('m-login'), '');
+  try { await entrar(s, $('lembrar').checked); }
+  catch (err) { sessao = null; aviso($('m-login'), err.message || 'Sem conexão com o GitHub.', 'erro'); }
+  $('b-entrar').disabled = false;
+});
+
+$('b-rodar').addEventListener('click', async () => {
+  const b = $('b-rodar'); b.disabled = true;
+  aviso($('m-painel'), 'Enviando a ordem para o robô…');
+  try {
+    const r = await gh(`/actions/workflows/${WF}/dispatches`, { method: 'POST', body: JSON.stringify({ ref: 'main', inputs: { por_editoria: $('qtd').value } }) });
+    if (r.status === 204) {
+      aviso($('m-painel'), 'Pronto! O robô começou. Leva uns 5 a 15 minutos para as matérias aparecerem no site.', 'ok');
+      setTimeout(carregarRuns, 4000);
+    } else if (r.status === 403) {
+      throw new Error('O token não tem permissão "Actions: Read and write".');
+    } else throw new Error(`O GitHub respondeu ${r.status}.`);
+  } catch (err) { aviso($('m-painel'), err.message || 'Sem conexão com o GitHub.', 'erro'); b.disabled = false; }
+});
+
+$('b-sair').addEventListener('click', () => {
+  try { localStorage.removeItem(CHAVE); } catch (e) {}
+  sessao = null; clearTimeout(timer);
+  $('token').value = ''; $('v-painel').hidden = true; $('v-login').hidden = false;
+});
+
+let salvo = null;
+try { salvo = JSON.parse(localStorage.getItem(CHAVE)); } catch (e) {}
+if (salvo?.repo && salvo?.token) {
+  $('repo').value = salvo.repo;
+  entrar(salvo, true).catch(err => { aviso($('m-login'), err.message, 'erro'); });
+}
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,124 @@
+{
+  "_comentario": "Fontes RSS por editoria. 'confiavel': true = fonte consolidada; uma notícia só de fonte não-confiável precisa ser confirmada por uma 2ª fonte. Feeds que falharem são apenas ignorados no dia.",
+  "brasil": [
+    {
+      "nome": "Google Notícias (games BR)",
+      "url": "https://news.google.com/rss/search?q=games+OR+videogame+OR+%22jogo+brasileiro%22+when:1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "confiavel": false
+    },
+    {
+      "nome": "Google Notícias (eSports BR)",
+      "url": "https://news.google.com/rss/search?q=esports+brasil+OR+CBLOL+OR+%22Valorant+Brasil%22+OR+%22CS2+brasileiro%22+when:1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "confiavel": false
+    },
+    {
+      "nome": "IGN Brasil",
+      "url": "https://br.ign.com/feed.xml",
+      "confiavel": true
+    },
+    {
+      "nome": "TecMundo",
+      "url": "https://rss.tecmundo.com.br/feed",
+      "confiavel": true
+    },
+    {
+      "nome": "Adrenaline",
+      "url": "https://adrenaline.com.br/feed/",
+      "confiavel": true
+    },
+    {
+      "nome": "GameBlast",
+      "url": "https://www.gameblast.com.br/feeds/posts/default?alt=rss",
+      "confiavel": true
+    },
+    {
+      "nome": "Nintendo Blast",
+      "url": "https://www.nintendoblast.com.br/feeds/posts/default?alt=rss",
+      "confiavel": true
+    },
+    {
+      "nome": "Mais Esports",
+      "url": "https://maisesports.com.br/feed/",
+      "confiavel": true
+    },
+    {
+      "nome": "GameHall",
+      "url": "https://gamehall.com.br/feed/",
+      "confiavel": false
+    },
+    {
+      "nome": "Critical Hits",
+      "url": "https://criticalhits.com.br/feed/",
+      "confiavel": false
+    },
+    {
+      "nome": "GameVicio",
+      "url": "https://www.gamevicio.com/rss/noticias.xml",
+      "confiavel": false
+    }
+  ],
+  "mundo": [
+    {
+      "nome": "GameSpot",
+      "url": "https://www.gamespot.com/feeds/game-news",
+      "confiavel": true
+    },
+    {
+      "nome": "Eurogamer",
+      "url": "https://www.eurogamer.net/feed",
+      "confiavel": true
+    },
+    {
+      "nome": "PC Gamer",
+      "url": "https://www.pcgamer.com/rss/",
+      "confiavel": true
+    },
+    {
+      "nome": "Polygon",
+      "url": "https://www.polygon.com/rss/index.xml",
+      "confiavel": true
+    },
+    {
+      "nome": "Google News (games)",
+      "url": "https://news.google.com/rss/search?q=video+games+news+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "confiavel": false
+    }
+  ],
+  "cards": [
+    {
+      "nome": "Google Notícias (card games BR)",
+      "url": "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+TCG%22+OR+%22Magic:+The+Gathering%22+OR+%22Yu-Gi-Oh%22+OR+%22card+game%22+when:2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "confiavel": false
+    },
+    {
+      "nome": "Google News (TCG)",
+      "url": "https://news.google.com/rss/search?q=%22Pokemon+TCG%22+OR+%22Magic+The+Gathering%22+OR+%22Yu-Gi-Oh%22+OR+%22One+Piece+Card+Game%22+OR+%22Lorcana%22+when:2d&hl=en-US&gl=US&ceid=US:en",
+      "confiavel": false
+    },
+    {
+      "nome": "PokeBeach",
+      "url": "https://www.pokebeach.com/feed",
+      "confiavel": true
+    },
+    {
+      "nome": "MTGGoldfish",
+      "url": "https://www.mtggoldfish.com/feed",
+      "confiavel": true
+    },
+    {
+      "nome": "YGOrganization",
+      "url": "https://ygorganization.com/feed/",
+      "confiavel": true
+    },
+    {
+      "nome": "Star City Games",
+      "url": "https://articles.starcitygames.com/feed/",
+      "confiavel": true
+    },
+    {
+      "nome": "Card Kingdom Blog",
+      "url": "https://blog.cardkingdom.com/feed/",
+      "confiavel": true
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+name: Robô de notícias + publicação
+
+on:
+  schedule:
+    - cron: "0 10 * * *"   # todo dia às 07:00 (Brasília)
+    # - cron: "0 20 * * *" # descomente para uma 2ª rodada às 17:00 (dobra o custo da IA)
+  workflow_dispatch:        # disparado pelo painel admin (site/admin.html) ou pelo botão "Run workflow"
+    inputs:
+      por_editoria:
+        description: "Matérias novas por editoria"
+        type: choice
+        options: ["3", "5", "8"]
+        default: "5"
+  push:
+    branches: [main]
+    paths: ["site/**"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: publicar
+  cancel-in-progress: false
+
+jobs:
+  robo:
+    if: github.event_name != 'push'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r robo/requirements.txt
+      - name: Coletar, conferir e redigir
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          POR_EDITORIA: ${{ inputs.por_editoria || '5' }}
+        run: python robo/coletor.py --por-editoria "$POR_EDITORIA"
+      - name: Salvar notícias no repositório
+        run: |
+          git config user.name "gameframe-bot"
+          git config user.email "gameframe-bot@users.noreply.github.com"
+          git add site/data/noticias.json
+          git diff --cached --quiet || git commit -m "Notícias do dia $(date -u +%F)"
+          git push
+
+  deploy:
+    needs: robo
+    if: always() && (needs.robo.result == 'success' || needs.robo.result == 'skipped')
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deployment
+        uses: actions/deploy-pages@v4
