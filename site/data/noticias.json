@@ -1,5 +1,47 @@
 [
  {
+  "id": "until-dawn-2-rodara-a-30-fps-sem-modos-de-desempenho-no-ps5-e-ps5-pro-d0e07daa",
+  "editoria": "brasil",
+  "titulo": "Until Dawn 2 rodará a 30 fps sem modos de desempenho no PS5 e PS5 Pro",
+  "linha_fina": "Sequência de terror não terá opção de 60 quadros por segundo, mas promete melhorias visuais no console aprimorado.",
+  "corpo": [
+   "A Sony atualizou a página oficial de Until Dawn 2 e confirmou detalhes técnicos importantes sobre o aguardado jogo de terror da Firesprite. O título terá como meta fixa 30 quadros por segundo em todas as versões do console, operando nessa taxa tanto no PlayStation 5 padrão quanto no PS5 Pro, sem oferecer qualquer seletor de modos gráficos para priorizar desempenho.",
+   "Mesmo sem a sonhada opção de 60 fps, quem jogar no PS5 Pro contará com vantagens visuais exclusivas. O console mais potente utilizará a tecnologia de reconstrução de imagem PSSR (PlayStation Spectral Super Resolution) e terá recursos avançados de traçado de raios (Ray Tracing) aplicados à iluminação e reflexos dos cenários.",
+   "Para o público brasileiro, a pré-venda digital já foi aberta com preços definidos na PlayStation Store: R$ 284,90 na edição padrão e R$ 339,90 na versão Digital Deluxe, que traz itens cosméticos e uma galeria de dioramas. Além disso, o título contará com localização completa, incluindo textos e dublagem em português do Brasil, sendo necessário baixar o pacote de áudio correspondente pela internet.",
+   "Until Dawn 2 será exclusivo para a atual geração, sem versão para PS4, exigindo cerca de 66 GB de espaço livre no SSD para instalação. Com um elenco inédito explorando um resort isolado em uma ilha e o retorno do Dr. Hill, o game tem estreia marcada para 28 de janeiro de 2027."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "Until Dawn 2",
+   "PlayStation 5",
+   "PS5 Pro",
+   "Sony",
+   "Terror"
+  ],
+  "publicado_em": "2026-12-15T22:33:26+00:00",
+  "fontes": [
+   {
+    "nome": "IGN Brasil",
+    "link": "https://br.ign.com/until-dawn-2/158549/until-dawn-2-nao-possui-opcoes-graficas-e-roda-a-30-fps-no-ps5-padrao-e-pro"
+   },
+   {
+    "nome": "GameHall",
+    "link": "https://gamehall.com.br/until-dawn-2-30-fps-ps5-pro/"
+   },
+   {
+    "nome": "GameBlast",
+    "link": "https://www.gameblast.com.br/2026/12/until-dawn-2-rodara-a-apenas-30-fps-no-ps5-e-ps5-pro-sem-modos-graficos.html"
+   }
+  ],
+  "imagem": {
+   "url": "https://sm.ign.com/ign_br/news/u/until-dawn/until-dawn-2-doesnt-have-graphics-options-runs-at-30fps-on-b_2h2c.png",
+   "credito": "IGN Brasil",
+   "link": "https://br.ign.com/until-dawn-2/158549/until-dawn-2-nao-possui-opcoes-graficas-e-roda-a-30-fps-no-ps5-padrao-e-pro"
+  },
+  "titulo_fonte": "Until Dawn 2 não possui opções gráficas e roda a 30 fps no PS5 padrão e Pro",
+  "conferida_por": 3
+ },
+ {
   "id": "doutor-destino-e-garota-esquilo-chegam-ao-magic-the-gathering-em-novo-3111206a",
   "editoria": "cards",
   "titulo": "Doutor Destino e Garota-Esquilo chegam ao Magic: The Gathering em novo Secret Lair",
