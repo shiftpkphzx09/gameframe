@@ -110,7 +110,12 @@
   ],
   "titulo_fonte": "AI agents can be distracted with video games, study finds",
   "conferida_por": 2,
-  "imagem": null
+  "imagem": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Artificial_Intelligence_%26_AI_%26_Machine_Learning_-_30212411048.jpg/1280px-Artificial_Intelligence_%26_AI_%26_Machine_Learning_-_30212411048.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credito": "https://www.vpnsrus.com/ / CC BY 2.0, via Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Artificial_Intelligence_%26_AI_%26_Machine_Learning_-_30212411048.jpg",
+   "tema": "Inteligência artificial"
+  }
  },
  {
   "id": "nintendo-direct-de-metroid-ravenous-e-confirmado-para-7-de-janeiro-8bc662d2",
@@ -328,7 +333,12 @@
   ],
   "titulo_fonte": "Warner Bros. Games e Digital Favela levam experiência gamer a Paraisópolis",
   "conferida_por": 3,
-  "imagem": null
+  "imagem": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Cidade_de_Parais%C3%B3polis_com_o_Machad%C3%A3o_ao_fundo.jpg/1280px-Cidade_de_Parais%C3%B3polis_com_o_Machad%C3%A3o_ao_fundo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credito": "aisfer / CC BY-SA 4.0, via Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Cidade_de_Parais%C3%B3polis_com_o_Machad%C3%A3o_ao_fundo.jpg",
+   "tema": "Paraisópolis"
+  }
  },
  {
   "id": "magic-the-gathering-desbane-duas-cartas-poderosas-no-formato-commander-7a31d14e",

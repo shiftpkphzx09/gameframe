@@ -17,6 +17,7 @@
 <link rel="apple-touch-icon" href="img/favicon-180.png">
 <link rel="alternate" type="application/json" href="data/noticias.json">
 <link rel="stylesheet" href="css/style.css">
+<script src="js/capas.js"></script>
 </head>
 <body>
 <header class="topo">
@@ -47,17 +48,23 @@
       <li><b>Redação própria</b><span>A matéria é escrita do zero, em português, na voz do GameFrame. Rumores são marcados como rumores.</span></li>
       <li><b>Checagem de originalidade</b><span>Um teste automático compara nosso texto com o das fontes; se parecer demais, a matéria é reescrita ou descartada.</span></li>
     </ol>
-    <p>Toda matéria traz no rodapé os links para as fontes originais. Achou um erro? Escreva para <a href="mailto:contato@gameframe.com.br">contato@gameframe.com.br</a> e corrigimos rápido.</p>
+    <p>Leia também nossa <a href="privacidade.html">política de privacidade</a>. Toda matéria traz no rodapé os links para as fontes originais. Achou um erro? Escreva para <a href="mailto:contato@gameframe.com.br">contato@gameframe.com.br</a> e corrigimos rápido.</p>
   </div>
 </section>
 
 <footer class="rodape">
   <div class="rodape-in">
     <div><img src="img/logo.svg" alt="GameFrame" width="180" height="25">Games no Brasil, no mundo e na mesa de cartas.</div>
-    <div>Matérias geradas e conferidas automaticamente, com links para as fontes. <a href="#sobre">Saiba como</a>.</div>
+    <div class="rodape-links"><a href="#sobre">Como fazemos</a><a href="privacidade.html">Privacidade</a><button type="button" class="link-btn" data-cookies>Preferências de cookies</button><a href="mailto:contato@gameframe.com.br">contato@gameframe.com.br</a></div>
   </div>
 </footer>
 
+<div class="cookies" id="cookies" hidden>
+  <p>Usamos cookies de publicidade só se você permitir. Eles ajudam a manter o GameFrame gratuito. <a href="privacidade.html">Saiba mais</a></p>
+  <div><button type="button" class="btn-sec" id="ck-recusar">Recusar</button><button type="button" class="btn" id="ck-aceitar">Aceitar</button></div>
+</div>
+
+<script src="js/anuncios.js"></script>
 <script src="js/app.js"></script>
 </body>
 </html>

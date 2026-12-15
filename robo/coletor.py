@@ -201,6 +201,53 @@ def imagem_steam(jogo: str) -> dict | None:
     return None
 
 
+def api_json(url: str) -> dict:
+    req = urllib.request.Request(url, headers={"User-Agent": "GameFrameBot/1.0 (https://gameframe.com.br)"})
+    with urllib.request.urlopen(req, timeout=20) as r:
+        return json.loads(r.read())
+
+
+def imagem_wikipedia(termos: list[str]) -> dict | None:
+    """Imagem de licença livre (Wikimedia Commons) da página da Wikipédia em português sobre o tema.
+    A pt.wikipedia só aceita imagens livres; o crédito traz autor e licença, como a licença exige."""
+    for termo in [t for t in termos if t and len(t) >= 3][:5]:
+        alvo = normalizar(termo).split()
+        try:
+            hits = api_json("https://pt.wikipedia.org/w/api.php?" + urllib.parse.urlencode(
+                {"action": "query", "list": "search", "srsearch": termo, "srlimit": 3, "format": "json"}))["query"]["search"]
+        except Exception:
+            continue
+        # só a página certa: título igual ao tema (ignorando acentos e pontuação) ou com uma palavra a mais
+        titulo = next((h["title"] for h in hits if set(alvo) <= set(normalizar(h["title"]).split())
+                       and len(normalizar(h["title"]).split()) - len(alvo) <= 1), None)
+        if not titulo:
+            continue
+        try:
+            resumo = api_json("https://pt.wikipedia.org/api/rest_v1/page/summary/" + urllib.parse.quote(titulo.replace(" ", "_")))
+            original = (resumo.get("originalimage") or {}).get("source", "")
+            if not original:
+                continue
+            arquivo = urllib.parse.unquote(original.split("?")[0].rsplit("/", 1)[-1])
+            paginas = api_json("https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode(
+                {"action": "query", "titles": f"File:{arquivo}", "prop": "imageinfo",
+                 "iiprop": "url|extmetadata", "iiurlwidth": 1200, "format": "json"}))["query"]["pages"]
+        except Exception:
+            continue
+        info = next(iter(paginas.values())).get("imageinfo", [{}])[0]
+        meta = info.get("extmetadata", {})
+        licenca = meta.get("LicenseShortName", {}).get("value", "")
+        if not licenca or not info.get("thumburl"):
+            continue  # sem licença clara (ou não está no Commons): não usa
+        autor = limpar_html(meta.get("Artist", {}).get("value", "")) or "autor desconhecido"
+        return {
+            "url": info["thumburl"],
+            "credito": f"{autor[:40]} / {licenca}, via Wikimedia Commons",
+            "link": info.get("descriptionurl", ""),
+            "tema": titulo,
+        }
+    return None
+
+
 def imagem_do_rss(e) -> str:
     for m in list(e.get("media_content", [])) + list(e.get("media_thumbnail", [])):
         if imagem_valida(m.get("url", "")):
@@ -255,6 +302,7 @@ def coletar(fontes: list[dict]) -> list[dict]:
                 "imagem": imagem_do_rss(e),
                 "fonte": fonte_real,
                 "confiavel": bool(f.get("confiavel")),
+                "br": bool(f.get("br")),
                 "data": quando.isoformat(),
                 "tokens": tokens(titulo),
             })
@@ -284,10 +332,14 @@ def conferido(grupo: list[dict]) -> bool:
 def pontuar(grupo: list[dict]) -> float:
     fontes_distintas = len({normalizar(i["fonte"]) for i in grupo})
     direta = any("news.google.com" not in i["link"] for i in grupo)  # fonte direta = texto completo e imagem
-    return fontes_distintas * 4 + any(i["confiavel"] for i in grupo) + 1.5 * direta + 0.5 * any(i.get("imagem") for i in grupo)
+    brasil = any(i.get("br") for i in grupo)  # foco do portal: cena brasileira na frente
+    return (fontes_distintas * 4 + any(i["confiavel"] for i in grupo) + 1.5 * direta
+            + 0.5 * any(i.get("imagem") for i in grupo) + 3 * brasil)
 
 
-NAO_NOTICIA = re.compile(r"\b(podcast|replay|review|an[aá]lise|unboxing|quiz|hor[oó]scopo|free to watch|watch on|cupom|cupons|sitewide)\b|\d+% off\b", re.I)
+NAO_NOTICIA = re.compile(
+    r"\b(podcast|replay|review|an[aá]lise|unboxing|quiz|hor[oó]scopo|free to watch|watch on|cupom|cupons|sitewide|how to|ranked|tier list|guide|guia|"
+    r"como (fazer|conseguir|obter|desbloquear|encontrar)|the \d+ best|os \d+ melhores|walkthrough|detonado|decks de|artigos e not[ií]cias de|faqs?|value report|deck (magic|pok[eé]mon|yu-gi-oh|one piece|lorcana))\b|\d+% off\b", re.I)
 
 
 GAMES = re.compile(
@@ -298,11 +350,21 @@ GAMES = re.compile(
     r"epic games|square enix|konami|nexon|krafton|pubg|halo|zelda|mario|metroid|bungie|kotor|indie|est[uú]dio)\b", re.I)
 
 
-def e_noticia(grupo: list[dict]) -> bool:
-    """Filtros baratos antes da IA (economizam a cota grátis): precisa ser sobre games e não ser podcast/review."""
+CARDS = re.compile(
+    r"\b(tcg|ccg|card games?|jogo de cartas|cartas?|magic|mtg|pok[eé]mon (tcg|estampas)|yu-gi-oh|lorcana|one piece card|"
+    r"hearthstone|marvel snap|flesh and blood|digimon card|star wars unlimited|secret lair|commander|booster|decks?|"
+    r"banlist|banned|unbanned|pioneer|modern|standard|pauper|draft|pr[eé]-?release|expans[aã]o|set|"
+    r"liga ?(magic|pokemon|pok[eé]mon|yugioh|onepiece|lorcana)|ligafest|circuito|torneio|campeonato|campe[aãoõ]e?s?|regional|nacional)\b", re.I)
+
+
+def e_noticia(grupo: list[dict], editoria: str = "") -> bool:
+    """Filtros baratos antes da IA (economizam a cota grátis): precisa ser sobre o tema e não ser podcast/review."""
     if any(NAO_NOTICIA.search(i["titulo"]) for i in grupo):
         return False
-    return any(GAMES.search(i["titulo"] + " " + i["resumo"][:400]) for i in grupo)
+    if all(len(i["titulo"].split()) < 4 for i in grupo):  # nome de carta ou de deck solto não é manchete
+        return False
+    tema = CARDS if editoria == "cards" else GAMES
+    return any(tema.search(i["titulo"] + " " + i["resumo"][:400]) for i in grupo)
 
 
 def ja_publicado(grupo: list[dict], publicadas: list[dict]) -> bool:
@@ -502,7 +564,7 @@ def main() -> None:
         print(f"\n== {editoria.upper()} ==")
         itens = coletados[editoria]
         grupos = agrupar(itens)
-        aprovados = [g for g in grupos if conferido(g) and e_noticia(g) and not ja_publicado(g, publicadas + novas)]
+        aprovados = [g for g in grupos if conferido(g) and e_noticia(g, editoria) and not ja_publicado(g, publicadas + novas)]
         aprovados.sort(key=pontuar, reverse=True)
         print(f"   {len(itens)} itens -> {len(grupos)} assuntos -> {len(aprovados)} conferidos e inéditos")
 
@@ -558,7 +620,8 @@ def main() -> None:
                 "tags": materia["tags"][:5],
                 "publicado_em": agora.isoformat(timespec="seconds"),
                 "fontes": fontes_unicas(g),
-                "imagem": escolher_imagem(g) or imagem_parecida(materia, g, pool) or imagem_steam(materia.get("jogo", "")),
+                "imagem": (escolher_imagem(g) or imagem_parecida(materia, g, pool)
+                           or imagem_steam(materia.get("jogo", "")) or imagem_wikipedia([materia.get("jogo", "")] + materia["tags"])),
                 "titulo_fonte": g[0]["titulo"],
                 "conferida_por": len({normalizar(f).strip() for f in fontes_g}),
             })

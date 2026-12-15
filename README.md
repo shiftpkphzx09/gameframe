@@ -110,6 +110,20 @@ Registre no Registro.br (~R$ 40/ano). Se quiser proteger o nome, registre també
 - Cadastre o site no **Google Search Console** e no **Google Notícias (Publisher Center)** para aparecer nas buscas.
 - Quiser monetizar? Google AdSense só aprova com domínio próprio e algumas semanas de conteúdo.
 
+## Anúncios e privacidade
+
+O site já vem com:
+- **Política de privacidade** (`site/privacidade.html`), escrita para a LGPD e com o texto que o AdSense exige sobre cookies do Google.
+- **Aviso de cookies**, com "Aceitar" e "Recusar". O script de anúncios do Google **só carrega se o leitor aceitar**. O link "Preferências de cookies" no rodapé reabre o aviso.
+- **Três espaços de anúncio:** faixa abaixo da manchete, retângulo na coluna lateral e um bloco no meio de cada matéria. Enquanto o AdSense não estiver ativo, eles mostram **"Anuncie no GameFrame"** com o seu e-mail, o que já serve para vender patrocínio direto a lojas, eventos e times.
+
+### Ativando o Google AdSense
+1. Espere ter algumas semanas de conteúdo no ar. Revise algumas matérias à mão: isso ajuda muito na aprovação.
+2. Cadastre-se em https://adsense.google.com com o site `gameframe.com.br`.
+3. Para a verificação, o AdSense oferece o **ads.txt**. Crie o arquivo `site/ads.txt` com a linha que ele mostrar (algo como `google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0`) e faça commit.
+4. Depois de aprovado, crie 3 blocos de anúncio (Anúncios → Por bloco de anúncios → Display) e preencha `CLIENTE` e `SLOTS` no início de `site/js/anuncios.js`.
+5. Faça commit. Os espaços passam a mostrar anúncios para quem aceitou os cookies.
+
 ## Cuidados editoriais e legais
 
 - O robô **não copia texto**: escreve matéria própria e sempre credita e linka as fontes.

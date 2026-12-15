@@ -1,124 +1,219 @@
 {
-  "_comentario": "Fontes RSS por editoria. 'confiavel': true = fonte consolidada; uma notícia só de fonte não-confiável precisa ser confirmada por uma 2ª fonte. Feeds que falharem são apenas ignorados no dia.",
+  "_comentario": "Fontes RSS por editoria. 'confiavel': true = fonte consolidada; uma notícia só de fonte não-confiável precisa ser confirmada por uma 2ª fonte. Feeds que falharem são apenas ignorados no dia. Os sites da Liga (LigaMagic, LigaPokemon etc.) bloqueiam robôs, então as matérias deles chegam pela busca do Google Notícias, sem acessar os sites.",
   "brasil": [
     {
       "nome": "Google Notícias (games BR)",
       "url": "https://news.google.com/rss/search?q=games+OR+videogame+OR+%22jogo+brasileiro%22+when:1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "confiavel": false
+      "confiavel": false,
+      "br": true
     },
     {
       "nome": "Google Notícias (eSports BR)",
       "url": "https://news.google.com/rss/search?q=esports+brasil+OR+CBLOL+OR+%22Valorant+Brasil%22+OR+%22CS2+brasileiro%22+when:1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "confiavel": false
+      "confiavel": false,
+      "br": true
     },
     {
       "nome": "IGN Brasil",
       "url": "https://br.ign.com/feed.xml",
-      "confiavel": true
+      "confiavel": true,
+      "br": true
     },
     {
       "nome": "TecMundo",
       "url": "https://rss.tecmundo.com.br/feed",
-      "confiavel": true
+      "confiavel": true,
+      "br": true
     },
     {
       "nome": "Adrenaline",
       "url": "https://adrenaline.com.br/feed/",
-      "confiavel": true
+      "confiavel": true,
+      "br": true
     },
     {
       "nome": "GameBlast",
       "url": "https://www.gameblast.com.br/feeds/posts/default?alt=rss",
-      "confiavel": true
+      "confiavel": true,
+      "br": true
     },
     {
       "nome": "Nintendo Blast",
       "url": "https://www.nintendoblast.com.br/feeds/posts/default?alt=rss",
-      "confiavel": true
+      "confiavel": true,
+      "br": true
     },
     {
       "nome": "Mais Esports",
       "url": "https://maisesports.com.br/feed/",
-      "confiavel": true
+      "confiavel": true,
+      "br": true
     },
     {
       "nome": "GameHall",
       "url": "https://gamehall.com.br/feed/",
-      "confiavel": false
+      "confiavel": false,
+      "br": true
     },
     {
       "nome": "Critical Hits",
       "url": "https://criticalhits.com.br/feed/",
-      "confiavel": false
+      "confiavel": false,
+      "br": true
     },
     {
       "nome": "GameVicio",
       "url": "https://www.gamevicio.com/rss/noticias.xml",
-      "confiavel": false
+      "confiavel": false,
+      "br": true
     }
   ],
   "mundo": [
     {
       "nome": "GameSpot",
       "url": "https://www.gamespot.com/feeds/game-news",
-      "confiavel": true
+      "confiavel": true,
+      "br": false
     },
     {
       "nome": "Eurogamer",
       "url": "https://www.eurogamer.net/feed",
-      "confiavel": true
+      "confiavel": true,
+      "br": false
     },
     {
       "nome": "PC Gamer",
       "url": "https://www.pcgamer.com/rss/",
-      "confiavel": true
+      "confiavel": true,
+      "br": false
     },
     {
       "nome": "Polygon",
       "url": "https://www.polygon.com/rss/index.xml",
-      "confiavel": true
+      "confiavel": true,
+      "br": false
     },
     {
       "nome": "Google News (games)",
       "url": "https://news.google.com/rss/search?q=video+games+news+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "confiavel": false
+      "confiavel": false,
+      "br": false
+    },
+    {
+      "nome": "IGN",
+      "url": "https://feeds.feedburner.com/ign/games-all",
+      "confiavel": true,
+      "br": false
+    },
+    {
+      "nome": "VGC",
+      "url": "https://www.videogameschronicle.com/feed/",
+      "confiavel": true,
+      "br": false
+    },
+    {
+      "nome": "Rock Paper Shotgun",
+      "url": "https://www.rockpapershotgun.com/feed",
+      "confiavel": true,
+      "br": false
+    },
+    {
+      "nome": "Nintendo Life",
+      "url": "https://www.nintendolife.com/feeds/latest",
+      "confiavel": true,
+      "br": false
+    },
+    {
+      "nome": "Push Square",
+      "url": "https://www.pushsquare.com/feeds/latest",
+      "confiavel": true,
+      "br": false
+    },
+    {
+      "nome": "Pure Xbox",
+      "url": "https://www.purexbox.com/feeds/latest",
+      "confiavel": true,
+      "br": false
+    },
+    {
+      "nome": "GamesRadar",
+      "url": "https://www.gamesradar.com/feeds/all/",
+      "confiavel": true,
+      "br": false
+    },
+    {
+      "nome": "Destructoid",
+      "url": "https://www.destructoid.com/feed/",
+      "confiavel": true,
+      "br": false
     }
   ],
   "cards": [
     {
+      "nome": "LigaMagic (via Google Notícias)",
+      "url": "https://news.google.com/rss/search?q=site%3Aligamagic.com.br+OR+site%3Aligapokemon.com.br+OR+site%3Aligayugioh.com.br+OR+site%3Aligaonepiece.com.br+OR+site%3Aligalorcana.com.br+when%3A2d&hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+      "confiavel": true,
+      "br": true
+    },
+    {
       "nome": "Google Notícias (card games BR)",
       "url": "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+TCG%22+OR+%22Magic:+The+Gathering%22+OR+%22Yu-Gi-Oh%22+OR+%22card+game%22+when:2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "confiavel": false
+      "confiavel": false,
+      "br": true
     },
     {
       "nome": "Google News (TCG)",
       "url": "https://news.google.com/rss/search?q=%22Pokemon+TCG%22+OR+%22Magic+The+Gathering%22+OR+%22Yu-Gi-Oh%22+OR+%22One+Piece+Card+Game%22+OR+%22Lorcana%22+when:2d&hl=en-US&gl=US&ceid=US:en",
-      "confiavel": false
+      "confiavel": false,
+      "br": false
     },
     {
       "nome": "PokeBeach",
       "url": "https://www.pokebeach.com/feed",
-      "confiavel": true
+      "confiavel": true,
+      "br": false
     },
     {
       "nome": "MTGGoldfish",
       "url": "https://www.mtggoldfish.com/feed",
-      "confiavel": true
+      "confiavel": true,
+      "br": false
     },
     {
       "nome": "YGOrganization",
       "url": "https://ygorganization.com/feed/",
-      "confiavel": true
+      "confiavel": true,
+      "br": false
     },
     {
       "nome": "Star City Games",
       "url": "https://articles.starcitygames.com/feed/",
-      "confiavel": true
+      "confiavel": true,
+      "br": false
     },
     {
       "nome": "Card Kingdom Blog",
       "url": "https://blog.cardkingdom.com/feed/",
-      "confiavel": true
+      "confiavel": true,
+      "br": false
+    },
+    {
+      "nome": "Draftsim",
+      "url": "https://draftsim.com/feed/",
+      "confiavel": true,
+      "br": false
+    },
+    {
+      "nome": "CardGamer",
+      "url": "https://cardgamer.com/feed/",
+      "confiavel": false,
+      "br": false
+    },
+    {
+      "nome": "Bleeding Cool",
+      "url": "https://bleedingcool.com/games/feed/",
+      "confiavel": false,
+      "br": false
     }
   ]
 }
