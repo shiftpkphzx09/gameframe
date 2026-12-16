@@ -1,5 +1,5 @@
 name: Robô de notícias + publicação
-run-name: ${{ inputs.tema && format('Pauta pedida: {0}', inputs.tema) || '' }}
+run-name: "${{ inputs.tema && format('Pauta pedida: {0}', inputs.tema) || '' }}"
 
 on:
   # Agenda: o GitHub registra o cron quando este arquivo muda no main. Se as rodadas agendadas
