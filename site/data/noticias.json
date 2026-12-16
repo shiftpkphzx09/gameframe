@@ -427,7 +427,9 @@
   },
   "titulo_fonte": "Commander VS #520: Decks Straight From The Naughty List",
   "conferida_por": 1,
-  "ia": "groq"
+  "ia": "groq",
+  "oculta": true,
+  "editado_em": "2026-12-16T22:46:20+00:00"
  },
  {
   "id": "guia-de-achados-baratos-no-dc500-top-10-cartas-por-ate-r-5-28f09e5a",
