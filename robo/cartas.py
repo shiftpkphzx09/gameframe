@@ -158,6 +158,10 @@ def buscar_cartas(citadas: list[dict]) -> list[dict]:
 
 
 def capa_da_carta(cartas: list[dict]) -> dict | None:
-    """Arte da primeira carta de Magic (recorte da ilustração) como imagem de manchete."""
+    """Imagem de manchete a partir das cartas citadas: a ilustração recortada de Magic, se houver;
+    senão a própria carta (o site mostra a carta inteira, sem cortar, sobre a capa ilustrada)."""
     c = next((c for c in cartas if c.get("arte")), None)
-    return {"url": c["arte"], "credito": c["credito"], "link": c["link"]} if c else None
+    if c:
+        return {"url": c["arte"], "credito": c["credito"], "link": c["link"]}
+    c = next((c for c in cartas if c.get("imagem")), None)
+    return {"url": c["imagem"], "credito": c["credito"], "link": c["link"], "carta": True} if c else None

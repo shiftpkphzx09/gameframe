@@ -151,7 +151,31 @@
   "cards": [
     {
       "nome": "LigaMagic (via Google Notícias)",
-      "url": "https://news.google.com/rss/search?q=site%3Aligamagic.com.br+OR+site%3Aligapokemon.com.br+OR+site%3Aligayugioh.com.br+OR+site%3Aligaonepiece.com.br+OR+site%3Aligalorcana.com.br+when%3A2d&hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+      "url": "https://news.google.com/rss/search?q=site%3Aligamagic.com.br+when%3A3d&hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+      "confiavel": true,
+      "br": true
+    },
+    {
+      "nome": "LigaPokemon (via Google Notícias)",
+      "url": "https://news.google.com/rss/search?q=site%3Aligapokemon.com.br+when%3A3d&hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+      "confiavel": true,
+      "br": true
+    },
+    {
+      "nome": "LigaYugioh (via Google Notícias)",
+      "url": "https://news.google.com/rss/search?q=site%3Aligayugioh.com.br+when%3A3d&hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+      "confiavel": true,
+      "br": true
+    },
+    {
+      "nome": "LigaOnePiece (via Google Notícias)",
+      "url": "https://news.google.com/rss/search?q=site%3Aligaonepiece.com.br+when%3A3d&hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+      "confiavel": true,
+      "br": true
+    },
+    {
+      "nome": "LigaLorcana (via Google Notícias)",
+      "url": "https://news.google.com/rss/search?q=site%3Aligalorcana.com.br+when%3A3d&hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
       "confiavel": true,
       "br": true
     },

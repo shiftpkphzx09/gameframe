@@ -37,6 +37,7 @@ jobs:
       - name: Coletar, conferir e redigir
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}  # opcional: segunda IA grátis, usada quando o Gemini fica sem cota
           POR_EDITORIA: ${{ inputs.por_editoria || '5' }}
         run: python robo/coletor.py --por-editoria "$POR_EDITORIA"
       - name: Salvar notícias no repositório

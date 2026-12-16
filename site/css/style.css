@@ -159,6 +159,9 @@ a.credito:hover{text-decoration:underline}
 .doc li{margin-bottom:10px}
 .doc a,.doc .link-btn{color:var(--sol)}
 
+/* carta inteira como imagem de manchete: sem cortar, sobre a capa ilustrada da editoria */
+.capa img.img-carta{object-fit:contain;padding:4% 0;filter:drop-shadow(0 8px 18px #000a)}
+
 /* cartas citadas */
 .carta-ref{background:none;border:0;padding:0 2px;font:inherit;color:var(--gelo);font-weight:bold;cursor:zoom-in;border-bottom:2px solid var(--acento);border-radius:2px}
 .carta-ref:hover,.carta-ref:focus-visible{background:color-mix(in srgb,var(--acento) 22%,transparent)}

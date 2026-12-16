@@ -28,7 +28,7 @@ function midia(n, comLink) {
   const cred = comLink
     ? `<a class="credito" href="${esc(im.link)}" target="_blank" rel="noopener nofollow">Imagem: ${esc(im.credito)}</a>`
     : `<span class="credito">Imagem: ${esc(im.credito)}</span>`;
-  return `${capa(n.editoria, n.id)}<img src="${esc(im.url)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">${cred}`;
+  return `${capa(n.editoria, n.id)}<img src="${esc(im.url)}" alt=""${im.carta ? ' class="img-carta"' : ''} loading="lazy" decoding="async" referrerpolicy="no-referrer">${cred}`;
 }
 /* cartas citadas: nome destacado no texto (prévia ao passar o mouse, ampliada ao clicar) e galeria */
 const JOGO = { magic: 'Magic', pokemon: 'Pokémon TCG', yugioh: 'Yu-Gi-Oh!', lorcana: 'Lorcana', onepiece: 'One Piece' };

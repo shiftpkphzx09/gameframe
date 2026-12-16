@@ -67,6 +67,16 @@ cd site; python -m http.server 8000     # abra http://localhost:8000
 
 O site fica em `https://SEU_USUARIO.github.io/gameframe/` até você ligar o domínio.
 
+## Segunda IA grátis: Groq (opcional, recomendado)
+
+O plano grátis do Gemini permite só cerca de 20 pedidos por dia no modelo principal. Quando os modelos do Gemini ficam sem cota, o robô passa a usar a **Groq** (modelos abertos `gpt-oss`, plano grátis de cerca de 1.000 pedidos por dia), se houver chave.
+
+1. Crie uma conta grátis em https://console.groq.com e gere uma chave em **API Keys** → **Create API Key**.
+2. No GitHub: repositório → **Settings** → **Secrets and variables** → **Actions** → **New repository secret**. Nome: `GROQ_API_KEY`; valor: a chave.
+3. Para rodar no seu computador, acrescente `GROQ_API_KEY=...` ao arquivo `.env`.
+
+Sem essa chave, o robô funciona só com o Gemini, como antes.
+
 ## Painel do admin (botão para rodar o robô)
 
 Acesse **`/admin.html`** no seu site (`https://gameframe.com.br/admin.html`). A página não tem link no menu e pede para os buscadores não indexarem.

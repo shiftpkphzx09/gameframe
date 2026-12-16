@@ -331,12 +331,14 @@ def conferido(grupo: list[dict]) -> bool:
     return len(fontes_distintas) >= 2 or any(i["confiavel"] for i in grupo)
 
 
-def pontuar(grupo: list[dict]) -> float:
+def pontuar(grupo: list[dict], editoria: str = "") -> float:
     fontes_distintas = len({normalizar(i["fonte"]) for i in grupo})
+    # Card Games: as matérias da Liga (LigaMagic, LigaPokemon...) vão na frente
+    liga = editoria == "cards" and any(e_liga(i) for i in grupo)
     direta = any("news.google.com" not in i["link"] for i in grupo)  # fonte direta = texto completo e imagem
     brasil = any(i.get("br") for i in grupo)  # foco do portal: cena brasileira na frente
     return (fontes_distintas * 4 + any(i["confiavel"] for i in grupo) + 1.5 * direta
-            + 0.5 * any(i.get("imagem") for i in grupo) + 3 * brasil)
+            + 0.5 * any(i.get("imagem") for i in grupo) + 3 * brasil + 8 * liga)
 
 
 NAO_NOTICIA = re.compile(
@@ -359,7 +361,27 @@ CARDS = re.compile(
     r"liga ?(magic|pokemon|pok[eé]mon|yugioh|onepiece|lorcana)|ligafest|circuito|torneio|campeonato|campe[aãoõ]e?s?|regional|nacional)\b", re.I)
 
 
+PALAVRAS_PT = {"o", "os", "as", "do", "da", "dos", "das", "de", "para", "com", "no", "na", "nos", "nas",
+               "um", "uma", "pelo", "pela", "sobre", "e", "em", "que", "seu", "sua"}
+
+
+def liga_e_artigo(titulo: str) -> bool:
+    """Os sites da Liga são também lojas: o Google indexa sobretudo páginas de carta, deck e produto.
+    Matéria de verdade tem título em frase, em português, sem código de carta, colchetes ou estado (NM)."""
+    if re.search(r"[\[\]|]|\(.*\)|\b(NM|SP|ENG|PT)\b|busca:|tuck box|\bdeck\b|\bcards?\b de", titulo, re.I):
+        return False
+    palavras = re.findall(r"\w+", titulo.lower())
+    return len(palavras) >= 5 and not titulo.isupper() and len(PALAVRAS_PT & set(palavras) - {"e"}) >= 2
+
+
+def e_liga(item: dict) -> bool:
+    return normalizar(item["fonte"]).replace(" ", "").startswith("liga")
+
+
 def e_noticia(grupo: list[dict], editoria: str = "") -> bool:
+    if all(e_liga(i) for i in grupo):
+        # da Liga só passam matérias (não páginas de loja); o filtro de guias/listas não vale para elas
+        return any(liga_e_artigo(i["titulo"]) for i in grupo)
     """Filtros baratos antes da IA (economizam a cota grátis): precisa ser sobre o tema e não ser podcast/review."""
     if any(NAO_NOTICIA.search(i["titulo"]) for i in grupo):
         return False
@@ -520,7 +542,98 @@ def chamar_gemini(chave: str, pedido: str) -> dict:
     raise RuntimeError("todos os modelos grátis estão indisponíveis agora")
 
 
-def redigir(chave: str, editoria: str, grupo: list[dict], aviso_extra: str = "") -> dict | None:
+GROQ_URL = "https://api.groq.com/openai/v1/chat/completions"
+GROQ_MODELOS = ["openai/gpt-oss-120b", "openai/gpt-oss-20b"]  # plano grátis da Groq: cerca de 1.000 pedidos/dia
+GROQ_ESGOTADOS: set[str] = set()
+
+
+def chamar_groq(chave: str, pedido: str) -> str:
+    """Segunda IA grátis (Groq), usada quando o Gemini fica sem cota. Devolve o texto JSON da resposta."""
+    instrucao = (SISTEMA + "\n\nResponda SOMENTE com um objeto JSON válido, sem texto antes ou depois, com estes campos:\n"
+                 + json.dumps(ESQUEMA_ATIVO, ensure_ascii=False))
+    for modelo in GROQ_MODELOS:
+        if modelo in GROQ_ESGOTADOS:
+            continue
+        # tenta o formato garantido pelo esquema; se a Groq recusar, cai para "só JSON" (o robô valida os campos)
+        formatos = [{"type": "json_schema", "json_schema": {"name": "materia", "schema": ESQUEMA_ATIVO, "strict": False}},
+                    {"type": "json_object"}]
+        espera = 0
+        while formatos:
+            corpo = {"model": modelo, "max_tokens": 8192, "response_format": formatos[0],
+                     "messages": [{"role": "system", "content": instrucao}, {"role": "user", "content": pedido}]}
+            req = urllib.request.Request(GROQ_URL, data=json.dumps(corpo).encode(), method="POST",
+                                         headers={"Authorization": f"Bearer {chave}", "Content-Type": "application/json",
+                                                  "User-Agent": "GameFrameBot/1.0"})
+            try:
+                with urllib.request.urlopen(req, timeout=180) as r:
+                    resp = json.loads(r.read())
+                return resp["choices"][0]["message"]["content"] or ""
+            except urllib.error.HTTPError as e:
+                try:
+                    erro = json.loads(e.read()).get("error", {})
+                except (ValueError, AttributeError):
+                    erro = {}
+                mensagem = str(erro.get("message", ""))
+                if e.code == 429 and re.search(r"(?i)per day|\bTPD\b|\bRPD\b|daily", mensagem):
+                    GROQ_ESGOTADOS.add(modelo)
+                    print(f"     ~ cota do dia esgotada na Groq ({modelo})")
+                    break
+                if e.code == 429 and espera < 2:  # limite por minuto: espera e tenta de novo
+                    espera += 1
+                    pausa = min(int(float(e.headers.get("retry-after", "20") or 20)) + 1, 60)
+                    print(f"     ~ Groq pediu uma pausa de {pausa}s")
+                    time.sleep(pausa)
+                    continue
+                if e.code == 400 and len(formatos) > 1:
+                    print(f"     ~ Groq recusou o formato com esquema ({mensagem[:100]}); tentando só JSON")
+                    formatos.pop(0)
+                    continue
+                if e.code in (404, 400) and re.search(r"(?i)model", mensagem):
+                    print(f"     ~ modelo {modelo} indisponível na Groq, tentando o próximo")
+                    break
+                if e.code in (500, 502, 503):
+                    print(f"     ~ Groq instável ({e.code}), tentando o próximo modelo")
+                    break
+                raise RuntimeError(f"erro da Groq ({e.code}): {mensagem[:200]}")
+            except (TimeoutError, urllib.error.URLError, KeyError, IndexError) as e:
+                print(f"     ~ Groq não respondeu direito ({e}), tentando o próximo modelo")
+                break
+    if all(m in GROQ_ESGOTADOS for m in GROQ_MODELOS):
+        raise CotaEsgotada("a Groq também atingiu a cota do dia")
+    raise RuntimeError("Groq indisponível agora")
+
+
+def texto_do_gemini(resp: dict) -> str:
+    if resp.get("status") != "completed":
+        raise RuntimeError(f"resposta do Gemini descartada (status {resp.get('status')})")
+    saidas = [s for s in resp.get("steps", []) if s.get("type") == "model_output"]
+    return "".join(c.get("text", "") for c in (saidas[-1].get("content", []) if saidas else []) if c.get("type") == "text")
+
+
+def chamar_ia(chaves: dict, pedido: str) -> tuple[str, str]:
+    """Gemini primeiro; quando os modelos dele ficam sem cota (ou fora do ar), a Groq, se houver chave.
+    Devolve (texto JSON, nome da IA que escreveu)."""
+    falha_gemini = None
+    if chaves.get("gemini") and not all(m in ESGOTADOS for m in MODELOS):
+        try:
+            return texto_do_gemini(chamar_gemini(chaves["gemini"], pedido)), "gemini"
+        except (CotaEsgotada, RuntimeError, urllib.error.URLError, TimeoutError) as e:
+            falha_gemini = e
+    if chaves.get("groq"):
+        if falha_gemini:
+            print("     ~ passando para a Groq")
+        try:
+            return chamar_groq(chaves["groq"], pedido), "groq"
+        except CotaEsgotada:
+            if all(m in ESGOTADOS for m in MODELOS) or not chaves.get("gemini"):
+                raise CotaEsgotada("Gemini e Groq atingiram a cota do dia")
+            raise RuntimeError("Groq sem cota e Gemini indisponível agora")
+    if isinstance(falha_gemini, CotaEsgotada) or (chaves.get("gemini") and all(m in ESGOTADOS for m in MODELOS)):
+        raise CotaEsgotada("todos os modelos grátis atingiram a cota do dia")
+    raise falha_gemini or RuntimeError("nenhuma IA configurada")
+
+
+def redigir(chave: dict, editoria: str, grupo: list[dict], aviso_extra: str = "") -> dict | None:
     material = "\n\n".join(
         f"[Fonte {k + 1}] {i['fonte']} ({i['data'][:10]})\nTítulo: {i['titulo']}\nResumo: {i['resumo'] or '(sem resumo)'}"
         + (f"\nTrecho da matéria original: {i['texto']}" if i.get("texto") else "")
@@ -531,18 +644,14 @@ def redigir(chave: str, editoria: str, grupo: list[dict], aviso_extra: str = "")
         "Escreva a matéria do GameFrame sobre esse assunto." + (f"\n\nATENÇÃO: {aviso_extra}" if aviso_extra else "")
     )
     try:
-        resp = chamar_gemini(chave, pedido)
+        texto, ia = chamar_ia(chave, pedido)
     except (RuntimeError, urllib.error.URLError, TimeoutError) as e:
         print(f"     ! {e}")
         return None
     finally:
-        time.sleep(PAUSA_ENTRE_CHAMADAS)  # respeita o limite por minuto do plano grátis
+        time.sleep(PAUSA_ENTRE_CHAMADAS)  # respeita o limite por minuto dos planos grátis
 
-    if resp.get("status") != "completed":
-        print(f"     ! resposta descartada (status {resp.get('status')})")
-        return None
-    saidas = [s for s in resp.get("steps", []) if s.get("type") == "model_output"]
-    texto = "".join(c.get("text", "") for c in (saidas[-1].get("content", []) if saidas else []) if c.get("type") == "text")
+    texto = re.sub(r"^```(?:json)?\s*|\s*```$", "", texto.strip())  # alguns modelos embrulham o JSON em ```
     try:
         materia = json.loads(texto)
     except json.JSONDecodeError:
@@ -551,12 +660,73 @@ def redigir(chave: str, editoria: str, grupo: list[dict], aviso_extra: str = "")
     if isinstance(materia, dict):
         materia.setdefault("jogo", "")
         materia.setdefault("cartas", [])
+        materia["_ia"] = ia
     if not isinstance(materia, dict) or any(k not in materia for k in ESQUEMA_ATIVO["required"]):
         print("     ! resposta sem todos os campos")
         return None
+    # a Groq segue o esquema com menos rigor: confere os tipos antes de usar
+    textos = lambda v: isinstance(v, list) and all(isinstance(x, str) and x.strip() for x in v)
+    if not (isinstance(materia["publicar"], bool) and isinstance(materia["titulo"], str) and isinstance(materia["linha_fina"], str)
+            and textos(materia["tags"]) and (textos(materia["corpo"]) or not materia["publicar"])):
+        print("     ! resposta com campos em formato errado")
+        return None
+    if materia["publicar"] and not (materia["titulo"].strip() and 1 <= len(materia["corpo"]) <= 8):
+        print("     ! resposta sem título ou com corpo fora do tamanho")
+        return None
+    if not isinstance(materia.get("cartas"), list):
+        materia["cartas"] = []
     if materia["tipo"] not in ESQUEMA["properties"]["tipo"]["enum"]:
         materia["tipo"] = "noticia"
     return materia
+
+
+def escrever(chave: dict, editoria: str, g: list[dict], ja_temos: list[dict], pool: list[dict]) -> dict | None:
+    """Redige a matéria de um assunto e monta o item do site. Devolve None se não for publicada."""
+    enriquecer(g)
+    texto_fonte = " ".join(i["titulo"] + " " + i["resumo"] + " " + i.get("texto", "") for i in g)
+    materia = redigir(chave, editoria, g)
+    if materia and materia["publicar"]:
+        taxa = taxa_copia(" ".join(materia["corpo"]), texto_fonte)
+        if taxa > LIMITE_COPIA:
+            print(f"     ~ parecido demais com a fonte ({taxa:.0%}), reescrevendo")
+            materia = redigir(chave, editoria, g, "a versão anterior ficou parecida demais com a fonte; reescreva com estrutura e frases totalmente suas.")
+            if materia and taxa_copia(" ".join(materia["corpo"]), texto_fonte) > LIMITE_COPIA:
+                print("     x descartada por originalidade insuficiente")
+                return None
+    if not materia or not materia["publicar"]:
+        if materia:
+            print(f"     - não publicada: {materia['motivo']}")
+        return None
+
+    # mesma notícia já publicada (ex.: veio em inglês no Mundo e em português no Brasil)?
+    novo = tokens(materia["titulo"])
+    repetida = next((p["titulo"] for p in ja_temos if similaridade(novo, tokens(p["titulo"])) >= 0.4), None)
+    if repetida:
+        print(f"     - repetida, já temos: {repetida[:70]}")
+        return None
+
+    cartas = buscar_cartas(materia.get("cartas") if isinstance(materia.get("cartas"), list) else [])
+    if cartas:
+        print(f"     ¤ cartas: {', '.join(c['nome'] for c in cartas)}")
+    agora = dt.datetime.now(dt.timezone.utc)
+    uid = hashlib.sha1(g[0]["link"].encode()).hexdigest()[:8]
+    return {
+        "id": f"{slugify(materia['titulo'])}-{uid}",
+        "editoria": editoria,
+        "titulo": materia["titulo"],
+        "linha_fina": materia["linha_fina"],
+        "corpo": materia["corpo"],
+        "tipo": materia["tipo"],
+        "tags": materia["tags"][:5],
+        "publicado_em": agora.isoformat(timespec="seconds"),
+        "fontes": fontes_unicas(g),
+        "cartas": cartas,
+        "imagem": (escolher_imagem(g) or capa_da_carta(cartas) or imagem_parecida(materia, g, pool)
+                   or imagem_steam(materia.get("jogo", "")) or imagem_wikipedia([materia.get("jogo", "")] + materia["tags"])),
+        "titulo_fonte": g[0]["titulo"],
+        "conferida_por": len({normalizar(i["fonte"]).strip() for i in g}),
+        "ia": materia.get("_ia", ""),
+    }
 
 
 # ---------------------------------------------------------------- principal
@@ -580,9 +750,10 @@ def main() -> None:
                 if "=" in linha and not linha.lstrip().startswith("#"):
                     k, v = linha.split("=", 1)
                     os.environ.setdefault(k.strip(), v.strip().strip('"').strip("'"))
-        chave = os.environ.get("GEMINI_API_KEY", "")
-        if not chave:
-            sys.exit("Falta a chave GEMINI_API_KEY (no arquivo .env ou nos secrets do GitHub).")
+        chave = {"gemini": os.environ.get("GEMINI_API_KEY", ""), "groq": os.environ.get("GROQ_API_KEY", "")}
+        if not any(chave.values()):
+            sys.exit("Falta a chave GEMINI_API_KEY e/ou GROQ_API_KEY (no arquivo .env ou nos secrets do GitHub).")
+        print("IAs configuradas: " + ", ".join(k for k, v in chave.items() if v))
 
     cota_acabou = False
     novas = []
@@ -593,79 +764,45 @@ def main() -> None:
         coletados[editoria] = coletar(fontes.get(editoria, []))
     pool = [i for itens in coletados.values() for i in itens if i.get("imagem")]
 
+    # rodízio entre as editorias (Brasil, Mundo, Card Games, Brasil...): se a cota das IAs acabar
+    # no meio da rodada, todas as editorias já receberam matérias
+    filas = {}
     for editoria in args.so or EDITORIAS:
-        if cota_acabou:
-            break
-        print(f"\n== {editoria.upper()} ==")
         itens = coletados[editoria]
         grupos = agrupar(itens)
-        aprovados = [g for g in grupos if conferido(g) and e_noticia(g, editoria) and not ja_publicado(g, publicadas + novas)]
-        aprovados.sort(key=pontuar, reverse=True)
-        print(f"   {len(itens)} itens -> {len(grupos)} assuntos -> {len(aprovados)} conferidos e inéditos")
+        aprovados = [g for g in grupos if conferido(g) and e_noticia(g, editoria) and not ja_publicado(g, publicadas)]
+        aprovados.sort(key=lambda g: pontuar(g, editoria), reverse=True)
+        print(f"   {editoria}: {len(itens)} itens -> {len(grupos)} assuntos -> {len(aprovados)} conferidos e inéditos")
+        filas[editoria] = {"pautas": aprovados, "feitas": 0, "tentativas": 0}
 
-        feitas = tentativas = 0
-        for g in aprovados:
+    while not cota_acabou:
+        andou = False
+        for editoria, f in filas.items():
             # pautas recusadas também gastam cota: no máximo 3 tentativas por vaga
-            if feitas >= args.por_editoria or tentativas >= args.por_editoria * 3:
-                break
-            tentativas += 1
-            fontes_g = sorted({i["fonte"] for i in g})
-            print(f"   * {g[0]['titulo'][:80]}  [{', '.join(fontes_g)}]")
-            if args.simular:
-                feitas += 1
+            if cota_acabou or not f["pautas"] or f["feitas"] >= args.por_editoria or f["tentativas"] >= args.por_editoria * 3:
                 continue
-
-            enriquecer(g)
-            texto_fonte = " ".join(i["titulo"] + " " + i["resumo"] + " " + i.get("texto", "") for i in g)
+            g = f["pautas"].pop(0)
+            if ja_publicado(g, novas):
+                continue
+            f["tentativas"] += 1
+            andou = True
+            print(f"\n   [{editoria}] {g[0]['titulo'][:80]}  [{', '.join(sorted({i['fonte'] for i in g}))}]")
+            if args.simular:
+                f["feitas"] += 1
+                continue
             try:
-                materia = redigir(chave, editoria, g)
-                if materia and materia["publicar"]:
-                    taxa = taxa_copia(" ".join(materia["corpo"]), texto_fonte)
-                    if taxa > LIMITE_COPIA:
-                        print(f"     ~ parecido demais com a fonte ({taxa:.0%}), reescrevendo")
-                        materia = redigir(chave, editoria, g, "a versão anterior ficou parecida demais com a fonte; reescreva com estrutura e frases totalmente suas.")
-                        if materia and taxa_copia(" ".join(materia["corpo"]), texto_fonte) > LIMITE_COPIA:
-                            print("     x descartada por originalidade insuficiente")
-                            continue
+                item = escrever(chave, editoria, g, publicadas + novas, pool)
             except CotaEsgotada as e:
                 print(f"\n   ! cota grátis do dia esgotada ({e}). Salvando o que já foi escrito.")
                 cota_acabou = True
                 break
-            if not materia or not materia["publicar"]:
-                if materia:
-                    print(f"     - não publicada: {materia['motivo']}")
-                continue
-
-            # mesma notícia já publicada (ex.: veio em inglês no Mundo e em português no Brasil)?
-            novo = tokens(materia["titulo"])
-            repetida = next((p["titulo"] for p in publicadas + novas if similaridade(novo, tokens(p["titulo"])) >= 0.4), None)
-            if repetida:
-                print(f"     - repetida, já temos: {repetida[:70]}")
-                continue
-
-            cartas = buscar_cartas(materia.get("cartas") if isinstance(materia.get("cartas"), list) else [])
-            if cartas:
-                print(f"     ¤ cartas: {', '.join(c['nome'] for c in cartas)}")
-            agora = dt.datetime.now(dt.timezone.utc)
-            uid = hashlib.sha1(g[0]["link"].encode()).hexdigest()[:8]
-            novas.append({
-                "id": f"{slugify(materia['titulo'])}-{uid}",
-                "editoria": editoria,
-                "titulo": materia["titulo"],
-                "linha_fina": materia["linha_fina"],
-                "corpo": materia["corpo"],
-                "tipo": materia["tipo"],
-                "tags": materia["tags"][:5],
-                "publicado_em": agora.isoformat(timespec="seconds"),
-                "fontes": fontes_unicas(g),
-                "cartas": cartas,
-                "imagem": (escolher_imagem(g) or capa_da_carta(cartas) or imagem_parecida(materia, g, pool)
-                           or imagem_steam(materia.get("jogo", "")) or imagem_wikipedia([materia.get("jogo", "")] + materia["tags"])),
-                "titulo_fonte": g[0]["titulo"],
-                "conferida_por": len({normalizar(f).strip() for f in fontes_g}),
-            })
-            feitas += 1
-            print(f"     + publicada: {materia['titulo']}")
+            if item:
+                novas.append(item)
+                f["feitas"] += 1
+                print(f"     + publicada: {item['titulo']}")
+        if not andou:
+            break
+    print("\n   resumo: " + ", ".join(f"{e} {f['feitas']}" for e, f in filas.items()))
 
     if args.simular:
         print("\n(simulação: nada foi gravado)")
