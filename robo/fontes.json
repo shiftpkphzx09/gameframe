@@ -180,6 +180,18 @@
       "br": true
     },
     {
+      "nome": "Notícias sobre a Liga (Google Notícias)",
+      "url": "https://news.google.com/rss/search?q=%28LigaMagic+OR+LigaFest+OR+%22Circuito+LigaMagic%22+OR+LigaPokemon+OR+%22Liga+Pok%C3%A9mon%22+OR+LigaYugioh+OR+LigaOnePiece%29+-site%3Aligamagic.com.br+-site%3Aligapokemon.com.br+-site%3Aligayugioh.com.br+-site%3Aligaonepiece.com.br+-site%3Aligalorcana.com.br+-site%3Amtgtop8.com+when%3A3d&hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+      "confiavel": true,
+      "br": true
+    },
+    {
+      "nome": "Card games no Brasil (Google Notícias)",
+      "url": "https://news.google.com/rss/search?q=%28%22card+game%22+OR+TCG+OR+%22Pok%C3%A9mon+TCG%22+OR+%22Magic%3A+The+Gathering%22+OR+%22Yu-Gi-Oh%22+OR+Lorcana+OR+%22One+Piece+Card+Game%22%29+Brasil+-site%3Amtgtop8.com+when%3A2d&hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+      "confiavel": false,
+      "br": true
+    },
+    {
       "nome": "Google Notícias (card games BR)",
       "url": "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+TCG%22+OR+%22Magic:+The+Gathering%22+OR+%22Yu-Gi-Oh%22+OR+%22card+game%22+when:2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "confiavel": false,

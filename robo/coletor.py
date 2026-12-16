@@ -334,7 +334,9 @@ def conferido(grupo: list[dict]) -> bool:
 def pontuar(grupo: list[dict], editoria: str = "") -> float:
     fontes_distintas = len({normalizar(i["fonte"]) for i in grupo})
     # Card Games: as matérias da Liga (LigaMagic, LigaPokemon...) vão na frente
-    liga = editoria == "cards" and any(e_liga(i) for i in grupo)
+    # ...e também as matérias de outros portais sobre a Liga (LigaFest, Circuito LigaMagic...)
+    liga = editoria == "cards" and any(e_liga(i) or re.search(r"(?i)\bliga ?(magic|fest|pok[eé]mon|yugioh|onepiece|lorcana)", i["titulo"])
+                                       for i in grupo)
     direta = any("news.google.com" not in i["link"] for i in grupo)  # fonte direta = texto completo e imagem
     brasil = any(i.get("br") for i in grupo)  # foco do portal: cena brasileira na frente
     return (fontes_distintas * 4 + any(i["confiavel"] for i in grupo) + 1.5 * direta
@@ -378,7 +380,13 @@ def e_liga(item: dict) -> bool:
     return normalizar(item["fonte"]).replace(" ", "").startswith("liga")
 
 
+REDES_SOCIAIS = {"facebook", "instagram", "youtube", "tiktok", "x", "twitter", "reddit", "threads", "kwai", "linkedin", "twitch"}
+
+
 def e_noticia(grupo: list[dict], editoria: str = "") -> bool:
+    grupo = [i for i in grupo if normalizar(i["fonte"]).strip() not in REDES_SOCIAIS]  # post não é matéria
+    if not grupo:
+        return False
     if all(e_liga(i) for i in grupo):
         # da Liga só passam matérias (não páginas de loja); o filtro de guias/listas não vale para elas
         return any(liga_e_artigo(i["titulo"]) for i in grupo)
