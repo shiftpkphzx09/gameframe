@@ -114,7 +114,8 @@
   },
   "titulo_fonte": "Magic: The Gathering anuncia três coleções Secret Lair da Marvel",
   "conferida_por": 3,
-  "ia": "gemini"
+  "ia": "gemini",
+  "oculta": true
  },
  {
   "id": "classico-dos-arcades-ridge-racer-2-chega-ao-arcade-archives-em-17-de-d-d3c74840",
@@ -268,7 +269,8 @@
   },
   "titulo_fonte": "Namco’s arcade classic Ridge Racer 2 gets its first ever home console release this week",
   "conferida_por": 2,
-  "ia": "gemini"
+  "ia": "gemini",
+  "oculta": true
  },
  {
   "id": "magic-the-gathering-anuncia-tres-novos-crossovers-para-o-card-game-b510af63",
@@ -301,7 +303,8 @@
   "imagem": null,
   "titulo_fonte": "Magic: The Gathering Officially Announces New Crossovers",
   "conferida_por": 2,
-  "ia": "gemini"
+  "ia": "gemini",
+  "oculta": true
  },
  {
   "id": "coo-da-epic-games-afirma-que-ia-podera-recriar-jogo-do-porte-de-gta-6-53e1f08d",
@@ -340,7 +343,8 @@
   },
   "titulo_fonte": "COO da Epic Games prevê jogo do tamanho de GTA 6 com IA em poucos meses e a web rejeita",
   "conferida_por": 2,
-  "ia": "gemini"
+  "ia": "gemini",
+  "oculta": true
  },
  {
   "id": "rahul-kohli-de-saros-desabafa-sobre-hostilidade-e-pondera-futuro-nos-g-205d4abb",
@@ -380,7 +384,8 @@
   },
   "titulo_fonte": "Saros actor Rahul Kohli says discrimination makes him not want to star in any more games: ‘I don’t like the community’",
   "conferida_por": 2,
-  "ia": "gemini"
+  "ia": "gemini",
+  "oculta": true
  },
  {
   "id": "magic-mtg-nao-mudara-regras-de-mana-hibrida-no-commander-tao-cedo-e1ad2f09",
@@ -1090,7 +1095,8 @@
   "imagem": null,
   "titulo_fonte": "Magic Reveals Full Contents Of Secret Lair Doomsdrop",
   "conferida_por": 2,
-  "ia": "groq"
+  "ia": "groq",
+  "oculta": true
  },
  {
   "id": "commander-bracket-2026-recebe-duas-desbanidas-e-novos-game-changers-b4702d7f",
@@ -1273,7 +1279,8 @@
    "link": "https://www.estadao.com.br/tecmundo/voxel/ator-de-saros-nao-quer-voltar-a-trabalhar-com-videogames-eu-nao-gosto-dessa-comunidade/"
   },
   "titulo_fonte": "Ator de Saros não quer voltar a trabalhar com videogames: ‘Eu não gosto dessa comunidade’",
-  "conferida_por": 2
+  "conferida_por": 2,
+  "oculta": true
  },
  {
   "id": "rockstar-games-explica-construcao-de-jason-e-lucia-apos-criticas-sobre-ab4362c7",
@@ -1697,7 +1704,8 @@
    "url": "https://scg-static.starcitygames.com/articles/2026/12/aedf8d43-sylvan-primordial-card-733x1024.webp",
    "credito": "Star City Games",
    "link": "https://articles.starcitygames.com/magic-the-gathering/two-iconic-creatures-finally-unbanned-in-commander/"
-  }
+  },
+  "oculta": true
  },
  {
   "id": "historia-da-bungie-e-criacao-de-halo-vao-virar-comedia-satirica-nos-ci-e62e4ffb",
