@@ -896,13 +896,14 @@
   ],
   "cartas": [],
   "imagem": {
-   "url": "https://images.nintendolife.com/ffaffbd6a9d48/large.jpg",
+   "url": "https://assets.nintendo.com/image/upload/ar_16:9,c_lpad,w_1240/b_white/f_auto/q_auto/store/software/switch2/70010000098659/b90891e0bf329777953ecf850cd5f7bd70608d67c387b2d4e2056b373ac64283",
    "credito": "Nintendo Life",
-   "link": "https://www.nintendolife.com/reviews/nintendo-switch/yooka-laylee-and-the-impossible-lair"
+   "link": "https://www.nintendoblast.com.br/2026/12/yooka-laylee-and-the-impossible-lair-definitive-edition-confira-trailer-de-lancamento-para-nintendo-switch-2.html"
   },
   "titulo_fonte": "Yooka-Laylee and the Impossible Lair: Definitive Edition - confira trailer de lançamento para Nintendo Switch 2",
   "conferida_por": 1,
-  "ia": "groq"
+  "ia": "groq",
+  "editado_em": "2026-12-16T22:43:34+00:00"
  },
  {
   "id": "silent-hill-townfall-chega-em-1a-pessoa-ambientado-na-escocia-dos-anos-f60e28c0",
