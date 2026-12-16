@@ -30,6 +30,24 @@ function midia(n, comLink) {
     : `<span class="credito">Imagem: ${esc(im.credito)}</span>`;
   return `${capa(n.editoria, n.id)}<img src="${esc(im.url)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">${cred}`;
 }
+/* cartas citadas: nome destacado no texto (prévia ao passar o mouse, ampliada ao clicar) e galeria */
+const JOGO = { magic: 'Magic', pokemon: 'Pokémon TCG', yugioh: 'Yu-Gi-Oh!', lorcana: 'Lorcana', onepiece: 'One Piece' };
+const reEsc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+function marcarCartas(html, cartas) {
+  if (!cartas.length) return html;
+  // uma passada só, nomes mais longos primeiro: "Elsa - Snow Queen" vence "Elsa" e nada fica aninhado
+  const nomes = cartas.map((c, i) => [esc(c.citada || c.nome).toLowerCase(), i]);
+  const alt = nomes.map(n => n[0]).sort((a, b) => b.length - a.length).map(reEsc).join('|');
+  const indice = Object.fromEntries(nomes);
+  return html.replace(new RegExp(`(^|[^\\w])(${alt})(?!\\w)`, 'gi'),
+    (m, antes, txt) => `${antes}<button type="button" class="carta-ref" data-carta="${indice[txt.toLowerCase()]}">${txt}</button>`);
+}
+function galeria(cartas) {
+  if (!cartas?.length) return '';
+  return `<figure class="cartas"><figcaption class="titulo-sec">Cartas citadas</figcaption><div class="cartas-grade">${cartas.map((c, i) =>
+    `<button type="button" class="carta" data-carta="${i}"><img src="${esc(c.imagem)}" alt="Carta ${esc(c.nome)}" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span>${esc(c.nome)}</span><small>${esc(JOGO[c.jogo] || '')}</small></button>`).join('')}</div></figure>`;
+}
+
 const selo = n => `<span class="selo ${n.tipo === 'rumor' ? 'rumor' : ''}">${esc(TIPO[n.tipo] || 'Notícia')}</span>`;
 const link = n => `#n-${esc(n.id)}`;
 const aviso = () => todas.some(n => n.exemplo)
@@ -39,7 +57,7 @@ function card(n) {
   return `<a class="card" href="${link(n)}">
     <div class="capa">${midia(n)}</div>
     <p class="rotulo">${esc(ED[n.editoria]?.nome)} / ${esc(TIPO[n.tipo] || 'Notícia')}</p>
-    <h3>${esc(n.titulo)}</h3><p>${esc(n.linha_fina)}</p><span class="meta">${esc(quando(n.publicado_em))}</span></a>`;
+    <h3>${esc(n.titulo)}</h3><p>${esc(n.linha_fina)}</p><span class="meta">${esc(quando(n.publicado_em))}${n.cartas?.length ? ` · ${n.cartas.length} carta${n.cartas.length > 1 ? 's' : ''} na matéria` : ''}</span></a>`;
 }
 
 function lateral(lista) {
@@ -92,7 +110,7 @@ function paginaMateria(id) {
     <h1>${esc(n.titulo)}</h1>
     <p class="fina">${esc(n.linha_fina)}</p>
     <p class="meta">Redação GameFrame · ${esc(data)} · conferida em ${esc(n.conferida_por || 1)} fonte(s)</p>
-    <div class="texto">${(n.corpo || []).map((p, i) => `<p>${esc(p)}</p>${i === 1 && n.corpo.length > 2 ? pub('materia') : ''}`).join('')}</div>
+    <div class="texto">${(n.corpo || []).map((p, i) => `<p>${marcarCartas(esc(p), n.cartas || [])}</p>${i === 0 ? galeria(n.cartas) : ''}${i === 1 && n.corpo.length > 2 ? pub('materia') : ''}`).join('')}</div>
     ${(n.corpo || []).length <= 2 ? pub('materia') : ''}
     <div class="tags">${(n.tags || []).map(t => `<button type="button" data-tag="${esc(t)}">${esc(t)}</button>`).join('')}</div>
     <section class="fontes"><h2 class="titulo-sec">Fontes consultadas</h2>
@@ -100,6 +118,38 @@ function paginaMateria(id) {
       <p class="meta">Texto original do GameFrame, escrito a partir das fontes acima.</p></section>
   </div></article>`;
   document.title = `${n.titulo} – GameFrame`;
+  cartasAbertas = n.cartas || [];
+}
+
+let cartasAbertas = [];
+const visor = document.getElementById('visor-carta');
+const previa = document.getElementById('previa-carta');
+function abrirCarta(i) {
+  const c = cartasAbertas[i];
+  if (!c || !visor) return;
+  visor.querySelector('img').src = c.imagem;
+  visor.querySelector('img').alt = `Carta ${c.nome}`;
+  visor.querySelector('h2').textContent = c.nome;
+  const a = visor.querySelector('a');
+  a.href = c.link; a.textContent = `${JOGO[c.jogo] || ''} · Imagem: ${c.credito}`;
+  visor.showModal();
+}
+visor?.addEventListener('click', e => { if (e.target === visor || e.target.closest('[data-fechar]')) visor.close(); });
+/* prévia ao passar o mouse (só em telas com mouse) */
+if (previa && matchMedia('(hover: hover)').matches) {
+  main.addEventListener('mouseover', e => {
+    const b = e.target.closest('.carta-ref');
+    if (!b) return;
+    const c = cartasAbertas[b.dataset.carta];
+    if (!c) return;
+    previa.src = c.imagem;
+    const r = b.getBoundingClientRect(), alto = 340, larg = 244;
+    previa.style.left = `${Math.min(Math.max(8, r.left), innerWidth - larg - 8)}px`;
+    previa.style.top = `${r.top > alto + 16 ? r.top - alto - 8 : r.bottom + 8}px`;
+    previa.hidden = false;
+  });
+  main.addEventListener('mouseout', e => { if (e.target.closest('.carta-ref')) previa.hidden = true; });
+  addEventListener('scroll', () => { previa.hidden = true; }, { passive: true });
 }
 
 function rota() {
@@ -119,6 +169,8 @@ busca.addEventListener('input', () => {
   if (busca.value.trim().length > 1) { document.body.dataset.ed = ''; paginaBusca(busca.value.trim()); } else rota();
 });
 main.addEventListener('click', e => {
+  const carta = e.target.closest('[data-carta]');
+  if (carta) { if (previa) previa.hidden = true; abrirCarta(carta.dataset.carta); return; }
   const b = e.target.closest('[data-tag]');
   if (b) { busca.value = b.dataset.tag; paginaBusca(b.dataset.tag); window.scrollTo(0, 0); }
 });

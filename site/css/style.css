@@ -159,6 +159,26 @@ a.credito:hover{text-decoration:underline}
 .doc li{margin-bottom:10px}
 .doc a,.doc .link-btn{color:var(--sol)}
 
+/* cartas citadas */
+.carta-ref{background:none;border:0;padding:0 2px;font:inherit;color:var(--gelo);font-weight:bold;cursor:zoom-in;border-bottom:2px solid var(--acento);border-radius:2px}
+.carta-ref:hover,.carta-ref:focus-visible{background:color-mix(in srgb,var(--acento) 22%,transparent)}
+.cartas{margin:30px 0 34px;padding:20px;border-radius:12px;background:var(--painel);border:1px solid var(--linha)}
+.cartas .titulo-sec{margin:0 0 14px}
+.cartas-grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:16px}
+.carta{display:flex;flex-direction:column;gap:6px;background:none;border:0;padding:0;text-align:left;color:var(--gelo);font:inherit;cursor:zoom-in}
+.carta img{width:100%;aspect-ratio:63/88;object-fit:cover;border-radius:4.5%/3.2%;box-shadow:0 6px 18px #0007;transition:transform .15s}
+.carta:hover img,.carta:focus-visible img{transform:translateY(-4px) rotate(-1deg)}
+.carta span{font-size:14px;font-weight:bold;line-height:1.25}
+.carta small{font-size:12px;color:var(--apoio)}
+.previa{position:fixed;z-index:30;width:244px;aspect-ratio:63/88;object-fit:cover;border-radius:12px;box-shadow:0 14px 40px #000a;pointer-events:none}
+.previa[hidden]{display:none}
+.visor{border:0;padding:24px;border-radius:16px;background:var(--noite);color:var(--gelo);max-width:min(440px,92vw);text-align:center}
+.visor::backdrop{background:#000c}
+.visor img{display:block;width:100%;max-height:70vh;object-fit:contain;border-radius:14px;margin:0 auto}
+.visor h2{font-size:20px;margin:14px 0 4px}
+.visor a{font-size:13px;color:var(--apoio)}
+.visor .fechar{position:absolute;top:6px;right:8px;width:44px;height:44px;background:none;border:0;color:var(--gelo);font-size:30px;cursor:pointer}
+
 @media(max-width:1000px){
   .topo-in{padding-top:12px;gap:8px 22px}
   .busca{order:2;flex:1 1 100%;margin:0 0 12px}.busca input{width:100%}

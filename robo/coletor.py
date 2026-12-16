@@ -37,6 +37,8 @@ from pathlib import Path
 
 import feedparser
 
+from cartas import JOGOS, buscar_cartas, capa_da_carta
+
 RAIZ = Path(__file__).resolve().parent.parent
 ARQ_FONTES = RAIZ / "robo" / "fontes.json"
 ARQ_NOTICIAS = RAIZ / "site" / "data" / "noticias.json"
@@ -339,7 +341,7 @@ def pontuar(grupo: list[dict]) -> float:
 
 NAO_NOTICIA = re.compile(
     r"\b(podcast|replay|review|an[aá]lise|unboxing|quiz|hor[oó]scopo|free to watch|watch on|cupom|cupons|sitewide|how to|ranked|tier list|guide|guia|"
-    r"como (fazer|conseguir|obter|desbloquear|encontrar)|the \d+ best|os \d+ melhores|walkthrough|detonado|decks de|artigos e not[ií]cias de|faqs?|value report|deck (magic|pok[eé]mon|yu-gi-oh|one piece|lorcana))\b|\d+% off\b", re.I)
+    r"como (fazer|conseguir|obter|desbloquear|encontrar)|the \d+ best|os \d+ melhores|walkthrough|detonado|decks de|artigos e not[ií]cias de|faqs?|value report|episode|epis[oó]dio|s\d+ ?e\d+|deck (magic|pok[eé]mon|yu-gi-oh|one piece|lorcana))\b|\d+% off\b", re.I)
 
 
 GAMES = re.compile(
@@ -411,6 +413,7 @@ Regras inegociáveis:
 - Se o assunto ainda não foi confirmado oficialmente (vazamento, rumor, "segundo insiders"), deixe isso explícito no texto e marque tipo "rumor".
 - Citações diretas só se estiverem nas fontes, curtas e atribuídas.
 - Se o material for curto, escreva uma NOTA CURTA (2 parágrafos) só com o que está confirmado, sem encher linguiça. Material curto não é motivo para recusar.
+- Cartas: se as fontes citarem cartas específicas de um card game pelo nome, liste-as em "cartas" com o nome oficial em inglês, exatamente como impresso na carta (Lorcana: "Personagem - Versão"), e escreva esse mesmo nome no texto ao citá-las. Só cartas que aparecem nas fontes; nunca invente. Lista vazia se nenhuma carta específica for citada.
 - Marque publicar=false só se o material não for sobre games/card games, for propaganda/oferta patrocinada, não tiver nenhum fato noticioso claro (ex.: podcast, review, guia, lista de ofertas) ou for sobre filme/série sem ligação com games."""
 
 ESQUEMA = {
@@ -424,8 +427,20 @@ ESQUEMA = {
         "tipo": {"type": "string", "enum": ["noticia", "lancamento", "anuncio", "rumor", "esports", "atualizacao", "promocao", "evento"]},
         "tags": {"type": "array", "items": {"type": "string"}, "description": "Até 5 tags curtas (jogos, plataformas, empresas)."},
         "jogo": {"type": "string", "description": "Nome oficial, em inglês, do único jogo central da notícia (ex.: 'Grand Theft Auto VI'). Vazio se a notícia não for sobre um jogo específico."},
+        "cartas": {
+            "type": "array",
+            "description": "Cartas específicas citadas pelo nome nas fontes (até 8). Vazia se nenhuma.",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "nome": {"type": "string", "description": "Nome oficial em inglês, exatamente como impresso."},
+                    "jogo": {"type": "string", "enum": JOGOS},
+                },
+                "required": ["nome", "jogo"],
+            },
+        },
     },
-    "required": ["publicar", "motivo", "titulo", "linha_fina", "corpo", "tipo", "tags", "jogo"],
+    "required": ["publicar", "motivo", "titulo", "linha_fina", "corpo", "tipo", "tags", "jogo", "cartas"],
 }
 
 
@@ -436,25 +451,36 @@ class CotaEsgotada(Exception):
 GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/interactions"
 
 
+ESGOTADOS: set[str] = set()   # modelos que bateram o limite diário nesta rodada
+ESQUEMA_ATIVO = ESQUEMA       # troca para a versão sem "cartas" se a API recusar o esquema
+
+
+def _sem_cartas(esq: dict) -> dict:
+    return {**esq, "properties": {k: v for k, v in esq["properties"].items() if k != "cartas"},
+            "required": [k for k in esq["required"] if k != "cartas"]}
+
+
 def chamar_gemini(chave: str, pedido: str) -> dict:
-    """Tenta cada modelo grátis em ordem; se um estiver sobrecarregado ou sem cota, passa para o próximo."""
-    global INICIO_MODELO
-    cota_zerada = INICIO_MODELO
+    """Tenta cada modelo grátis em ordem; pula os que estão sem cota do dia e espera um pouco pelos ocupados."""
+    global INICIO_MODELO, ESQUEMA_ATIVO
     for n, modelo in enumerate(MODELOS[INICIO_MODELO:], start=INICIO_MODELO):
-        corpo = {
-            "model": modelo,
-            "system_instruction": SISTEMA,
-            "input": pedido,
-            "response_format": {"type": "text", "mime_type": "application/json", "schema": ESQUEMA},
-            "generation_config": {"thinking_level": "low", "max_output_tokens": 8192},
-        }
-        req = urllib.request.Request(
-            GEMINI_URL,
-            data=json.dumps(corpo).encode(),
-            method="POST",
-            headers={"x-goog-api-key": chave, "Content-Type": "application/json", "Api-Revision": "2026-05-20"},
-        )
-        for tentativa in range(2):
+        if modelo in ESGOTADOS:
+            continue
+        tentativa = 0
+        while tentativa < 2:
+            corpo = {
+                "model": modelo,
+                "system_instruction": SISTEMA,
+                "input": pedido,
+                "response_format": {"type": "text", "mime_type": "application/json", "schema": ESQUEMA_ATIVO},
+                "generation_config": {"thinking_level": "low", "max_output_tokens": 8192},
+            }
+            req = urllib.request.Request(
+                GEMINI_URL,
+                data=json.dumps(corpo).encode(),
+                method="POST",
+                headers={"x-goog-api-key": chave, "Content-Type": "application/json", "Api-Revision": "2026-05-20"},
+            )
             try:
                 with urllib.request.urlopen(req, timeout=240) as r:  # o plano grátis pode demorar
                     return json.loads(r.read())
@@ -464,24 +490,31 @@ def chamar_gemini(chave: str, pedido: str) -> dict:
                 except (ValueError, AttributeError):
                     erro = {}
                 codigo = str(erro.get("code") or erro.get("status") or "")
-                if e.code == 429 and codigo in ("quota_exceeded", "RESOURCE_EXHAUSTED"):
-                    cota_zerada += 1
+                mensagem = str(erro.get("message", ""))
+                # limite diário (plano grátis: cerca de 20 pedidos por dia por modelo): não adianta esperar
+                if e.code == 429 and (codigo in ("quota_exceeded", "RESOURCE_EXHAUSTED") or re.search(r"(?i)per day|daily", mensagem)):
+                    ESGOTADOS.add(modelo)
                     print(f"     ~ cota do dia esgotada no {modelo}")
-                    INICIO_MODELO = max(INICIO_MODELO, min(n + 1, len(MODELOS) - 1))
                     break
+                # rede de segurança: se a API recusar o esquema com "cartas", segue no formato antigo
+                if e.code == 400 and ESQUEMA_ATIVO is ESQUEMA and re.search(r"(?i)schema|response_format", mensagem):
+                    print(f"     ~ API recusou o esquema com cartas ({mensagem[:120]}); seguindo sem cartas")
+                    ESQUEMA_ATIVO = _sem_cartas(ESQUEMA)
+                    continue
                 if e.code in (429, 500, 503):
-                    if tentativa == 0:
+                    tentativa += 1
+                    if tentativa == 1:
                         print(f"     ~ {modelo} ocupado ({e.code} {codigo}), tentando de novo em 30s")
                         time.sleep(30)
                         continue
                     print(f"     ~ {modelo} segue ocupado, passando para o modelo reserva")
                     INICIO_MODELO = max(INICIO_MODELO, min(n + 1, len(MODELOS) - 1))  # resto da rodada vai direto ao reserva
                     break
-                raise RuntimeError(f"erro da API ({e.code} {codigo}): {erro.get('message', '')[:200]}")
+                raise RuntimeError(f"erro da API ({e.code} {codigo}): {mensagem[:200]}")
             except (TimeoutError, urllib.error.URLError) as e:
                 print(f"     ~ {modelo} não respondeu ({e}), passando para o modelo reserva")
                 break
-    if cota_zerada == len(MODELOS):
+    if all(m in ESGOTADOS for m in MODELOS):
         raise CotaEsgotada("todos os modelos grátis atingiram a cota do dia")
     INICIO_MODELO = 0  # todos ocupados: no próximo pedido volta a tentar o principal, que pode ter se recuperado
     raise RuntimeError("todos os modelos grátis estão indisponíveis agora")
@@ -515,8 +548,10 @@ def redigir(chave: str, editoria: str, grupo: list[dict], aviso_extra: str = "")
     except json.JSONDecodeError:
         print("     ! JSON inválido na resposta")
         return None
-    materia.setdefault("jogo", "") if isinstance(materia, dict) else None
-    if not isinstance(materia, dict) or any(k not in materia for k in ESQUEMA["required"]):
+    if isinstance(materia, dict):
+        materia.setdefault("jogo", "")
+        materia.setdefault("cartas", [])
+    if not isinstance(materia, dict) or any(k not in materia for k in ESQUEMA_ATIVO["required"]):
         print("     ! resposta sem todos os campos")
         return None
     if materia["tipo"] not in ESQUEMA["properties"]["tipo"]["enum"]:
@@ -608,6 +643,9 @@ def main() -> None:
                 print(f"     - repetida, já temos: {repetida[:70]}")
                 continue
 
+            cartas = buscar_cartas(materia.get("cartas") if isinstance(materia.get("cartas"), list) else [])
+            if cartas:
+                print(f"     ¤ cartas: {', '.join(c['nome'] for c in cartas)}")
             agora = dt.datetime.now(dt.timezone.utc)
             uid = hashlib.sha1(g[0]["link"].encode()).hexdigest()[:8]
             novas.append({
@@ -620,7 +658,8 @@ def main() -> None:
                 "tags": materia["tags"][:5],
                 "publicado_em": agora.isoformat(timespec="seconds"),
                 "fontes": fontes_unicas(g),
-                "imagem": (escolher_imagem(g) or imagem_parecida(materia, g, pool)
+                "cartas": cartas,
+                "imagem": (escolher_imagem(g) or capa_da_carta(cartas) or imagem_parecida(materia, g, pool)
                            or imagem_steam(materia.get("jogo", "")) or imagem_wikipedia([materia.get("jogo", "")] + materia["tags"])),
                 "titulo_fonte": g[0]["titulo"],
                 "conferida_por": len({normalizar(f).strip() for f in fontes_g}),
