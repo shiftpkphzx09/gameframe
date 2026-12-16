@@ -331,21 +331,29 @@ def conferido(grupo: list[dict]) -> bool:
     return len(fontes_distintas) >= 2 or any(i["confiavel"] for i in grupo)
 
 
+EVENTOS = re.compile(
+    r"\b(evento|torneio|campeonato|campe[aã]o|campe[oõ]es|regional|regionais|nacional|mundial|circuito|etapa|final|"
+    r"ligafest|pr[eé]-?lan[cç]amento|pr[eé]-?release|lan[cç]amento oficial|festival|convention|"
+    r"tournament|championship|champion|worlds|world championship|regionals?|nationals?|pro tour|grand prix|"
+    r"spotlight|open|invitational|qualifier|top 8|prerelease|ycs|wcs|rcq|store championship)\b", re.I)
+
+
 def pontuar(grupo: list[dict], editoria: str = "") -> float:
     fontes_distintas = len({normalizar(i["fonte"]) for i in grupo})
-    # Card Games: as matérias da Liga (LigaMagic, LigaPokemon...) vão na frente
-    # ...e também as matérias de outros portais sobre a Liga (LigaFest, Circuito LigaMagic...)
-    liga = editoria == "cards" and any(e_liga(i) or re.search(r"(?i)\bliga ?(magic|fest|pok[eé]mon|yugioh|onepiece|lorcana)", i["titulo"])
-                                       for i in grupo)
+    # Card Games: eventos e torneios na frente (LigaFest, regionais, Worlds, pré-lançamentos...);
+    # a Liga conta como mais uma fonte brasileira, com um pequeno empurrão
+    texto = " ".join(i["titulo"] + " " + i["resumo"][:300] for i in grupo)
+    evento = editoria == "cards" and bool(EVENTOS.search(texto))
+    liga = editoria == "cards" and any(e_liga(i) for i in grupo)
     direta = any("news.google.com" not in i["link"] for i in grupo)  # fonte direta = texto completo e imagem
     brasil = any(i.get("br") for i in grupo)  # foco do portal: cena brasileira na frente
     return (fontes_distintas * 4 + any(i["confiavel"] for i in grupo) + 1.5 * direta
-            + 0.5 * any(i.get("imagem") for i in grupo) + 3 * brasil + 8 * liga)
+            + 0.5 * any(i.get("imagem") for i in grupo) + 3 * brasil + 5 * evento + 1 * liga)
 
 
 NAO_NOTICIA = re.compile(
     r"\b(podcast|replay|review|an[aá]lise|unboxing|quiz|hor[oó]scopo|free to watch|watch on|cupom|cupons|sitewide|how to|ranked|tier list|guide|guia|"
-    r"como (fazer|conseguir|obter|desbloquear|encontrar)|the \d+ best|os \d+ melhores|walkthrough|detonado|decks de|artigos e not[ií]cias de|faqs?|value report|episode|epis[oó]dio|s\d+ ?e\d+|deck (magic|pok[eé]mon|yu-gi-oh|one piece|lorcana))\b|\d+% off\b", re.I)
+    r"como (fazer|conseguir|obter|desbloquear|encontrar)|the \d+ best|os \d+ melhores|walkthrough|detonado|decks de|artigos e not[ií]cias de|faqs?|value report|episode|epis[oó]dio|s\d+ ?e\d+|deck (magic|pok[eé]mon|yu-gi-oh|one piece|lorcana))\b|\d+% off\b|\bvs\.? [^|]+\|", re.I)
 
 
 GAMES = re.compile(
@@ -647,8 +655,20 @@ def redigir(chave: dict, editoria: str, grupo: list[dict], aviso_extra: str = ""
         + (f"\nTrecho da matéria original: {i['texto']}" if i.get("texto") else "")
         for k, i in enumerate(grupo[:6])
     )
+    regional = ""
+    if editoria == "cards":
+        regional = (
+            "\n\nCOMO ESCREVER PARA O LEITOR BRASILEIRO DE CARD GAMES:\n"
+            "- Se as fontes estiverem em inglês, escreva tudo em português claro, sem tradução literal nem frases truncadas.\n"
+            "- Nomes de cartas, coleções e mecânicas: mantenha o nome oficial em inglês, como os jogadores brasileiros falam; "
+            "se a coleção tiver nome oficial em português citado nas fontes, mencione os dois na primeira vez.\n"
+            "- Explique em poucas palavras termos que o leitor casual pode não conhecer (ex.: banimento, Commander, meta, booster).\n"
+            "- Diga o que muda para quem joga no Brasil quando as fontes permitirem (lançamento ou evento no Brasil, versão em português). "
+            "Se as fontes não disserem nada sobre o Brasil, não invente: não cite datas, preços ou disponibilidade brasileiros.\n"
+            "- Eventos e torneios: destaque quando, onde, formato, premiação e resultados, se estiverem nas fontes."
+        )
     pedido = (
-        f"Editoria: {EDITORIAS[editoria]}\n\nMaterial apurado de {len(grupo)} fonte(s):\n\n{material}\n\n"
+        f"Editoria: {EDITORIAS[editoria]}{regional}\n\nMaterial apurado de {len(grupo)} fonte(s):\n\n{material}\n\n"
         "Escreva a matéria do GameFrame sobre esse assunto." + (f"\n\nATENÇÃO: {aviso_extra}" if aviso_extra else "")
     )
     try:
