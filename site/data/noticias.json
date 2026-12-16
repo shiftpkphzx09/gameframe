@@ -810,7 +810,9 @@
   },
   "titulo_fonte": "Warcraft Reveals Commander's Future",
   "conferida_por": 1,
-  "ia": "groq"
+  "ia": "groq",
+  "oculta": true,
+  "editado_em": "2026-12-16T22:42:40+00:00"
  },
  {
   "id": "commander-clash-ao-vivo-na-magiccon-atlanta-gera-caos-entre-o-publico-c220812d",
