@@ -161,8 +161,55 @@ def imagem_valida(url: str) -> str:
         url = "https:" + url
     if not url.startswith("https://") or IMAGEM_RUIM.search(url):
         return ""
-    # miniaturas pequenas (ex.: ?w=300) viram a versão grande, boa para manchete
-    return re.sub(r"([?&](?:w|width)=)([1-5]\d{2})\b", r"\g<1>1200", url)
+    return versao_grande(url)
+
+
+def versao_grande(url: str) -> str:
+    """Feeds costumam mandar miniaturas; troca pelo endereço da imagem grande do mesmo arquivo."""
+    # ?w=300 / ?width=300
+    url = re.sub(r"([?&](?:w|width)=)([1-5]\d{2})\b", r"\g<1>1200", url)
+    # Blogger/Google (GameBlast, Nintendo Blast): .../s72-w640-h366-c/arquivo.jpg ou ...=s72-c
+    if re.search(r"(blogger\.googleusercontent|bp\.blogspot|googleusercontent)\.com", url):
+        url = re.sub(r"/(?:[swh]\d+[\w-]*)/(?=[^/]+$)", "/s1600/", url)
+        url = re.sub(r"=[swh]\d+[\w-]*$", "=s1600", url)
+    # WordPress: arquivo-100x56.jpg -> arquivo.jpg (o original)
+    url = re.sub(r"-\d{2,3}x\d{2,3}(\.(?:jpe?g|png|webp))(\?.*)?$", r"\1", url, flags=re.I)
+    return url
+
+
+LARGURA_MINIMA = 640
+_medidas: dict[str, tuple[int, int]] = {}
+
+
+def medir_imagem(url: str) -> tuple[int, int]:
+    """Largura e altura reais, lendo só o começo do arquivo. (0, 0) se não abrir sem login/referência,
+    como o leitor vai abrir (sites que bloqueiam imagem usada fora deles aparecem quebrados)."""
+    if url in _medidas:
+        return _medidas[url]
+    medida = (0, 0)
+    try:
+        from PIL import ImageFile
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; GameFrameBot/1.0)"})
+        with urllib.request.urlopen(req, timeout=15) as r:
+            if r.headers.get_content_type().startswith("image/"):
+                p = ImageFile.Parser()
+                for _ in range(64):  # até 1 MB
+                    bloco = r.read(16384)
+                    if not bloco:
+                        break
+                    p.feed(bloco)
+                    if p.image:
+                        medida = p.image.size
+                        break
+    except Exception:
+        pass
+    _medidas[url] = medida
+    return medida
+
+
+def imagem_boa(url: str) -> bool:
+    w, h = medir_imagem(url)
+    return w >= LARGURA_MINIMA and h >= 300
 
 
 def ler_pagina(url: str) -> tuple[str, str]:
@@ -204,22 +251,26 @@ def enriquecer(grupo: list[dict]) -> None:
 
 def escolher_imagem(grupo: list[dict]) -> dict | None:
     """Imagem da manchete: de uma fonte confiável, se houver; sempre com crédito e link."""
-    for i in sorted(grupo, key=lambda x: not x["confiavel"]):
-        if i.get("imagem"):
+    ordem = sorted(grupo, key=lambda x: not x["confiavel"])
+    for i in ordem:
+        if i.get("imagem") and imagem_boa(i["imagem"]):
             return {"url": i["imagem"], "credito": i["fonte"], "link": i["link"]}
+    # a imagem do feed era miniatura ou bloqueada: tenta a de compartilhamento da página da matéria
+    for i in ordem[:4]:
+        _, img = ler_pagina(i["link"])
+        if img and img != i.get("imagem") and imagem_boa(img):
+            return {"url": img, "credito": i["fonte"], "link": i["link"]}
     return None
 
 
 def imagem_parecida(materia: dict, grupo: list[dict], pool: list[dict]) -> dict | None:
     """A mesma notícia publicada por outro veículo (de qualquer editoria) que tenha imagem."""
     alvos = [tokens(materia["titulo"])] + [i["tokens"] for i in grupo[:3]]
-    melhor, nota = None, 0.0
-    for i in pool:
-        n = max(similaridade(i["tokens"], a) for a in alvos)
-        if n > nota:
-            melhor, nota = i, n
-    if melhor and nota >= 0.3:
-        return {"url": melhor["imagem"], "credito": melhor["fonte"], "link": melhor["link"]}
+    notas = sorted(((max(similaridade(i["tokens"], a) for a in alvos), k) for k, i in enumerate(pool)), reverse=True)
+    for nota, k in notas[:5]:
+        i = pool[k]
+        if nota >= 0.3 and imagem_boa(i["imagem"]):
+            return {"url": i["imagem"], "credito": i["fonte"], "link": i["link"]}
     return None
 
 
@@ -240,8 +291,19 @@ def imagem_steam(jogo: str) -> dict | None:
     edicao = {"remastered", "remake", "definitive", "edition", "complete", "goty", "enhanced", "deluxe", "classic", "hd", "tm"}
     parecidos = [it for it, nome in nomes if nome and set(alvo) <= set(nome) and set(nome) - set(alvo) <= edicao]
     for it in (exatos or parecidos)[:1]:
+        # captura oficial em Full HD; o header.jpg tem só 460x215 e fica borrado na manchete
+        imagem = ""
+        try:
+            info = json.loads(baixar(f"https://store.steampowered.com/api/appdetails?appids={it['id']}&l=english"))
+            fotos = info.get(str(it["id"]), {}).get("data", {}).get("screenshots", [])
+            imagem = next((f["path_full"].split("?")[0] for f in fotos if f.get("path_full")), "")
+        except Exception:
+            pass
+        imagem = imagem or f"https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/{it['id']}/library_hero.jpg"
+        if not imagem_boa(imagem):
+            return None
         return {
-            "url": f"https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/{it['id']}/header.jpg",
+            "url": imagem,
             "credito": "Divulgação via Steam",
             "link": f"https://store.steampowered.com/app/{it['id']}/",
             "jogo": it.get("name", ""),
@@ -284,8 +346,8 @@ def imagem_wikipedia(termos: list[str]) -> dict | None:
         info = next(iter(paginas.values())).get("imageinfo", [{}])[0]
         meta = info.get("extmetadata", {})
         licenca = meta.get("LicenseShortName", {}).get("value", "")
-        if not licenca or not info.get("thumburl"):
-            continue  # sem licença clara (ou não está no Commons): não usa
+        if not licenca or not info.get("thumburl") or not imagem_boa(info["thumburl"]):
+            continue  # sem licença clara (ou não está no Commons) ou pequena demais: não usa
         autor = limpar_html(meta.get("Artist", {}).get("value", "")) or "autor desconhecido"
         return {
             "url": info["thumburl"],
@@ -852,7 +914,8 @@ def escrever(chave: dict, editoria: str, g: list[dict], ja_temos: list[dict], po
         "fontes": fontes_unicas(g),
         "cartas": cartas,
         "imagem": (escolher_imagem(g) or capa_da_carta(cartas) or imagem_parecida(materia, g, pool)
-                   or imagem_steam(materia.get("jogo", "")) or imagem_wikipedia([materia.get("jogo", "")] + materia["tags"])),
+                   or imagem_steam(materia.get("jogo", "")) or imagem_wikipedia([materia.get("jogo", "")])),
+        # wikipedia só pelo nome do jogo: pelas tags já veio foto sem relação (tag "Holiday" -> um político)
         "titulo_fonte": g[0]["titulo"],
         "conferida_por": len({normalizar(i["fonte"]).strip() for i in g}),
         "ia": materia.get("_ia", ""),

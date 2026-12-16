@@ -20,13 +20,19 @@ function capa(ed, id) {
     <g${vira}>${arte}</g></svg>`;
 }
 
-/* imagem de manchete que não carregou: some, junto com o crédito, e fica a capa ilustrada */
+/* imagem de manchete que não carregou, ou pequena demais (ficaria borrada esticada): some, junto
+   com o crédito, e fica a capa ilustrada. Imagens de carta são verticais e menores por natureza. */
+const tirar = t => {
+  if (t.nextElementSibling?.classList.contains('credito')) t.nextElementSibling.remove();
+  t.remove();
+};
 document.addEventListener('error', e => {
   const t = e.target;
-  if (t.tagName === 'IMG' && t.closest('.capa')) {
-    if (t.nextElementSibling?.classList.contains('credito')) t.nextElementSibling.remove();
-    t.remove();
-  }
+  if (t.tagName === 'IMG' && t.closest('.capa')) tirar(t);
+}, true);
+document.addEventListener('load', e => {
+  const t = e.target;
+  if (t.tagName === 'IMG' && t.closest('.capa') && !t.classList.contains('img-carta') && t.naturalWidth < 480) tirar(t);
 }, true);
 
 /* páginas estáticas: <div class="capa" data-capa="brasil" data-id="..."> recebe a ilustração por baixo da imagem */
