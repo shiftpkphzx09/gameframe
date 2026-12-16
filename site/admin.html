@@ -155,10 +155,10 @@ $('b-rodar').addEventListener('click', async () => {
   try {
     const r = await gh(`/actions/workflows/${WF}/dispatches`, { method: 'POST', body: JSON.stringify({ ref: 'main', inputs: { por_editoria: $('qtd').value } }) });
     if (r.status === 204) {
-      aviso($('m-painel'), 'Pronto! O robô começou. Leva uns 5 a 15 minutos para as matérias aparecerem no site.', 'ok');
+      aviso($('m-painel'), 'Pronto! O robô começou. Uma rodada leva de 20 a 50 minutos (o Gemini grátis é lento); as matérias entram no site sozinhas no fim.', 'ok');
       setTimeout(carregarRuns, 4000);
     } else if (r.status === 403) {
-      throw new Error('O token não tem permissão "Actions: Read and write".');
+      throw new Error('O token só tem permissão de leitura. No GitHub, edite o token: em Repository access escolha "Only select repositories" com o gameframe, e em Permissions deixe "Actions" em "Read and write". Depois clique em Update e tente de novo (não precisa colar o token outra vez).');
     } else throw new Error(`O GitHub respondeu ${r.status}.`);
   } catch (err) { aviso($('m-painel'), err.message || 'Sem conexão com o GitHub.', 'erro'); b.disabled = false; }
 });
