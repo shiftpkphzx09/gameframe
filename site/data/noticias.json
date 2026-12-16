@@ -1,5 +1,424 @@
 [
  {
+  "id": "tiny-harbor-chega-ao-switch-em-14-01-2027-mago-hyperdelicious-edition-61e6b61d",
+  "editoria": "brasil",
+  "titulo": "Tiny Harbor chega ao Switch em 14/01/2027; Mago: Hyperdelicious Edition chega em 28/01/2027",
+  "linha_fina": "Dois títulos pixel‑art anunciam estreia no início de 2027 para consoles da Nintendo e da Sony, com novidades e preços ainda a confirmar no Brasil.",
+  "corpo": [
+   "A distribuidora EdCorp e a desenvolvedora Galago Group confirmaram que o simulador de gestão pesqueira *Tiny Harbor* será lançado digitalmente para Nintendo Switch e Switch 2 em 14 de janeiro de 2027. O game traz a história de Sidney, que abandona a vida urbana para revitalizar um pequeno porto ao lado da sua gata Captain Sally, oferecendo tanto controle manual das atividades de pesca quanto opções de automação. O título será vendido na Nintendo eShop dos EUA por US$ 5,99; ainda não há preço definido para o mercado brasileiro, e a localização em português está confirmada apenas para a versão de PC.",
+   "Mago: Hyperdelicious Edition, a versão definitiva do clássico de plataforma 2D da Dream Potion Games, chega ao Nintendo Switch e ao PlayStation 5 em 28 de janeiro de 2027, segundo anúncios da Abonico Game Works, Selecta Play, Hidden Trap, Dream Potion Games e Resistance Studio. A edição traz um novo Mundo dos Sonhos com chefões, masmorras e mecânicas de “sonho vs pesadelo”, um modo fácil que dobra a vida e impede mortes instantâneas, além de corrida automática opcional. Versões para PlayStation 4, Xbox Series X|S e Xbox One ainda não têm data de lançamento confirmada.",
+   "Para o público brasileiro, os lançamentos ocorrerão nas mesmas datas, considerando o fuso de Brasília (UTC‑3). O preço de US$ 5,99 do *Tiny Harbor* deve ser convertido em reais quando a eShop local publicar o valor, mas ainda não há indicação oficial. Ambas as obras seguem a estética pixel‑art e prometem atrair fãs de jogos indie que buscam experiências sem pressa e com toque nostálgico."
+  ],
+  "tipo": "anuncio",
+  "tags": [
+   "switch",
+   "playstation5",
+   "indie",
+   "galago group",
+   "dream potion games"
+  ],
+  "publicado_em": "2026-12-16T02:55:12+00:00",
+  "fontes": [
+   {
+    "nome": "Nintendo Blast",
+    "link": "https://www.nintendoblast.com.br/2026/12/tiny-harbor-sera-lancado-14-janeiro-2027-switch-switch2.html"
+   },
+   {
+    "nome": "GameBlast",
+    "link": "https://www.gameblast.com.br/2026/12/mago-hyperdelicious-edition-sera-lancado-em -8-de-janeiro -e-2027-para-playstation-5-e-nintendo-switch.html"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnZiHNbe-b2qYgC9NKy16GEL3qqhyDmvJeUFsEdVVtqKKfZn-QZ5WQS8hqQytEZdF8nWySPiVbt7-nfF1WDkJLfERE_X-FLqt7Jax1MMSOaefQkvW6B0r5oaL6LBWynYJNotpH7g1j_OR3MPwcYw39kpwmZpILvKc0PmCnyKPjC_8Cof5rqkWkW3h05KE/s72-w640-h366-c/Tiny-Harbor.jpg",
+   "credito": "Nintendo Blast",
+   "link": "https://www.nintendoblast.com.br/2026/12/tiny-harbor-sera-lancado-14-janeiro-2027-switch-switch2.html"
+  },
+  "titulo_fonte": "Tiny Harbor será lançado em 14 de janeiro de 2027 para Switch e Switch 2",
+  "conferida_por": 2,
+  "ia": "groq"
+ },
+ {
+  "id": "cd-projekt-red-diz-que-ainda-e-cedo-para-confirmar-witcher-4-no-switch-25a01b3a",
+  "editoria": "mundo",
+  "titulo": "CD Projekt Red diz que ainda é cedo para confirmar Witcher 4 no Switch 2",
+  "linha_fina": "CFO afirma que a desenvolvedora não descarta, mas ainda não tem detalhes sobre versão para o novo console da Nintendo.",
+  "corpo": [
+   "A CD Projekt Red deixou claro nesta quinta-feira, durante a teleconferência de resultados, que ainda é prematuro falar sobre a presença de The Witcher 4 no Nintendo Switch 2. O CFO Piotr Nielubowicz afirmou que a empresa prefere garantir que seus lançamentos alcancem o maior público possível, mas que ainda não há decisão definida.",
+   "A declaração vem depois de muita especulação entre fãs que notaram a ausência do logo da Switch 2 na apresentação do título no Game Awards 2026. Embora a CDPR não tenha descartado a possibilidade, o comentário indica que a viabilidade técnica ainda está em avaliação.",
+   "Vale lembrar que The Witcher 3 chegou ao Switch original em 2019, dois anos após o lançamento da plataforma, e que Cyberpunk 2077 foi um dos títulos de estreia do Switch 2. Essas precedentes mostram que a empresa já encontrou jeitos de adaptar seus RPGs para o hardware portátil da Nintendo, ainda que com concessões gráficas.",
+   "Entretanto, o Switch 2 traz desafios diferentes: o processador e a GPU têm que operar tanto em modo dock quanto portátil, o que pode exigir mais tempo e recursos para equilibrar a performance com a qualidade esperada pela CDPR. Até que a companhia confirme um plano, os fãs terão que aguardar até o lançamento previsto para 2028."
+  ],
+  "tipo": "rumor",
+  "tags": [
+   "witcher",
+   "cdprojekt",
+   "nintendo",
+   "switch2",
+   "rpg"
+  ],
+  "publicado_em": "2026-12-16T02:55:21+00:00",
+  "fontes": [
+   {
+    "nome": "GamesRadar",
+    "link": "https://www.gamesradar.com/games/the-witcher/cd-projekt-red-says-its-too-early-to-say-if-the-witcher-4-will-be-on-switch-2-but-we-want-our-releases-to-reach-the-broadest-possible-audiences/"
+   },
+   {
+    "nome": "Nintendo Life",
+    "link": "https://www.nintendolife.com/news/2026/12/cd-projekt-red-says-its-too-early-to-talk-about-the-witcher-4-on-switch-2"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://cdn.mos.cms.futurecdn.net/b8nyaGhHxxyrYLuenzgzej-1920-80.jpg",
+   "credito": "GamesRadar",
+   "link": "https://www.gamesradar.com/games/the-witcher/cd-projekt-red-says-its-too-early-to-say-if-the-witcher-4-will-be-on-switch-2-but-we-want-our-releases-to-reach-the-broadest-possible-audiences/"
+  },
+  "titulo_fonte": "CD Projekt Red says it's \"too early\" to say if The Witcher 4 will be on Switch 2",
+  "conferida_por": 2,
+  "ia": "groq"
+ },
+ {
+  "id": "muramasa-revenant-blades-exibe-trailer-de-the-tale-of-momohime-e-revel-856eb000",
+  "editoria": "brasil",
+  "titulo": "Muramasa: Revenant Blades exibe trailer de 'The Tale of Momohime' e revela detalhes da heroína",
+  "linha_fina": "Marvelous lança novo vídeo mostrando a jornada da nobre Momohime, uma das seis histórias jogáveis.",
+  "corpo": [
+   "A Marvelous, junto à desenvolvedora Vanillaware, divulgou nesta quinta‑feira (15/12) um novo trailer de Muramasa: Revenant Blades, destacando a história \"The Tale of Momohime\". O vídeo apresenta a jogabilidade em rolagem lateral do RPG de ação e reforça que a jornada de Momohime será uma das seis campanhas disponíveis no título, que tem data de lançamento marcada para 4 de fevereiro de 2027 nos consoles PlayStation 5, Nintendo Switch, Nintendo Switch 2 e para PC via Steam.",
+   "Momohime, nobre do Domínio de Narukami na província de Mino, surge como uma personagem jogável com visual comparado a uma flor em plena floração ou à neve recém‑caída. O enredo revela que um espírito maligno a possui, forçando-a a fugir do castelo sem deixar rastros. A trama promete envolver o jogador em uma busca para libertar a heroína e dominar as lâminas demoníacas que lhe foram confiadas.",
+   "O jogo permite alternar livremente entre três tipos de espada — ágeis, longas e poderosas — cada uma com habilidades exclusivas. Com 108 técnicas diferentes, os jogadores podem montar combos e ataques de longo alcance, moldando um estilo de combate próprio. O trailer reforça que, ao chegar ao Brasil na mesma data, Muramasa: Revenant Blades trará toda essa profundidade tanto nos consoles quanto no PC."
+  ],
+  "tipo": "anuncio",
+  "tags": [
+   "Muramasa: Revenant Blades",
+   "PlayStation 5",
+   "Nintendo Switch",
+   "PC",
+   "Marvelous"
+  ],
+  "publicado_em": "2026-12-16T02:55:37+00:00",
+  "fontes": [
+   {
+    "nome": "GameBlast",
+    "link": "https://www.gameblast.com.br/2026/12/muramasa-revenant-blades-recebe-novo-trailer-da-historia-the-tale-of-momohime.html"
+   },
+   {
+    "nome": "Nintendo Blast",
+    "link": "https://www.nintendoblast.com.br/2026/12/muramasa-revenant-blades-recebe-novo-trailer-the-tale-of-momohime.html"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiFDkUkVTaL4jMEJEBXk7ojjlxLXoQ7MCMLNrYAUkraKgXN0II2-QnGDV4dxuGDlbkd4iKbOYiRMlN49sEaHoRxw2yEaesCagpRqZuaAhzqWAacHXh4RrFbU-i8ET0DEbK8j57qcxkEXtCIR0YX49jQmdgJfM-Q0N6F-NgU2rcgIaXQI1tMgmP-zd838Hw/s72-w640-h360-c/gameblast-muramasa-revenant-blade-the-tale-of-momohime.jpg",
+   "credito": "GameBlast",
+   "link": "https://www.gameblast.com.br/2026/12/muramasa-revenant-blades-recebe-novo-trailer-da-historia-the-tale-of-momohime.html"
+  },
+  "titulo_fonte": "Muramasa: Revenant Blades recebe novo trailer da história \"The Tale of Momohime\"",
+  "conferida_por": 2,
+  "ia": "groq"
+ },
+ {
+  "id": "analista-preve-spin-off-da-xbox-para-2027-ae2fe69e",
+  "editoria": "mundo",
+  "titulo": "Analista prevê spin‑off da Xbox para 2027",
+  "linha_fina": "Especialista da Alinea Analytics diz que Microsoft deve iniciar a separação da divisão.",
+  "corpo": [
+   "Rhys Elliott, da Alinea Analytics, postou em rede social que a Microsoft deve iniciar, ainda em 2027, o processo de spin‑off da Xbox. O analista afirma que a empresa está deixando de ser apenas um negócio de consoles para se tornar um publicador independente, com foco em títulos de maior rentabilidade.",
+   "A previsão surge num momento em que a Xbox passou por um “reset” intenso: milhares de demissões, cancelamento de projetos e venda de estúdios foram anunciados desde a chegada da nova CEO, Asha Sharma, ex‑Meta e Instacart. Esses movimentos, segundo Elliott, podem ser parte de um plano maior de desmembramento.",
+   "Elliott argumenta que, como parte de uma gigante de tecnologia, a Xbox tem dificuldades para conciliar o modelo de entretenimento orientado a hits com as prioridades de margem da Microsoft. Separar a divisão libertaria a marca das exigências do Azure e do Windows, permitindo um foco mais “game‑first”, como o da era clássica da Xbox.",
+   "Até o momento, a Microsoft não confirmou nenhum plano oficial de spin‑off. A própria Sharma já declarou que a Xbox “não está à venda”, embora tenha admitido que “o plano é o plano até que deixe de ser”. Assim, a previsão de Elliott permanece um rumor que pode influenciar o debate sobre o futuro da plataforma no Brasil e no mundo."
+  ],
+  "tipo": "rumor",
+  "tags": [
+   "Xbox",
+   "Microsoft",
+   "gaming",
+   "industry",
+   "analise"
+  ],
+  "publicado_em": "2026-12-16T02:55:59+00:00",
+  "fontes": [
+   {
+    "nome": "GamesRadar",
+    "link": "https://www.gamesradar.com/games/analyst-predicts-microsoft-will-kick-off-plans-to-spin-off-xbox-in-2027/"
+   },
+   {
+    "nome": "GameSpot",
+    "link": "https://www.gamespot.com/articles/xbox-will-begin-spin-off-process-in-2027-analyst-predicts/"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://cdn.mos.cms.futurecdn.net/mm3HQX5Sh5mqbuZTgfGBsn-1920-80.jpg",
+   "credito": "GamesRadar",
+   "link": "https://www.gamesradar.com/games/analyst-predicts-microsoft-will-kick-off-plans-to-spin-off-xbox-in-2027/"
+  },
+  "titulo_fonte": "Analyst predicts Microsoft will \"kick off plans to spin off Xbox\" in 2027",
+  "conferida_por": 2,
+  "ia": "groq"
+ },
+ {
+  "id": "magic-the-gathering-lanca-carta-promocional-de-natal-2026-7a2ac117",
+  "editoria": "cards",
+  "titulo": "Magic: The Gathering lança carta promocional de Natal 2026",
+  "linha_fina": "Wizards of the Coast revela a nova carta temática para as festas de fim de ano.",
+  "corpo": [
+   "A Wizards of the Coast confirmou a existência de uma carta promocional para a temporada de festas de 2026, parte da tradicional linha de lançamentos especiais de Magic: The Gathering. A informação foi divulgada em comunicados oficiais publicados em 14 de dezembro de 2026 pelos canais da própria Magic e parceiros como a Star City Games.",
+   "Ainda não foram revelados detalhes como nome da carta, arte, mecânicas ou data de distribuição. Os fãs da comunidade aguardam novos anúncios para saber como a carta será integrada aos formatos competitivos e quais produtos poderão incluí‑la."
+  ],
+  "tipo": "anuncio",
+  "tags": [
+   "magic",
+   "mtg",
+   "promo",
+   "holiday"
+  ],
+  "publicado_em": "2026-12-16T02:56:17+00:00",
+  "fontes": [
+   {
+    "nome": "Star City Games",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOajU0RGVjOXdzX2F1dW1DQktPdlEzek92Yzl5dVczUGY3R1hVejNRS09hbG5rNUNPajY3Ymp2T3RaZzJ1bjBFV1IzeHdwbWJ0SzRIdDUtLWRRc1dObEZKWGZrM2RvTkJ3c193bXB2Y1VOYzh5VTAwS0ZLbGJSMXNNNFlzYlBOb2dseHdvLV9od1h2VEhtRVc1VDJRZmtNeDZrdUtxaG41MGd3bUQtcnc?oc=5"
+   },
+   {
+    "nome": "Magic: The Gathering",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVkxrYVNWT2JtR2x2cnMzcnJkLWFmbC1lcWZkenJWS3AzNWFpOHF3UTdDTTMwMVFUSHVnUzhZSElXU2ROV09RT0pPQVZFbm9TaV9WR3phOVphX3lFNUMwYXhyMVVKRGRqVzV0dVVEVi1nSlBER2F0ZmdySVpEdnR1Mi1KS281SUpSSmMyLS1wbjFRQ3psYzcyRFV2eUtzcUk?oc=5"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Fernando_Holiday_em_seu_gabinete.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "credito": "Fernando Holiday Silva Bispo / CC BY-SA 4.0, via Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Fernando_Holiday_em_seu_gabinete.jpg",
+   "tema": "Fernando Holiday"
+  },
+  "titulo_fonte": "Magic’s 2026 Holiday Promo Card Is Perfect For Foodies",
+  "conferida_por": 2,
+  "ia": "groq"
+ },
+ {
+  "id": "terranigma-volta-em-remaster-com-novo-trailer-e-arranjos-musicais-c571ccd7",
+  "editoria": "brasil",
+  "titulo": "Terranigma volta em remaster com novo trailer e arranjos musicais",
+  "linha_fina": "Remaster chega em 14 de janeiro de 2027 para PC, PS5, Xbox Series, Switch e Switch 2, com duas faixas revisitas pelos compositores originais.",
+  "corpo": [
+   "A Clear River Games divulgou um trailer oficial da remasterização de *Terranigma*, clássico de ação‑RPG lançado originalmente em 1995 para Super Famicom. O jogo será disponibilizado no Brasil em 14 de janeiro de 2027 para PC, PlayStation 5, Xbox Series, Switch e a nova Switch 2, trazendo melhorias de qualidade de vida e um modo “Arranged”.",
+   "O destaque do vídeo são duas novas versões de músicas da trilha original: “A Place to Call Home”, arranjada por Miyoko Kobayashi, e “The Way Home”, com arranjo de Masanori Hikichi. Ambos compõem a equipe que criou a banda‑sonora clássica do título.",
+   "Miyoko Kobayashi declarou estar “muito feliz” com o relançamento e agradeceu a todos os envolvidos, enquanto Masanori Hikichi ressaltou a emoção de ver os desejos dos fãs se tornarem realidade e elogiou a colaboração que fez a trilha sonora acontecer novamente.",
+   "Para os jogadores brasileiros, a notícia renova a esperança de revisitar Ark e sua jornada em um mundo dividido entre Luz e Trevas, agora em consoles modernos e com o suporte de áudio aprimorado. O lançamento será simultâneo nos principais marketplaces digitais, facilitando o acesso ao clássico sem precisar de importação."
+  ],
+  "tipo": "anuncio",
+  "tags": [
+   "Terranigma",
+   "Nintendo",
+   "PlayStation",
+   "Xbox",
+   "PC"
+  ],
+  "publicado_em": "2026-12-16T02:56:39+00:00",
+  "fontes": [
+   {
+    "nome": "GameBlast",
+    "link": "https://www.gameblast.com.br/2026/12/terranigma-recebe-video-com-novos-arranjos-de-duas-musicas.html"
+   },
+   {
+    "nome": "Nintendo Blast",
+    "link": "https://www.nintendoblast.com.br/2026/12/terranigma-recebe-trailer-com-novas-versoes-arranjadas-de-duas-musicas.html"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjAH_Oqn54HxsFJ6MNb-s2YVbdtVi6mE-yg7inImz09xBQ4Yc1umjxJSj1qTdf4f1pCgsKVzF8u0ERyZoRc6fgHsoQssJdcrS9xnPlIeJSKnGS7HpWhaJrSbz_ZZ335n7Rcnlf0K7e31Wm885NTOwB1pWacJM9gZTC89anap0xDFXxuTufnS3INlk5MZpxc/s72-w640-h360-c/terranigma.jpg",
+   "credito": "GameBlast",
+   "link": "https://www.gameblast.com.br/2026/12/terranigma-recebe-video-com-novos-arranjos-de-duas-musicas.html"
+  },
+  "titulo_fonte": "Terranigma recebe vídeo com novos arranjos de duas músicas",
+  "conferida_por": 2,
+  "ia": "groq"
+ },
+ {
+  "id": "ubisoft-contrata-roger-collum-para-liderar-a-creative-house-4-4bd35091",
+  "editoria": "mundo",
+  "titulo": "Ubisoft contrata Roger Collum para liderar a Creative House 4",
+  "linha_fina": "Ex‑vice de Total War assume a divisão que cuida de Rayman, Prince of Persia e Beyond Good & Evil.",
+  "corpo": [
+   "A Ubisoft confirmou que Roger Collum, que foi vice‑presidente da série Total War na Creative Assembly, assumirá a chefia da Creative House 4 a partir de janeiro. O executivo chega como gerente geral da nova divisão que reúne os estúdios de Mainz, Milão e Montpellier.",
+   "A Creative House 4 tem a missão de criar experiências imaginativas e imersivas, e concentra‑se nas franquias Rayman, Beyond Good & Evil, Prince of Persia, Anno e Might & Magic, entre outras.",
+   "Em comunicado, o CEO Yves Guillemot destacou que Collum entende o que é preciso para transformar visões criativas ambiciosas em jogos significativos e que sua ligação com as equipes de desenvolvimento e as comunidades de jogadores o torna ideal para o cargo.",
+   "Collum, que iniciou a carreira testando games e já trabalhou na DICE, Epic Games e como produtor líder de Fortnite Save the World, afirmou que seu foco será apoiar as equipes, manter o contato próximo com os jogadores e honrar o legado das franquias enquanto explora novas possibilidades."
+  ],
+  "tipo": "anuncio",
+  "tags": [
+   "Ubisoft",
+   "Roger Collum",
+   "Rayman",
+   "Prince of Persia",
+   "Beyond Good & Evil"
+  ],
+  "publicado_em": "2026-12-16T02:56:59+00:00",
+  "fontes": [
+   {
+    "nome": "Rock Paper Shotgun",
+    "link": "https://www.rockpapershotgun.com/ubisoft-have-brought-aboard-a-former-head-of-total-war-to-oversee-the-likes-of-rayman-beyond-good-evil-and-prince-of-persia"
+   },
+   {
+    "nome": "VGC",
+    "link": "https://www.videogameschronicle.com/news/ubisoft-hires-total-war-boss-for-beyond-good-evil-rayman-and-prince-of-persia-division/"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://assetsio.gnwcdn.com/rayman-legends-retold_0002_cinematic-hero-shot.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "credito": "Rock Paper Shotgun",
+   "link": "https://www.rockpapershotgun.com/ubisoft-have-brought-aboard-a-former-head-of-total-war-to-oversee-the-likes-of-rayman-beyond-good-evil-and-prince-of-persia"
+  },
+  "titulo_fonte": "Ubisoft have brought aboard a former head of Total War to oversee the likes of Rayman, Beyond Good & Evil, and Prince of Persia",
+  "conferida_por": 2,
+  "ia": "groq"
+ },
+ {
+  "id": "secret-lair-doomsdrop-magic-revela-conteudo-completo-bf9eee5e",
+  "editoria": "cards",
+  "titulo": "Secret Lair Doomsdrop: Magic revela conteúdo completo",
+  "linha_fina": "Nova caixa temática de Magic chega com arte apocalíptica, detalhes divulgados",
+  "corpo": [
+   "A Wizards of the Coast, através da linha Secret Lair, anunciou a nova caixa intitulada Doomsdrop. O comunicado, publicado em 14 de dezembro de 2026, confirmou a existência do produto e deu o primeiro vislumbre de sua proposta temática.",
+   "Em seguida, a própria Magic: The Gathering divulgou o conteúdo completo da Secret Lair Doomsdrop. Embora os nomes das cartas não tenham sido detalhados nas fontes, a revelação confirma que a coleção já está pronta para ser comercializada, seguindo o formato tradicional das edições Secret Lair.",
+   "Para os jogadores brasileiros, a novidade representa mais uma opção de colecionáveis exclusivos da Wizards. Ainda não há informações sobre data de lançamento, preço ou disponibilidade local, mas a comunidade pode acompanhar os canais oficiais para saber quando a caixa chegará às lojas brasileiras."
+  ],
+  "tipo": "anuncio",
+  "tags": [
+   "magic",
+   "secret lair",
+   "tcg",
+   "cards"
+  ],
+  "publicado_em": "2026-12-16T02:57:07+00:00",
+  "fontes": [
+   {
+    "nome": "Star City Games",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVTNKZ1hibk1oSVlGWFZWWEZJYkZHUHNjV3pjT2s5R2dMbUhJSGQ4WTZpeS1hYmlOZl9RUm1wZlNFS09OMGlEWVRYaXFBeThSeThabk5DRXJBOWRnTk10ZW8xWUNMUElteE43YlhzcjFxUG9ZUVBuZ1pWb1FPa0tkRXI3MzdvcGZ3clhPSzRNOUNweGV2cUczLUctdXdBYzdjb3RoRS1IVGhDcDF6?oc=5"
+   },
+   {
+    "nome": "Magic: The Gathering",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORmZEVlBpeExGQ2hrS3JsbkhEd0JfWDlpLWdLcWh2U3MtN2xnd3h3NW1kVEZsNjQ4Q0hCcVpkQnk2WUxabFZ3bHlOM3pFV1VXVDdjVGdJWTRFQldfWFJaS3l2NEd2d1owa1R3SlhITjktdGg5c0ZWY3VSNzRDTW55XzJYVGtSdk11bXc?oc=5"
+   }
+  ],
+  "cartas": [],
+  "imagem": null,
+  "titulo_fonte": "Magic Reveals Full Contents Of Secret Lair Doomsdrop",
+  "conferida_por": 2,
+  "ia": "groq"
+ },
+ {
+  "id": "commander-bracket-2026-recebe-duas-desbanidas-e-novos-game-changers-b4702d7f",
+  "editoria": "cards",
+  "titulo": "Commander Bracket 2026 recebe duas desbanidas e novos Game Changers",
+  "linha_fina": "Griselbrand e Sylvan Primordial voltam ao formato, enquanto sete cartas entram como Game Changers.",
+  "corpo": [
+   "A Bracket Beta do Commander divulgou, em 14 de dezembro de 2026, a sua atualização de fim de trimestre. O documento – com cerca de 9 mil palavras – traz mudanças significativas nas listas de banidos e nos Game Changers, buscando equilibrar o meta de alto nível (cEDH) sem prejudicar o jogo casual.",
+   "O ponto alto da atualização são as desbanidas de Griselbrand e Sylvan Primordial, ambas promovidas a Game Changers. O retorno de Griselbrand foi defendido por jogadores que apontam o aumento da velocidade das partidas e a maior facilidade de gerar grandes quedas de vida. Já Sylvan Primordial volta ao cenário devido ao reforço das estratégias de sete cartas e reanimações, posicionando‑se ao lado de poderosas criaturas como Etali, Primal Conqueror e Hullbreaker Horror.",
+   "Além das desbanidas, sete cartas foram adicionadas à lista de Game Changers: Demonic Consultation, Tainted Pact, Entomb, Displacer Kitten, Mana Drain, além das duas já citadas. Essas mudanças visam limitar combos excessivamente fortes, como o Thoracle, ao exigir que jogadores sacrifiquem slots de Game Changer para utilizá‑los.",
+   "A comunidade continua debatendo outras cartas que permanecem banidas ou sob análise, como Iona, Shield of Emeria, Sundering Titan e Jeweled Lotus. O painel ressaltou que decisões sobre essas cartas ainda serão revisitadas em atualizações futuras, enquanto monitora o impacto das recentes alterações no metagame."
+  ],
+  "tipo": "atualizacao",
+  "tags": [
+   "magic",
+   "commander",
+   "mtg",
+   "cards",
+   "update"
+  ],
+  "publicado_em": "2026-12-16T02:57:27+00:00",
+  "fontes": [
+   {
+    "nome": "Card Kingdom Blog",
+    "link": "https://blog.cardkingdom.com/the-tldr-of-the-q4-2026-commander-bracket-update/"
+   }
+  ],
+  "cartas": [
+   {
+    "nome": "Sylvan Primordial",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/0/4/0483c869-38dc-4b0b-82f3-dd08a1ab985f.jpg?1797249755",
+    "arte": "https://cards.scryfall.io/art_crop/front/0/4/0483c869-38dc-4b0b-82f3-dd08a1ab985f.jpg?1797249755",
+    "link": "https://scryfall.com/card/gtc/136/sylvan-primordial",
+    "credito": "Scryfall · arte de Stephan Martiniere",
+    "citada": "Sylvan Primordial"
+   },
+   {
+    "nome": "Griselbrand",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/4/0/4069e510-f3f3-4668-9f13-3546fa9bc7c3.jpg?1783908139",
+    "arte": "https://cards.scryfall.io/art_crop/front/4/0/4069e510-f3f3-4668-9f13-3546fa9bc7c3.jpg?1783908139",
+    "link": "https://scryfall.com/card/inr/115/griselbrand",
+    "credito": "Scryfall · arte de Igor Kieryluk",
+    "citada": "Griselbrand"
+   },
+   {
+    "nome": "Entomb",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/3/c/3caa9c55-5e3b-436b-84a9-b7ccebf63799.jpg?1783918480",
+    "arte": "https://cards.scryfall.io/art_crop/front/3/c/3caa9c55-5e3b-436b-84a9-b7ccebf63799.jpg?1783918480",
+    "link": "https://scryfall.com/card/dmr/82/entomb",
+    "credito": "Scryfall · arte de Seb McKinnon",
+    "citada": "Entomb"
+   },
+   {
+    "nome": "Demonic Consultation",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/1/d/1d779f19-3068-4976-b96b-8f93d156900b.jpg?1783942624",
+    "arte": "https://cards.scryfall.io/art_crop/front/1/d/1d779f19-3068-4976-b96b-8f93d156900b.jpg?1783942624",
+    "link": "https://scryfall.com/card/me2/85/demonic-consultation",
+    "credito": "Scryfall · arte de Rob Alexander",
+    "citada": "Demonic Consultation"
+   },
+   {
+    "nome": "Tainted Pact",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/c/5/c513f51b-a0db-4c08-8acc-1e91060b93b7.jpg?1797246712",
+    "arte": "https://cards.scryfall.io/art_crop/front/c/5/c513f51b-a0db-4c08-8acc-1e91060b93b7.jpg?1797246712",
+    "link": "https://scryfall.com/card/ody/164/tainted-pact",
+    "credito": "Scryfall · arte de Adam Rex",
+    "citada": "Tainted Pact"
+   },
+   {
+    "nome": "Displacer Kitten",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/c/7/c7a401b8-29fb-46ef-a663-427f66724d5c.jpg?1797249765",
+    "arte": "https://cards.scryfall.io/art_crop/front/c/7/c7a401b8-29fb-46ef-a663-427f66724d5c.jpg?1797249765",
+    "link": "https://scryfall.com/card/clb/63/displacer-kitten",
+    "credito": "Scryfall · arte de Campbell White",
+    "citada": "Displacer Kitten"
+   },
+   {
+    "nome": "Mana Drain",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/3/c/3c429c40-2389-41e5-8681-4bb274e25eba.jpg?1797246727",
+    "arte": "https://cards.scryfall.io/art_crop/front/3/c/3c429c40-2389-41e5-8681-4bb274e25eba.jpg?1797246727",
+    "link": "https://scryfall.com/card/2x2/57/mana-drain",
+    "credito": "Scryfall · arte de Raymond Swanland",
+    "citada": "Mana Drain"
+   },
+   {
+    "nome": "Iona, Shield of Emeria",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/6/1/6197b59e-1652-496c-a038-e2eb88ecf017.jpg?1783938426",
+    "arte": "https://cards.scryfall.io/art_crop/front/6/1/6197b59e-1652-496c-a038-e2eb88ecf017.jpg?1783938426",
+    "link": "https://scryfall.com/card/mm2/20/iona-shield-of-emeria",
+    "credito": "Scryfall · arte de Jason Chan",
+    "citada": "Iona, Shield of Emeria"
+   }
+  ],
+  "imagem": {
+   "url": "https://blog.cardkingdom.com/wp-content/uploads/2026/12/Header2-1200x675-px-100x56.jpg",
+   "credito": "Card Kingdom Blog",
+   "link": "https://blog.cardkingdom.com/the-tldr-of-the-q4-2026-commander-bracket-update/"
+  },
+  "titulo_fonte": "The TL;DR of the Q4 2026 Commander Bracket Update",
+  "conferida_por": 1,
+  "ia": "groq"
+ },
+ {
   "id": "banca-blast-reune-acervo-historico-de-revistas-brasileiras-de-games-em-f9255870",
   "editoria": "brasil",
   "titulo": "Banca Blast reúne acervo histórico de revistas brasileiras de games em leitor 3D",
