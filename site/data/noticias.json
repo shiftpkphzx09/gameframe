@@ -874,7 +874,9 @@
   },
   "titulo_fonte": "Commander, but the Audience Causes Chaos | Commander Clash Live MagicCon Atlanta",
   "conferida_por": 1,
-  "ia": "groq"
+  "ia": "groq",
+  "oculta": true,
+  "editado_em": "2026-12-16T22:46:37+00:00"
  },
  {
   "id": "playtonic-revela-trailer-da-definitive-edition-de-yooka-laylee-e-o-imp-ceb53192",
