@@ -357,6 +357,7 @@ const aleatorio = () => [...crypto.getRandomValues(new Uint8Array(4))].map(b => 
 
 function abrirEditor(n) {
   const nova = !n;
+  aviso($('m-mat'), '');
   const m = n || { editoria: 'brasil', tipo: 'noticia', corpo: [], tags: [], fontes: [], imagem: null };
   const opts = (obj, sel) => Object.entries(obj).map(([k, v]) => `<option value="${k}"${k === sel ? ' selected' : ''}>${esc(v)}</option>`).join('');
   $('editor-wrap').innerHTML = `<form class="editor" id="f-ed">
