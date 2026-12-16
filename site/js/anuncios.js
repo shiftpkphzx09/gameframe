@@ -1,7 +1,7 @@
 /* GameFrame – consentimento de cookies (LGPD), Google Analytics e espaços de anúncio.
    Depois que o AdSense aprovar o site, preencha CLIENTE e os SLOTS abaixo e publique. */
 {
-const ANALYTICS = '';          // ID de métricas do Google Analytics 4, ex.: 'G-ABC123XYZ9' (Administrador → Fluxos de dados)
+const ANALYTICS = 'G-YYMCQQT15N';          // ID de métricas do Google Analytics 4, ex.: 'G-ABC123XYZ9' (Administrador → Fluxos de dados)
 const CLIENTE = '';            // ex.: 'ca-pub-1234567890123456' (painel do AdSense → Conta → Informações da conta)
 const SLOTS = {                // IDs dos blocos de anúncio criados no AdSense (Anúncios → Por bloco de anúncios)
   faixa: '',                   // horizontal, abaixo da manchete
