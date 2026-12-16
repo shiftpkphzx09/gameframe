@@ -492,12 +492,14 @@ def coletar_metagame(f: dict, agora: dt.datetime) -> list[dict]:
         print(f"   - {f['nome']}: página sem dados")
         return []
     ano, semana, _ = agora.isocalendar()
-    titulo = f"Metagame do Duel Commander 500 no MTGDC500 (semana {semana} de {ano})"
+    # sem "semana" no título: a IA tratava o rótulo como se o MTGDC500 publicasse um levantamento semanal
+    titulo = "Metagame do Duel Commander 500: números da página de metagame do MTGDC500"
     print(f"   - {f['nome']}: 1 item (semana {semana})")
     return [{
         "titulo": titulo,
-        "resumo": "Dados da página de metagame do MTGDC500, consultada em "
-                  f"{agora.day} de {MESES[agora.month - 1]} de {agora.year}: " + texto,
+        "resumo": "Dados da página de metagame do MTGDC500 (um painel atualizado continuamente, não um relatório semanal), "
+                  f"consultada pelo GameFrame em {agora.day} de {MESES[agora.month - 1]} de {agora.year}. Os números valem para o "
+                  "período indicado na própria página: " + texto,
         "texto": "",
         "link": f"{f['url']}#semana-{ano}-{semana}",
         "imagem": "",
