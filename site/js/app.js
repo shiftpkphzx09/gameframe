@@ -110,6 +110,7 @@ function paginaMateria(id) {
     <h1>${esc(n.titulo)}</h1>
     <p class="fina">${esc(n.linha_fina)}</p>
     <p class="meta">Redação GameFrame · ${esc(data)} · conferida em ${esc(n.conferida_por || 1)} fonte(s)</p>
+    <div class="leitor" data-leitor role="group" aria-label="Ouvir a matéria em voz alta"></div>
     <div class="texto">${(n.corpo || []).map((p, i) => `<p>${marcarCartas(esc(p), n.cartas || [])}</p>${i === 0 ? galeria(n.cartas) : ''}${i === 1 && n.corpo.length > 2 ? pub('materia') : ''}`).join('')}</div>
     ${(n.corpo || []).length <= 2 ? pub('materia') : ''}
     <div class="tags">${(n.tags || []).map(t => `<button type="button" data-tag="${esc(t)}">${esc(t)}</button>`).join('')}</div>
@@ -119,6 +120,7 @@ function paginaMateria(id) {
   </div></article>`;
   document.title = `${n.titulo} – GameFrame`;
   cartasAbertas = n.cartas || [];
+  window.GFleitor?.montar(main.querySelector('.materia'));
 }
 
 let cartasAbertas = [];
