@@ -2,12 +2,10 @@
  {
   "id": "tiny-harbor-chega-ao-switch-em-14-01-2027-mago-hyperdelicious-edition-61e6b61d",
   "editoria": "brasil",
-  "titulo": "Tiny Harbor chega ao Switch em 14/01/2027; Mago: Hyperdelicious Edition chega em 28/01/2027",
-  "linha_fina": "Dois títulos pixel‑art anunciam estreia no início de 2027 para consoles da Nintendo e da Sony, com novidades e preços ainda a confirmar no Brasil.",
+  "titulo": "Tiny Harbor chega ao Switch e Switch 2 em 14 de janeiro de 2027",
+  "linha_fina": "Simulador de gestão pesqueira em pixel art sai na eShop por US$ 5,99; preço em reais ainda não foi divulgado.",
   "corpo": [
-   "A distribuidora EdCorp e a desenvolvedora Galago Group confirmaram que o simulador de gestão pesqueira *Tiny Harbor* será lançado digitalmente para Nintendo Switch e Switch 2 em 14 de janeiro de 2027. O game traz a história de Sidney, que abandona a vida urbana para revitalizar um pequeno porto ao lado da sua gata Captain Sally, oferecendo tanto controle manual das atividades de pesca quanto opções de automação. O título será vendido na Nintendo eShop dos EUA por US$ 5,99; ainda não há preço definido para o mercado brasileiro, e a localização em português está confirmada apenas para a versão de PC.",
-   "Mago: Hyperdelicious Edition, a versão definitiva do clássico de plataforma 2D da Dream Potion Games, chega ao Nintendo Switch e ao PlayStation 5 em 28 de janeiro de 2027, segundo anúncios da Abonico Game Works, Selecta Play, Hidden Trap, Dream Potion Games e Resistance Studio. A edição traz um novo Mundo dos Sonhos com chefões, masmorras e mecânicas de “sonho vs pesadelo”, um modo fácil que dobra a vida e impede mortes instantâneas, além de corrida automática opcional. Versões para PlayStation 4, Xbox Series X|S e Xbox One ainda não têm data de lançamento confirmada.",
-   "Para o público brasileiro, os lançamentos ocorrerão nas mesmas datas, considerando o fuso de Brasília (UTC‑3). O preço de US$ 5,99 do *Tiny Harbor* deve ser convertido em reais quando a eShop local publicar o valor, mas ainda não há indicação oficial. Ambas as obras seguem a estética pixel‑art e prometem atrair fãs de jogos indie que buscam experiências sem pressa e com toque nostálgico."
+   "A distribuidora EdCorp e a desenvolvedora Galago Group confirmaram que o simulador de gestão pesqueira Tiny Harbor será lançado digitalmente para Nintendo Switch e Switch 2 em 14 de janeiro de 2027. O game traz a história de Sidney, que abandona a vida urbana para revitalizar um pequeno porto ao lado da sua gata Captain Sally, oferecendo tanto controle manual das atividades de pesca quanto opções de automação. O título será vendido na Nintendo eShop dos EUA por US$ 5,99; ainda não há preço definido para o mercado brasileiro, e a localização em português está confirmada apenas para a versão de PC."
   ],
   "tipo": "anuncio",
   "tags": [
@@ -22,10 +20,6 @@
    {
     "nome": "Nintendo Blast",
     "link": "https://www.nintendoblast.com.br/2026/12/tiny-harbor-sera-lancado-14-janeiro-2027-switch-switch2.html"
-   },
-   {
-    "nome": "GameBlast",
-    "link": "https://www.gameblast.com.br/2026/12/mago-hyperdelicious-edition-sera-lancado-em -8-de-janeiro -e-2027-para-playstation-5-e-nintendo-switch.html"
    }
   ],
   "cartas": [],
@@ -35,7 +29,7 @@
    "link": "https://www.nintendoblast.com.br/2026/12/tiny-harbor-sera-lancado-14-janeiro-2027-switch-switch2.html"
   },
   "titulo_fonte": "Tiny Harbor será lançado em 14 de janeiro de 2027 para Switch e Switch 2",
-  "conferida_por": 2,
+  "conferida_por": 1,
   "ia": "groq"
  },
  {
@@ -47,7 +41,7 @@
    "A CD Projekt Red deixou claro nesta quinta-feira, durante a teleconferência de resultados, que ainda é prematuro falar sobre a presença de The Witcher 4 no Nintendo Switch 2. O CFO Piotr Nielubowicz afirmou que a empresa prefere garantir que seus lançamentos alcancem o maior público possível, mas que ainda não há decisão definida.",
    "A declaração vem depois de muita especulação entre fãs que notaram a ausência do logo da Switch 2 na apresentação do título no Game Awards 2026. Embora a CDPR não tenha descartado a possibilidade, o comentário indica que a viabilidade técnica ainda está em avaliação.",
    "Vale lembrar que The Witcher 3 chegou ao Switch original em 2019, dois anos após o lançamento da plataforma, e que Cyberpunk 2077 foi um dos títulos de estreia do Switch 2. Essas precedentes mostram que a empresa já encontrou jeitos de adaptar seus RPGs para o hardware portátil da Nintendo, ainda que com concessões gráficas.",
-   "Entretanto, o Switch 2 traz desafios diferentes: o processador e a GPU têm que operar tanto em modo dock quanto portátil, o que pode exigir mais tempo e recursos para equilibrar a performance com a qualidade esperada pela CDPR. Até que a companhia confirme um plano, os fãs terão que aguardar até o lançamento previsto para 2028."
+   "Entretanto, o Switch 2 traz desafios diferentes: o processador e a GPU têm que operar tanto em modo dock quanto portátil, o que pode exigir mais tempo e recursos para equilibrar a performance com a qualidade esperada pela CDPR."
   ],
   "tipo": "rumor",
   "tags": [
@@ -201,10 +195,9 @@
   "titulo": "Terranigma volta em remaster com novo trailer e arranjos musicais",
   "linha_fina": "Remaster chega em 14 de janeiro de 2027 para PC, PS5, Xbox Series, Switch e Switch 2, com duas faixas revisitas pelos compositores originais.",
   "corpo": [
-   "A Clear River Games divulgou um trailer oficial da remasterização de *Terranigma*, clássico de ação‑RPG lançado originalmente em 1995 para Super Famicom. O jogo será disponibilizado no Brasil em 14 de janeiro de 2027 para PC, PlayStation 5, Xbox Series, Switch e a nova Switch 2, trazendo melhorias de qualidade de vida e um modo “Arranged”.",
+   "A Clear River Games divulgou um trailer oficial da remasterização de Terranigma, clássico de ação‑RPG do Super Nintendo. O jogo chega em 14 de janeiro de 2027 para PC, PlayStation 5, Xbox Series, Switch e a nova Switch 2, trazendo melhorias de qualidade de vida e um modo “Arranged”.",
    "O destaque do vídeo são duas novas versões de músicas da trilha original: “A Place to Call Home”, arranjada por Miyoko Kobayashi, e “The Way Home”, com arranjo de Masanori Hikichi. Ambos compõem a equipe que criou a banda‑sonora clássica do título.",
-   "Miyoko Kobayashi declarou estar “muito feliz” com o relançamento e agradeceu a todos os envolvidos, enquanto Masanori Hikichi ressaltou a emoção de ver os desejos dos fãs se tornarem realidade e elogiou a colaboração que fez a trilha sonora acontecer novamente.",
-   "Para os jogadores brasileiros, a notícia renova a esperança de revisitar Ark e sua jornada em um mundo dividido entre Luz e Trevas, agora em consoles modernos e com o suporte de áudio aprimorado. O lançamento será simultâneo nos principais marketplaces digitais, facilitando o acesso ao clássico sem precisar de importação."
+   "Miyoko Kobayashi declarou estar “muito feliz” com o relançamento e agradeceu a todos os envolvidos, enquanto Masanori Hikichi ressaltou a emoção de ver os desejos dos fãs se tornarem realidade e elogiou a colaboração que fez a trilha sonora acontecer novamente."
   ],
   "tipo": "anuncio",
   "tags": [
@@ -241,7 +234,7 @@
   "titulo": "Ubisoft contrata Roger Collum para liderar a Creative House 4",
   "linha_fina": "Ex‑vice de Total War assume a divisão que cuida de Rayman, Prince of Persia e Beyond Good & Evil.",
   "corpo": [
-   "A Ubisoft confirmou que Roger Collum, que foi vice‑presidente da série Total War na Creative Assembly, assumirá a chefia da Creative House 4 a partir de janeiro. O executivo chega como gerente geral da nova divisão que reúne os estúdios de Mainz, Milão e Montpellier.",
+   "A Ubisoft confirmou que Roger Collum, que foi vice‑presidente da série Total War na Creative Assembly, assumirá a chefia da Creative House 4. O executivo chega como gerente geral da nova divisão que reúne os estúdios de Mainz, Milão e Montpellier.",
    "A Creative House 4 tem a missão de criar experiências imaginativas e imersivas, e concentra‑se nas franquias Rayman, Beyond Good & Evil, Prince of Persia, Anno e Might & Magic, entre outras.",
    "Em comunicado, o CEO Yves Guillemot destacou que Collum entende o que é preciso para transformar visões criativas ambiciosas em jogos significativos e que sua ligação com as equipes de desenvolvimento e as comunidades de jogadores o torna ideal para o cargo.",
    "Collum, que iniciou a carreira testando games e já trabalhou na DICE, Epic Games e como produtor líder de Fortnite Save the World, afirmou que seu foco será apoiar as equipes, manter o contato próximo com os jogadores e honrar o legado das franquias enquanto explora novas possibilidades."

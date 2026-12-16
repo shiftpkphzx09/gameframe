@@ -60,6 +60,14 @@ STOPWORDS = set(
     "a o os as de da do das dos e em no na nos nas um uma para por com que se ao à é "
     "the of and to in on for with is at by from an its it this that new".split()
 )
+# palavras comuns em manchetes de games: não servem para dizer que duas notícias são o mesmo assunto
+GENERICAS = set(
+    "lancado lancada lancamento lanca chega chegam sera serao recebe ganha novo nova novos novas trailer video data "
+    "janeiro fevereiro marco abril maio junho julho agosto setembro outubro novembro dezembro "
+    "2025 2026 2027 2028 switch nintendo playstation ps4 ps5 xbox series one steam game games jogo jogos "
+    "anuncia anunciado revela revelado confirma confirmado edition edicao versao atualizacao "
+    "release released launch launches coming comes gets announced reveals trailer update date".split()
+)
 
 
 # ----------------------------------------------------------------- utilidades
@@ -75,7 +83,7 @@ def normalizar(texto: str) -> str:
 
 
 def tokens(titulo: str) -> set[str]:
-    return {t for t in normalizar(titulo).split() if t not in STOPWORDS and len(t) > 2}
+    return {t for t in normalizar(titulo).split() if t not in STOPWORDS and t not in GENERICAS and len(t) > 2}
 
 
 def similaridade(a: set[str], b: set[str]) -> float:
@@ -352,7 +360,7 @@ def pontuar(grupo: list[dict], editoria: str = "") -> float:
 
 
 NAO_NOTICIA = re.compile(
-    r"\b(podcast|replay|review|an[aá]lise|unboxing|quiz|hor[oó]scopo|free to watch|watch on|cupom|cupons|sitewide|how to|ranked|tier list|guide|guia|"
+    r"\b(podcast|poll|enquete|replay|review|an[aá]lise|unboxing|quiz|hor[oó]scopo|free to watch|watch on|cupom|cupons|sitewide|how to|ranked|tier list|guide|guia|"
     r"como (fazer|conseguir|obter|desbloquear|encontrar)|the \d+ best|os \d+ melhores|walkthrough|detonado|decks de|artigos e not[ií]cias de|faqs?|value report|episode|epis[oó]dio|s\d+ ?e\d+|deck (magic|pok[eé]mon|yu-gi-oh|one piece|lorcana))\b|\d+% off\b|\bvs\.? [^|]+\|", re.I)
 
 
@@ -440,6 +448,33 @@ def taxa_copia(gerado: str, fonte: str) -> float:
     return len(g & ngramas(fonte)) / len(g) if g else 0.0
 
 
+MESES = "janeiro fevereiro marco abril maio junho julho agosto setembro outubro novembro dezembro".split()
+MESES_EN = "january february march april may june july august september october november december".split()
+
+
+def fatos_sem_fonte(materia: dict, texto_fonte: str) -> list[str]:
+    """Números (datas, anos, preços, porcentagens) e meses do texto gerado que não aparecem nas fontes.
+    É o principal sinal de que a IA inventou um fato."""
+    bruto = " ".join([materia.get("titulo", ""), materia.get("linha_fina", "")] + materia.get("corpo", []))
+    # "14/01/2027" vira "14 janeiro 2027", para comparar com fontes que escrevem a data por extenso
+    bruto = re.sub(r"\b(\d{1,2})/(\d{1,2})(?:/(\d{2,4}))?\b",
+                   lambda m: f"{m.group(1)} {MESES[int(m.group(2)) - 1]} {m.group(3) or ''}" if 1 <= int(m.group(2)) <= 12 else m.group(0), bruto)
+    gerado = normalizar(bruto)
+    fonte = normalizar(texto_fonte)
+    numeros_fonte = set(re.findall(r"\d+", fonte.replace(".", "").replace(",", " ")))
+    # datas numéricas da fonte (14/01) também valem por extenso, e vice-versa
+    meses_fonte = {MESES[i] for i in range(12) if MESES[i] in fonte or MESES_EN[i] in fonte}
+    meses_fonte |= {MESES[int(m) - 1] for m in re.findall(r"\b\d{1,2}/(\d{1,2})\b", fonte) if 1 <= int(m) <= 12}
+    faltando = []
+    for n in set(re.findall(r"\d+", gerado.replace(".", "").replace(",", " "))):
+        if len(n) >= 2 and n not in numeros_fonte and n.lstrip("0") not in numeros_fonte:
+            faltando.append(n)
+    for m in MESES:
+        if re.search(rf"\b{m}\b", gerado) and m not in meses_fonte:
+            faltando.append(m)
+    return sorted(faltando)
+
+
 # ---------------------------------------------------------------- 4. redação
 SISTEMA = """Você é redator do GameFrame, portal brasileiro de notícias de games.
 Voz do portal: português do Brasil, direto, bem-humorado na medida, sem clickbait e sem exagero.
@@ -447,7 +482,9 @@ Contextualize para o leitor brasileiro quando fizer sentido (preço em reais, la
 
 Regras inegociáveis:
 - Escreva uma matéria ORIGINAL. As fontes são só base factual: nunca copie frases ou parágrafos, nem traduza literalmente. Reestruture, resuma e explique com suas palavras.
-- Use SOMENTE fatos presentes nas fontes. Não invente números, datas, preços, falas ou detalhes. Se algo não estiver claro, não afirme.
+- Use SOMENTE fatos presentes nas fontes. Não invente números, datas, preços, plataformas, falas ou detalhes, nem complete com o que você sabe de memória. Se algo não estiver claro, não afirme.
+- Cada matéria trata de UM assunto. Se as fontes falarem de assuntos diferentes, escreva só sobre o da Fonte 1.
+- Não escreva parágrafos genéricos sobre o Brasil. Só cite Brasil (lançamento, preço em reais, horário, versão em português) quando as fontes disserem; nunca deduza que algo "chega no Brasil na mesma data".
 - Se o assunto ainda não foi confirmado oficialmente (vazamento, rumor, "segundo insiders"), deixe isso explícito no texto e marque tipo "rumor".
 - Citações diretas só se estiverem nas fontes, curtas e atribuídas.
 - Se o material for curto, escreva uma NOTA CURTA (2 parágrafos) só com o que está confirmado, sem encher linguiça. Material curto não é motivo para recusar.
@@ -712,6 +749,10 @@ def redigir(chave: dict, editoria: str, grupo: list[dict], aviso_extra: str = ""
         return None
     if not isinstance(materia.get("cartas"), list):
         materia["cartas"] = []
+    # tira marcações de Markdown (*itálico*, **negrito**, `código`) que algumas IAs usam: o site mostraria os símbolos
+    md = lambda t: re.sub(r"(\*\*|\*)(?=\S)(.+?)(?<=\S)\1", r"\2", t).replace("`", "")
+    materia["titulo"], materia["linha_fina"] = md(materia["titulo"]), md(materia["linha_fina"])
+    materia["corpo"] = [md(p) for p in materia["corpo"]]
     if materia["tipo"] not in ESQUEMA["properties"]["tipo"]["enum"]:
         materia["tipo"] = "noticia"
     return materia
@@ -720,7 +761,9 @@ def redigir(chave: dict, editoria: str, grupo: list[dict], aviso_extra: str = ""
 def escrever(chave: dict, editoria: str, g: list[dict], ja_temos: list[dict], pool: list[dict]) -> dict | None:
     """Redige a matéria de um assunto e monta o item do site. Devolve None se não for publicada."""
     enriquecer(g)
-    texto_fonte = " ".join(i["titulo"] + " " + i["resumo"] + " " + i.get("texto", "") for i in g)
+    # a data de publicação de cada fonte também vai para a IA, então conta como fato com fonte
+    datas = " ".join(f"{int(i['data'][8:10])} de {MESES[int(i['data'][5:7]) - 1]} de {i['data'][:4]}" for i in g if len(i.get("data", "")) >= 10)
+    texto_fonte = " ".join(i["titulo"] + " " + i["resumo"] + " " + i.get("texto", "") for i in g) + " " + datas
     materia = redigir(chave, editoria, g)
     if materia and materia["publicar"]:
         taxa = taxa_copia(" ".join(materia["corpo"]), texto_fonte)
@@ -729,6 +772,15 @@ def escrever(chave: dict, editoria: str, g: list[dict], ja_temos: list[dict], po
             materia = redigir(chave, editoria, g, "a versão anterior ficou parecida demais com a fonte; reescreva com estrutura e frases totalmente suas.")
             if materia and taxa_copia(" ".join(materia["corpo"]), texto_fonte) > LIMITE_COPIA:
                 print("     x descartada por originalidade insuficiente")
+                return None
+    if materia and materia["publicar"]:
+        inventados = fatos_sem_fonte(materia, texto_fonte)
+        if inventados:
+            print(f"     ~ dados que não estão nas fontes ({', '.join(inventados)}), reescrevendo")
+            materia = redigir(chave, editoria, g, "a versão anterior trouxe dados que NÃO estão nas fontes ("
+                              + ", ".join(inventados) + "). Reescreva usando só o que as fontes dizem.")
+            if materia and materia["publicar"] and fatos_sem_fonte(materia, texto_fonte):
+                print(f"     x descartada: insiste em dados sem fonte ({', '.join(fatos_sem_fonte(materia, texto_fonte))})")
                 return None
     if not materia or not materia["publicar"]:
         if materia:
