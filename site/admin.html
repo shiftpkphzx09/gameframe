@@ -4,42 +4,107 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Painel GameFrame</title>
-<meta name="claude:search" content="Painel administrativo do portal GameFrame. O administrador entra com um token do GitHub e aperta um botão para rodar o robô de notícias, escolhendo quantas matérias por editoria, e acompanha o status das últimas execuções. Tela azul com logo GameFrame e cartão branco central.">
+<meta name="claude:search" content="Painel administrativo do portal GameFrame. O administrador entra com um token do GitHub e, em abas, roda o robô de notícias, edita, oculta, fixa e cria matérias (com troca de imagem), liga e desliga as fontes RSS e vê estatísticas do conteúdo, com atalho para o Google Analytics. Tela azul com logo GameFrame e cartão branco central.">
 <meta name="robots" content="noindex, nofollow">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="css/style.css">
 <style>
-:root{--bg:#fff;--ink:var(--noite);--bg2:#EEF1FF;--mute:#4A5280;--azul2:var(--noite)}
+:root{--bg:#fff;--ink:var(--noite);--bg2:#EEF1FF;--mute:#4A5280;--azul2:var(--noite);--ama:var(--sol);--ok:#1a8a6a}
 body{background:var(--azul);min-height:100vh}
 .cx{color-scheme:light;--linha:#D9DEF5}
-.adm{max-width:640px;margin:0 auto;padding:32px 16px 64px}
+.adm{max-width:1100px;margin:0 auto;padding:32px 16px 64px}
+#v-login{max-width:640px}
 .adm .logo{margin-bottom:24px;display:inline-block}.adm .logo img{width:222px;display:block}
 .cx{background:var(--bg);color:var(--ink);border-radius:20px;padding:clamp(20px,4vw,32px);box-shadow:0 24px 0 -12px var(--azul2)}
 .cx h1{font-size:32px;letter-spacing:-1px;margin-bottom:6px}
-.cx>p{color:var(--mute);margin:0 0 20px}
+.cx p.sub{color:var(--mute);margin:0 0 20px}
 label{display:block;font-weight:600;margin:14px 0 6px}
-input[type=text],input[type=password],select{width:100%;height:48px;font:16px var(--texto);padding:0 14px;border:1px solid var(--linha);border-radius:12px;background:var(--bg2);color:var(--ink)}
+input[type=text],input[type=password],input[type=url],input[type=search],select,textarea{width:100%;min-height:48px;font:16px var(--texto);padding:0 14px;border:1px solid var(--linha);border-radius:12px;background:var(--bg2);color:var(--ink)}
+textarea{padding:12px 14px;line-height:1.5;resize:vertical}
+input:focus-visible,select:focus-visible,textarea:focus-visible,button:focus-visible{outline:3px solid var(--azul);outline-offset:2px}
 .chk{display:flex;align-items:center;gap:10px;font-weight:400;margin-top:16px}
-.chk input{width:20px;height:20px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border:0;border-radius:999px;font:bold 17px var(--texto);cursor:pointer;background:var(--ama);color:var(--azul2);margin-top:20px}
+.chk input{width:20px;height:20px;flex:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border:0;border-radius:999px;font:bold 17px var(--texto);cursor:pointer;background:var(--ama);color:var(--azul2);margin-top:20px;text-decoration:none}
 .btn:disabled{opacity:.55;cursor:wait}
-.btn.sec{background:transparent;color:var(--mute);border:1px solid var(--linha);font:bold 15px var(--texto);min-height:44px}
+.btn.sec{background:transparent;color:var(--mute);border:1px solid var(--linha);font:bold 15px var(--texto);min-height:44px;margin-top:0}
+.btn.peq{min-height:40px;padding:0 16px;font-size:15px;margin-top:0}
+.btn.perigo{background:transparent;border:1px solid #c4203f;color:#a3102b}
 .grande{width:100%;min-height:72px;font-size:22px}
 .msg{margin:14px 0 0;padding:12px 14px;border-radius:12px;background:var(--bg2)}
-.msg.erro{background:#ff4f6d22;color:light-dark(#a3102b,#ffb3c0)}
-.msg.ok{background:#1a8a6a22;color:light-dark(#0e5c46,#9be8cf)}
+.msg.erro{background:#ff4f6d22;color:#a3102b}
+.msg.ok{background:#1a8a6a22;color:#0e5c46}
 .hoje{display:flex;align-items:center;gap:12px;padding:14px 16px;border-radius:14px;background:var(--bg2);margin:4px 0 8px;font-weight:600}
 .hoje i{width:14px;height:14px;border-radius:50%;background:#9aa3c7;flex:none}
-.hoje.sim i{background:#1a8a6a}.hoje.nao i{background:var(--ama)}
+.hoje.sim i{background:var(--ok)}.hoje.nao i{background:var(--ama)}
 .runs{list-style:none;padding:0;margin:8px 0 0}
 .runs li{display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center;padding:12px 0;border-top:1px solid var(--linha)}
-.runs a{font-weight:600;color:light-dark(var(--azul),var(--ama))}
-.st{font:bold 13px var(--texto);padding:3px 10px;border-radius:999px;background:var(--bg2)}
-.st.success{background:#1a8a6a;color:#fff}.st.failure,.st.cancelled{background:var(--rosa);color:#fff}.st.run{background:var(--ama);color:var(--azul2)}
+.runs a,.lk{font-weight:600;color:var(--azul)}
+.st{font:bold 13px var(--texto);padding:3px 10px;border-radius:999px;background:var(--bg2);white-space:nowrap}
+.st.success{background:var(--ok);color:#fff}.st.failure,.st.cancelled{background:var(--rosa);color:#fff}.st.run{background:var(--ama);color:var(--azul2)}
 .topo2{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
 h2{font-size:20px;margin:28px 0 4px}
+h3{font-size:16px;margin:0}
 details{margin-top:18px;color:var(--mute)}
 details ol{padding-left:20px}
+.estreito{max-width:640px}
+/* abas */
+.abas-adm{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 24px;border-bottom:2px solid var(--linha)}
+.abas-adm button{border:0;background:none;font:bold 16px var(--texto);color:var(--mute);padding:12px 16px;cursor:pointer;border-bottom:3px solid transparent;margin-bottom:-2px}
+.abas-adm button[aria-selected=true]{color:var(--ink);border-color:var(--azul)}
+/* matérias */
+.barra{display:grid;grid-template-columns:1fr 200px auto;gap:10px;align-items:center}
+.lista-adm{list-style:none;padding:0;margin:16px 0 0}
+.lista-adm li{display:grid;grid-template-columns:96px 1fr auto;gap:14px;align-items:center;padding:12px 0;border-top:1px solid var(--linha)}
+.lista-adm .th{width:96px;aspect-ratio:16/10;border-radius:8px;background:var(--bg2) center/cover no-repeat}
+.lista-adm b{display:block;line-height:1.3}
+.lista-adm .meta{color:var(--mute);font-size:14px}
+.lista-adm .acoes{display:flex;gap:8px}
+.lista-adm li.oculta{opacity:.55}
+.tag{display:inline-block;font:bold 12px var(--texto);padding:2px 8px;border-radius:999px;background:var(--bg2);color:var(--mute);margin-left:6px;vertical-align:1px}
+.tag.fix{background:var(--ama);color:var(--azul2)}.tag.ocu{background:#ff4f6d22;color:#a3102b}
+/* editor */
+.editor{border:2px solid var(--azul);border-radius:16px;padding:20px;margin-top:16px;background:#fff}
+.duas{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
+.img-ed{display:grid;grid-template-columns:200px 1fr;gap:16px;align-items:start}
+.img-ed .prev{width:200px;aspect-ratio:16/10;border-radius:10px;background:var(--bg2) center/cover no-repeat;border:1px solid var(--linha)}
+.dica{color:var(--mute);font-size:14px;margin:6px 0 0}
+.botoes{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:20px}
+.botoes .btn{margin-top:0}
+/* fontes */
+.fontes-ed{list-style:none;padding:0;margin:8px 0 0}
+.fontes-ed li{display:grid;grid-template-columns:auto 1fr auto auto auto;gap:12px;align-items:center;padding:10px 0;border-top:1px solid var(--linha)}
+.fontes-ed li.off{opacity:.5}
+.fontes-ed .url{color:var(--mute);font-size:13px;word-break:break-all}
+.fontes-ed label{margin:0;font-weight:400;display:flex;gap:6px;align-items:center;font-size:14px;white-space:nowrap}
+.fontes-ed input[type=checkbox]{width:18px;height:18px}
+.nova-fonte{display:grid;grid-template-columns:160px 1fr 1.4fr auto;gap:10px;align-items:end;margin-top:16px}
+.nova-fonte label{margin:0 0 6px}
+/* estatísticas */
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.tile{background:var(--bg2);border-radius:14px;padding:16px}
+.tile b{display:block;font-size:34px;letter-spacing:-1px;line-height:1.1}
+.tile span{color:var(--mute);font-size:14px}
+.ga{display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:var(--bg2);border-radius:14px;padding:16px 18px;margin-bottom:20px}
+.ga p{margin:0}
+.hbar{display:grid;grid-template-columns:130px 1fr 44px;gap:10px;align-items:center;margin:8px 0}
+.hbar .trilho{height:14px;border-radius:0 4px 4px 0;background:none}
+.hbar .val{height:100%;border-radius:0 4px 4px 0;background:var(--azul);min-width:2px}
+.hbar em{font-style:normal;font-weight:bold;text-align:right}
+.colunas{display:flex;align-items:flex-end;gap:2px;height:160px;border-bottom:1px solid #9aa3c7;margin-top:12px}
+.colunas div{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;position:relative;cursor:default}
+.colunas i{display:block;width:70%;background:var(--azul);border-radius:4px 4px 0 0;min-height:0}
+.colunas div:hover i{background:var(--azul2)}
+.colunas small{position:absolute;bottom:-22px;font-size:11px;color:var(--mute);white-space:nowrap}
+.colunas b{font-size:12px;margin-bottom:2px}
+.grade2{display:grid;grid-template-columns:1fr 1fr;gap:8px 32px}
+.rank{padding-left:22px;margin:8px 0}.rank li{margin:4px 0}
+@media (max-width:760px){
+  .barra,.duas,.img-ed,.nova-fonte,.grade2{grid-template-columns:1fr}
+  .lista-adm li{grid-template-columns:64px 1fr}.lista-adm .th{width:64px}
+  .lista-adm .acoes{grid-column:1/-1}
+  .fontes-ed li{grid-template-columns:auto 1fr;}
+  .hbar{grid-template-columns:90px 1fr 36px}
+}
 </style>
 </head>
 <body>
@@ -48,7 +113,7 @@ details ol{padding-left:20px}
 
   <section class="cx" id="v-login">
     <h1>Painel do admin</h1>
-    <p>Entre com seu token do GitHub para controlar o robô de notícias.</p>
+    <p class="sub">Entre com seu token do GitHub para controlar o robô e editar o site.</p>
     <form id="f-login">
       <label for="repo">Repositório (usuário/repositório)</label>
       <input id="repo" type="text" placeholder="seu-usuario/gameframe" autocomplete="username" required>
@@ -63,42 +128,135 @@ details ol{padding-left:20px}
       <ol>
         <li>No GitHub: foto do perfil → Settings → Developer settings → Personal access tokens → <b>Fine-grained tokens</b> → Generate new token.</li>
         <li>Repository access: <b>Only select repositories</b> → escolha só o repositório do GameFrame.</li>
-        <li>Permissions → Repository permissions → <b>Actions: Read and write</b>. Não precisa de mais nada.</li>
+        <li>Permissions → Repository permissions → <b>Actions: Read and write</b> (rodar o robô) e <b>Contents: Read and write</b> (editar matérias e fontes).</li>
         <li>Gere, copie e cole aqui. Guarde num gerenciador de senhas: ele é a sua senha de admin.</li>
       </ol>
     </details>
   </section>
 
   <section class="cx" id="v-painel" hidden>
-    <div class="topo2"><h1>Robô de notícias</h1><button class="btn sec" id="b-sair" type="button">Sair</button></div>
-    <p id="p-repo"></p>
-    <div class="hoje" id="hoje"><i></i><span>Verificando a rodada de hoje…</span></div>
-    <label for="qtd">Matérias novas por editoria</label>
-    <select id="qtd"><option value="3">3 (econômico)</option><option value="5" selected>5 (padrão)</option><option value="8">8 (dia cheio)</option></select>
-    <button class="btn grande" id="b-rodar" type="button">Rodar o robô agora</button>
-    <p class="msg" id="m-painel" hidden></p>
-    <h2>Últimas execuções</h2>
-    <ul class="runs" id="runs"><li>Carregando…</li></ul>
+    <div class="topo2"><h1>Painel do admin</h1><button class="btn sec" id="b-sair" type="button">Sair</button></div>
+    <p class="sub" id="p-repo"></p>
+    <div class="abas-adm" role="tablist">
+      <button type="button" role="tab" aria-selected="true" aria-controls="t-robo" id="a-robo">Robô</button>
+      <button type="button" role="tab" aria-selected="false" aria-controls="t-materias" id="a-materias">Matérias</button>
+      <button type="button" role="tab" aria-selected="false" aria-controls="t-fontes" id="a-fontes">Fontes</button>
+      <button type="button" role="tab" aria-selected="false" aria-controls="t-stats" id="a-stats">Estatísticas</button>
+    </div>
+
+    <!-- ROBÔ -->
+    <div role="tabpanel" id="t-robo" aria-labelledby="a-robo" class="estreito">
+      <div class="hoje" id="hoje"><i></i><span>Verificando a rodada de hoje…</span></div>
+      <label for="qtd">Matérias novas por editoria</label>
+      <select id="qtd"><option value="3">3 (econômico)</option><option value="5" selected>5 (padrão)</option><option value="8">8 (dia cheio)</option></select>
+      <button class="btn grande" id="b-rodar" type="button">Rodar o robô agora</button>
+      <p class="msg" id="m-painel" hidden></p>
+      <p class="dica">O robô também roda sozinho duas vezes por dia (por volta de 06:17 e 16:43). Você pode editar matérias mesmo com ele rodando: suas edições são preservadas.</p>
+      <h2>Últimas execuções</h2>
+      <ul class="runs" id="runs"><li>Carregando…</li></ul>
+    </div>
+
+    <!-- MATÉRIAS -->
+    <div role="tabpanel" id="t-materias" aria-labelledby="a-materias" hidden>
+      <div class="barra">
+        <input id="m-busca" type="search" placeholder="Buscar por título, tag ou texto" aria-label="Buscar matérias">
+        <select id="m-filtro" aria-label="Filtrar">
+          <option value="">Todas as editorias</option><option value="brasil">Brasil</option><option value="mundo">Mundo</option><option value="cards">Card Games</option>
+          <option value="fixada">Fixadas</option><option value="oculta">Ocultas</option>
+        </select>
+        <button class="btn peq" id="b-nova" type="button">+ Nova matéria</button>
+      </div>
+      <p class="msg" id="m-mat" hidden></p>
+      <div id="editor-wrap"></div>
+      <ul class="lista-adm" id="lista-mat"><li>Carregando…</li></ul>
+    </div>
+
+    <!-- FONTES -->
+    <div role="tabpanel" id="t-fontes" aria-labelledby="a-fontes" hidden>
+      <p class="sub">Liga ou desliga os sites de onde o robô tira as pautas. <b>Confiável</b>: uma notícia só dessa fonte já pode virar matéria (fontes não confiáveis precisam ser confirmadas por outra). <b>BR</b>: fonte brasileira.</p>
+      <div id="lista-fontes">Carregando…</div>
+      <h2>Adicionar fonte (feed RSS)</h2>
+      <form class="nova-fonte" id="f-fonte">
+        <div><label for="nf-ed">Editoria</label><select id="nf-ed"><option value="brasil">Brasil</option><option value="mundo">Mundo</option><option value="cards">Card Games</option></select></div>
+        <div><label for="nf-nome">Nome</label><input id="nf-nome" type="text" required placeholder="Ex.: Nome do site"></div>
+        <div><label for="nf-url">Endereço do feed RSS</label><input id="nf-url" type="url" required placeholder="https://site.com/feed"></div>
+        <button class="btn peq" type="submit">Adicionar</button>
+      </form>
+      <div class="botoes"><button class="btn" id="b-salvar-fontes" type="button" disabled>Salvar fontes</button><span class="dica" id="d-fontes">Nenhuma alteração.</span></div>
+      <p class="msg" id="m-fontes" hidden></p>
+    </div>
+
+    <!-- ESTATÍSTICAS -->
+    <div role="tabpanel" id="t-stats" aria-labelledby="a-stats" hidden>
+      <div class="ga" id="ga-box"><p>Carregando…</p></div>
+      <div id="stats">Carregando…</div>
+    </div>
   </section>
 </div>
 
 <script>
 {
 const WF = 'publicar.yml', CHAVE = 'gameframe-admin';
+const ARQ_NOT = 'site/data/noticias.json', ARQ_FON = 'robo/fontes.json';
+const ED = { brasil: 'Brasil', mundo: 'Mundo', cards: 'Card Games' };
+const COR_ED = { brasil: '#009C3B', mundo: '#C2361C', cards: '#5427C2' };
+const TIPO = { noticia: 'Notícia', lancamento: 'Lançamento', anuncio: 'Anúncio', atualizacao: 'Atualização', evento: 'Evento', esports: 'eSports', promocao: 'Promoção', rumor: 'Rumor' };
+const IA = { gemini: 'Gemini', groq: 'Groq', manual: 'Feita no painel' };
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 let sessao = null, timer = null;
+let noticias = null, noticiasSha = '', fontes = null, fontesOrig = '';
 
+/* ---------- GitHub ---------- */
 function gh(caminho, opt = {}) {
   return fetch(`https://api.github.com/repos/${sessao.repo}${caminho}`, {
-    ...opt,
+    ...opt, cache: 'no-store',
     headers: { Authorization: `Bearer ${sessao.token}`, Accept: 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28', ...(opt.headers || {}) },
   });
 }
+const paraB64 = txt => {
+  const b = typeof txt === 'string' ? new TextEncoder().encode(txt) : txt;
+  let s = '';
+  for (let i = 0; i < b.length; i += 0x8000) s += String.fromCharCode.apply(null, b.subarray(i, i + 0x8000));
+  return btoa(s);
+};
+const deB64 = b => new TextDecoder().decode(Uint8Array.from(atob(b.replace(/\n/g, '')), c => c.charCodeAt(0)));
+
+async function lerArquivo(caminho) {
+  const r = await gh(`/contents/${caminho}?ref=main`);
+  if (!r.ok) throw new Error(r.status === 403 || r.status === 404 ? 'O token não consegue ler os arquivos do site. Edite o token e dê a permissão "Contents: Read and write".' : `O GitHub respondeu ${r.status} ao ler ${caminho}.`);
+  const j = await r.json();
+  let txt = j.content ? deB64(j.content) : '';
+  if (!txt) {  // arquivo acima de 1 MB: a API manda o conteúdo cru separado
+    const r2 = await gh(`/contents/${caminho}?ref=main`, { headers: { Accept: 'application/vnd.github.raw+json' } });
+    txt = await r2.text();
+  }
+  return { dados: JSON.parse(txt), sha: j.sha };
+}
+async function gravar(caminho, conteudo, sha, mensagem) {
+  const r = await gh(`/contents/${caminho}`, { method: 'PUT', body: JSON.stringify({ message: mensagem, content: paraB64(conteudo), sha, branch: 'main' }) });
+  if (r.status === 409 || r.status === 422) return null;  // arquivo mudou no meio do caminho
+  if (r.status === 403 || r.status === 404) throw new Error('O token não tem permissão para salvar. No GitHub, edite o token e deixe "Contents" em "Read and write" (além de "Actions"). Depois clique em Update e tente de novo.');
+  if (!r.ok) throw new Error(`O GitHub respondeu ${r.status} ao salvar.`);
+  return (await r.json()).content?.sha || '';
+}
+/* lê a versão mais nova, aplica a mudança e grava; se o robô salvou no meio, repete */
+async function salvarNoticias(mudar, mensagem) {
+  for (let t = 0; t < 4; t++) {
+    const { dados, sha: shaAtual } = await lerArquivo(ARQ_NOT);
+    const nova = mudar(dados);
+    const sha = await gravar(ARQ_NOT, JSON.stringify(nova, null, 1), shaAtual, mensagem);
+    if (sha !== null) { noticias = nova; noticiasSha = sha; return; }
+  }
+  throw new Error('O arquivo de notícias mudou várias vezes seguidas. Espere um minuto e tente de novo.');
+}
+
 function aviso(el, txt, tipo) { el.textContent = txt; el.className = `msg ${tipo || ''}`; el.hidden = !txt; }
 const hojeLocal = () => new Date().toLocaleDateString('sv-SE');
 const STATUS = { queued: 'Na fila', in_progress: 'Rodando', waiting: 'Aguardando', pending: 'Aguardando', success: 'Concluído', failure: 'Falhou', cancelled: 'Cancelado', skipped: 'Pulado' };
+const dataCurta = iso => new Date(iso).toLocaleString('pt-BR', { dateStyle: 'short', timeStyle: 'short' });
 
+/* ---------- login ---------- */
 async function entrar(s, salvar) {
   sessao = s;
   const r = await gh('');
@@ -113,10 +271,21 @@ async function entrar(s, salvar) {
   carregarRuns();
 }
 
+/* ---------- abas ---------- */
+const ABAS = { robo: carregarRuns, materias: abrirMaterias, fontes: abrirFontes, stats: abrirStats };
+document.querySelector('.abas-adm').addEventListener('click', e => {
+  const b = e.target.closest('[role=tab]'); if (!b) return;
+  document.querySelectorAll('.abas-adm [role=tab]').forEach(x => {
+    const on = x === b; x.setAttribute('aria-selected', on); $(x.getAttribute('aria-controls')).hidden = !on;
+  });
+  ABAS[b.id.slice(2)]();
+});
+
+/* ---------- robô ---------- */
 async function carregarRuns() {
   clearTimeout(timer);
   try {
-    const r = await gh(`/actions/workflows/${WF}/runs?per_page=8`);
+    const r = await gh(`/actions/workflows/${WF}/runs?per_page=10`);
     if (!r.ok) throw new Error();
     const { workflow_runs: runs = [] } = await r.json();
     const robo = runs.filter(x => x.event !== 'push');
@@ -124,21 +293,279 @@ async function carregarRuns() {
     const okHoje = robo.some(x => x.conclusion === 'success' && new Date(x.created_at).toLocaleDateString('sv-SE') === hojeLocal());
     const h = $('hoje');
     h.className = `hoje ${rodando ? '' : okHoje ? 'sim' : 'nao'}`;
-    h.lastElementChild.textContent = rodando ? 'O robô está trabalhando agora…' : okHoje ? 'As notícias de hoje já foram publicadas.' : 'O robô ainda não rodou com sucesso hoje.';
+    h.lastElementChild.textContent = rodando ? 'O robô está trabalhando agora…' : okHoje ? 'O robô já rodou hoje.' : 'O robô ainda não rodou com sucesso hoje.';
     $('b-rodar').disabled = rodando;
     $('runs').innerHTML = robo.map(x => {
       const st = x.status === 'completed' ? x.conclusion : x.status;
       const cls = x.status === 'completed' ? x.conclusion : 'run';
-      const quando = new Date(x.created_at).toLocaleString('pt-BR', { dateStyle: 'short', timeStyle: 'short' });
       const origem = x.event === 'schedule' ? 'automática' : 'manual';
-      return `<li><span class="st ${esc(cls)}">${esc(STATUS[st] || st)}</span><span>${esc(quando)} · ${origem}</span><a href="${esc(x.html_url)}" target="_blank" rel="noopener">Ver log</a></li>`;
+      return `<li><span class="st ${esc(cls)}">${esc(STATUS[st] || st)}</span><span>${esc(dataCurta(x.created_at))} · ${origem}</span><a href="${esc(x.html_url)}" target="_blank" rel="noopener">Ver log</a></li>`;
     }).join('') || '<li>Nenhuma execução ainda.</li>';
-    if (rodando) timer = setTimeout(carregarRuns, 10000);
+    if (rodando && !$('t-robo').hidden) timer = setTimeout(carregarRuns, 15000);
   } catch (e) {
     $('runs').innerHTML = '<li>Não consegui carregar as execuções.</li>';
   }
 }
+$('b-rodar').addEventListener('click', async () => {
+  const b = $('b-rodar'); b.disabled = true;
+  aviso($('m-painel'), 'Enviando a ordem para o robô…');
+  try {
+    const r = await gh(`/actions/workflows/${WF}/dispatches`, { method: 'POST', body: JSON.stringify({ ref: 'main', inputs: { por_editoria: $('qtd').value } }) });
+    if (r.status === 204) {
+      aviso($('m-painel'), 'Pronto! O robô começou. Uma rodada leva de 20 a 50 minutos; as matérias entram no site sozinhas no fim.', 'ok');
+      setTimeout(carregarRuns, 4000);
+    } else if (r.status === 403) {
+      throw new Error('O token não tem permissão para rodar o robô. No GitHub, edite o token e deixe "Actions" em "Read and write". Depois clique em Update e tente de novo (não precisa colar o token outra vez).');
+    } else throw new Error(`O GitHub respondeu ${r.status}.`);
+  } catch (err) { aviso($('m-painel'), err.message || 'Sem conexão com o GitHub.', 'erro'); b.disabled = false; }
+});
 
+/* ---------- matérias ---------- */
+async function garantirNoticias(forcar) {
+  if (noticias && !forcar) return;
+  const x = await lerArquivo(ARQ_NOT);
+  noticias = x.dados; noticiasSha = x.sha;
+}
+async function abrirMaterias() {
+  try { await garantirNoticias(true); listar(); }
+  catch (err) { $('lista-mat').innerHTML = ''; aviso($('m-mat'), err.message, 'erro'); }
+}
+function listar() {
+  const q = $('m-busca').value.trim().toLowerCase(), f = $('m-filtro').value;
+  const lista = [...noticias]
+    .sort((a, b) => b.publicado_em.localeCompare(a.publicado_em))
+    .filter(n => !f || (f === 'fixada' ? n.fixada : f === 'oculta' ? n.oculta : n.editoria === f))
+    .filter(n => !q || [n.titulo, n.linha_fina, ...(n.tags || []), ...(n.corpo || [])].join(' ').toLowerCase().includes(q));
+  $('lista-mat').innerHTML = lista.slice(0, 150).map(n => {
+    const img = n.imagem?.url ? `style="background-image:url('${esc(n.imagem.url.replace(/'/g, '%27'))}')"` : '';
+    return `<li class="${n.oculta ? 'oculta' : ''}"><span class="th" ${img}></span>
+      <div><b>${esc(n.titulo)}${n.fixada ? '<span class="tag fix">Fixada</span>' : ''}${n.oculta ? '<span class="tag ocu">Oculta</span>' : ''}</b>
+      <span class="meta">${esc(ED[n.editoria] || n.editoria)} · ${esc(dataCurta(n.publicado_em))} · ${esc(IA[n.ia] || (n.ia ? n.ia : 'IA'))}${n.editado_em ? ' · editada' : ''}</span></div>
+      <div class="acoes"><button class="btn sec peq" type="button" data-editar="${esc(n.id)}">Editar</button>${n.oculta ? '' : `<a class="btn sec peq" href="./#n-${esc(n.id)}" target="_blank" rel="noopener">Ver</a>`}</div></li>`;
+  }).join('') || '<li>Nenhuma matéria encontrada.</li>';
+}
+$('m-busca').addEventListener('input', () => noticias && listar());
+$('m-filtro').addEventListener('change', () => noticias && listar());
+$('lista-mat').addEventListener('click', e => {
+  const b = e.target.closest('[data-editar]'); if (!b) return;
+  abrirEditor(noticias.find(n => n.id === b.dataset.editar));
+});
+$('b-nova').addEventListener('click', () => noticias && abrirEditor(null));
+
+const slug = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60);
+const aleatorio = () => [...crypto.getRandomValues(new Uint8Array(4))].map(b => b.toString(16).padStart(2, '0')).join('');
+
+function abrirEditor(n) {
+  const nova = !n;
+  const m = n || { editoria: 'brasil', tipo: 'noticia', corpo: [], tags: [], fontes: [], imagem: null };
+  const opts = (obj, sel) => Object.entries(obj).map(([k, v]) => `<option value="${k}"${k === sel ? ' selected' : ''}>${esc(v)}</option>`).join('');
+  $('editor-wrap').innerHTML = `<form class="editor" id="f-ed">
+    <div class="topo2"><h2 style="margin:0">${nova ? 'Nova matéria' : 'Editar matéria'}</h2><button class="btn sec peq" type="button" data-fechar>Fechar</button></div>
+    <label for="e-titulo">Título</label><input id="e-titulo" type="text" required maxlength="160">
+    <label for="e-fina">Linha fina (resumo abaixo do título)</label><textarea id="e-fina" rows="2" required maxlength="300"></textarea>
+    <div class="duas">
+      <div><label for="e-ed">Editoria</label><select id="e-ed">${opts(ED, m.editoria)}</select></div>
+      <div><label for="e-tipo">Tipo</label><select id="e-tipo">${opts(TIPO, m.tipo)}</select></div>
+    </div>
+    <label for="e-corpo">Texto</label><textarea id="e-corpo" rows="12" required></textarea>
+    <p class="dica">Separe os parágrafos com uma linha em branco.${m.cartas?.length ? ' Os nomes das cartas citadas continuam virando destaque se aparecerem no texto.' : ''}</p>
+    <label for="e-tags">Tags (separadas por vírgula)</label><input id="e-tags" type="text">
+    <label>Imagem de manchete</label>
+    <div class="img-ed"><div class="prev" id="e-prev"></div><div>
+      <input id="e-img" type="url" placeholder="https://… ou envie um arquivo" aria-label="Endereço da imagem">
+      <div class="duas"><div><label for="e-cred">Crédito</label><input id="e-cred" type="text" placeholder="Ex.: Divulgação/Nintendo"></div>
+      <div><label for="e-arq">Enviar do computador</label><input id="e-arq" type="file" accept="image/*"></div></div>
+      <p class="dica" id="e-img-msg">Use só imagens que você pode publicar (divulgação oficial, suas fotos, etc.).</p>
+    </div></div>
+    <label for="e-fontes">Fontes (uma por linha: Nome | endereço)</label><textarea id="e-fontes" rows="3" placeholder="Nintendo Blast | https://www.nintendoblast.com.br/..."></textarea>
+    <label class="chk"><input id="e-fix" type="checkbox"> Fixar no topo da editoria</label>
+    <label class="chk"><input id="e-ocu" type="checkbox"> Ocultar do site (o robô não publica de novo o mesmo assunto)</label>
+    <div class="botoes"><button class="btn" type="submit" id="e-salvar">${nova ? 'Publicar' : 'Salvar no site'}</button><button class="btn sec" type="button" data-fechar>Cancelar</button></div>
+    <p class="msg" id="e-msg" hidden></p>
+  </form>`;
+  $('e-titulo').value = m.titulo || '';
+  $('e-fina').value = m.linha_fina || '';
+  $('e-corpo').value = (m.corpo || []).join('\n\n');
+  $('e-tags').value = (m.tags || []).join(', ');
+  $('e-img').value = m.imagem?.url || '';
+  $('e-cred').value = m.imagem?.credito || '';
+  $('e-fontes').value = (m.fontes || []).map(f => `${f.nome} | ${f.link}`).join('\n');
+  $('e-fix').checked = !!m.fixada; $('e-ocu').checked = !!m.oculta;
+  let previaLocal = '';
+  const mostrarPrevia = () => {
+    const u = previaLocal || $('e-img').value.trim();
+    $('e-prev').style.backgroundImage = u ? `url("${u.replace(/"/g, '%22')}")` : '';
+  };
+  mostrarPrevia();
+  $('e-img').addEventListener('input', () => { previaLocal = ''; mostrarPrevia(); });
+  $('e-arq').addEventListener('change', async e => {
+    const arq = e.target.files[0]; if (!arq) return;
+    const msg = $('e-img-msg'); msg.textContent = 'Preparando e enviando a imagem…';
+    try {
+      const blob = await reduzir(arq);
+      const nome = `site/img/uploads/${hojeLocal().replace(/-/g, '')}-${slug($('e-titulo').value || 'imagem') || 'imagem'}-${aleatorio()}.jpg`;
+      const bytes = new Uint8Array(await blob.arrayBuffer());
+      const r = await gh(`/contents/${nome}`, { method: 'PUT', body: JSON.stringify({ message: 'Painel: imagem enviada', content: paraB64(bytes), branch: 'main' }) });
+      if (r.status === 403 || r.status === 404) throw new Error('O token não tem permissão "Contents: Read and write".');
+      if (!r.ok) throw new Error(`O GitHub respondeu ${r.status}.`);
+      $('e-img').value = nome.replace(/^site\//, '');
+      if (!$('e-cred').value) $('e-cred').value = 'GameFrame';
+      previaLocal = URL.createObjectURL(blob); mostrarPrevia();
+      msg.textContent = 'Imagem enviada. Ela aparece no site junto com a matéria, quando você salvar.';
+    } catch (err) { msg.textContent = `Não deu para enviar: ${err.message}`; }
+  });
+  $('f-ed').addEventListener('click', e => { if (e.target.closest('[data-fechar]')) { $('editor-wrap').innerHTML = ''; } });
+  $('f-ed').addEventListener('submit', async e => {
+    e.preventDefault();
+    const b = $('e-salvar'); b.disabled = true; aviso($('e-msg'), 'Salvando…');
+    const corpo = $('e-corpo').value.split(/\n\s*\n/).map(p => p.replace(/\s*\n\s*/g, ' ').trim()).filter(Boolean);
+    const fontesEd = $('e-fontes').value.split('\n').map(l => l.split('|').map(x => x.trim())).filter(([nome, link]) => nome && /^https?:\/\//.test(link || '')).map(([nome, link]) => ({ nome, link }));
+    const urlImg = $('e-img').value.trim();
+    const campos = {
+      titulo: $('e-titulo').value.trim(), linha_fina: $('e-fina').value.trim(), editoria: $('e-ed').value, tipo: $('e-tipo').value,
+      corpo, tags: $('e-tags').value.split(',').map(t => t.trim()).filter(Boolean).slice(0, 8), fontes: fontesEd,
+      imagem: urlImg ? { ...(m.imagem?.url === urlImg ? m.imagem : {}), url: urlImg, credito: $('e-cred').value.trim() || 'Divulgação', link: m.imagem?.url === urlImg ? (m.imagem.link || '') : (fontesEd[0]?.link || '') } : null,
+      fixada: $('e-fix').checked, oculta: $('e-ocu').checked,
+    };
+    if (!campos.fixada) delete campos.fixada;
+    if (!campos.oculta) delete campos.oculta;
+    try {
+      if (nova) {
+        const item = { id: `${slug(campos.titulo)}-${aleatorio()}`, ...campos, cartas: [], publicado_em: new Date().toISOString().replace(/\.\d+Z$/, '+00:00'), titulo_fonte: '', conferida_por: Math.max(1, fontesEd.length), ia: 'manual' };
+        await salvarNoticias(lista => [item, ...lista], `Painel: nova matéria “${campos.titulo}”`);
+        m.id = item.id;
+      } else {
+        await salvarNoticias(lista => {
+          const i = lista.findIndex(x => x.id === m.id);
+          if (i < 0) throw new Error('Essa matéria não está mais no arquivo (talvez tenha saído por ser muito antiga).');
+          const atual = { ...lista[i], ...campos, editado_em: new Date().toISOString().replace(/\.\d+Z$/, '+00:00') };
+          if (!campos.fixada) delete atual.fixada;
+          if (!campos.oculta) delete atual.oculta;
+          lista[i] = atual; return lista;
+        }, `Painel: edita “${campos.titulo}”`);
+      }
+      $('editor-wrap').innerHTML = '';
+      aviso($('m-mat'), nova ? 'Matéria publicada! O site atualiza em 1 a 2 minutos.' : 'Alterações salvas! O site atualiza em 1 a 2 minutos.', 'ok');
+      listar();
+    } catch (err) { aviso($('e-msg'), err.message || 'Sem conexão com o GitHub.', 'erro'); b.disabled = false; }
+  });
+  $('editor-wrap').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  $('e-titulo').focus({ preventScroll: true });
+}
+/* reduz a imagem para no máximo 1600 px de largura em JPEG, para o site continuar leve */
+async function reduzir(arq) {
+  const bmp = await createImageBitmap(arq);
+  const f = Math.min(1, 1600 / bmp.width);
+  const c = document.createElement('canvas');
+  c.width = Math.round(bmp.width * f); c.height = Math.round(bmp.height * f);
+  c.getContext('2d').drawImage(bmp, 0, 0, c.width, c.height);
+  return new Promise((ok, falha) => c.toBlob(b => b ? ok(b) : falha(new Error('formato de imagem não suportado')), 'image/jpeg', 0.85));
+}
+
+/* ---------- fontes ---------- */
+async function abrirFontes() {
+  try {
+    const x = await lerArquivo(ARQ_FON);
+    fontes = x.dados; fontes._sha = x.sha; fontesOrig = JSON.stringify(semSha(fontes));
+    desenharFontes();
+  } catch (err) { $('lista-fontes').textContent = ''; aviso($('m-fontes'), err.message, 'erro'); }
+}
+const semSha = f => Object.fromEntries(Object.entries(f).filter(([k]) => k !== '_sha'));
+function desenharFontes() {
+  $('lista-fontes').innerHTML = Object.keys(ED).map(ed => `<h2>${ED[ed]} <span class="dica">(${(fontes[ed] || []).filter(f => f.ativa !== false).length} ligadas de ${(fontes[ed] || []).length})</span></h2>
+    <ul class="fontes-ed">${(fontes[ed] || []).map((f, i) => `<li class="${f.ativa === false ? 'off' : ''}">
+      <label title="Ligada"><input type="checkbox" data-ed="${ed}" data-i="${i}" data-campo="ativa" ${f.ativa !== false ? 'checked' : ''} aria-label="Ligar ${esc(f.nome)}"></label>
+      <div><b>${esc(f.nome)}</b><div class="url">${esc(f.url)}</div></div>
+      <label><input type="checkbox" data-ed="${ed}" data-i="${i}" data-campo="confiavel" ${f.confiavel ? 'checked' : ''}> Confiável</label>
+      <label><input type="checkbox" data-ed="${ed}" data-i="${i}" data-campo="br" ${f.br ? 'checked' : ''}> BR</label>
+      <button class="btn sec peq" type="button" data-remover data-ed="${ed}" data-i="${i}" aria-label="Remover ${esc(f.nome)}">Remover</button></li>`).join('')}</ul>`).join('');
+  mudouFontes();
+}
+function mudouFontes() {
+  const mudou = JSON.stringify(semSha(fontes)) !== fontesOrig;
+  $('b-salvar-fontes').disabled = !mudou;
+  $('d-fontes').textContent = mudou ? 'Há alterações não salvas.' : 'Nenhuma alteração.';
+}
+$('lista-fontes').addEventListener('change', e => {
+  const c = e.target.closest('[data-campo]'); if (!c) return;
+  const f = fontes[c.dataset.ed][+c.dataset.i];
+  if (c.dataset.campo === 'ativa') { if (c.checked) delete f.ativa; else f.ativa = false; c.closest('li').classList.toggle('off', !c.checked); }
+  else f[c.dataset.campo] = c.checked;
+  mudouFontes();
+});
+$('lista-fontes').addEventListener('click', e => {
+  const b = e.target.closest('[data-remover]'); if (!b) return;
+  const f = fontes[b.dataset.ed][+b.dataset.i];
+  if (!confirm(`Remover a fonte "${f.nome}"? (Para pausar sem perder, é só desmarcar.)`)) return;
+  fontes[b.dataset.ed].splice(+b.dataset.i, 1);
+  desenharFontes();
+});
+$('f-fonte').addEventListener('submit', e => {
+  e.preventDefault();
+  if (!fontes) return;
+  const ed = $('nf-ed').value;
+  (fontes[ed] = fontes[ed] || []).push({ nome: $('nf-nome').value.trim(), url: $('nf-url').value.trim(), confiavel: false, br: ed === 'brasil' });
+  $('nf-nome').value = ''; $('nf-url').value = '';
+  desenharFontes();
+});
+$('b-salvar-fontes').addEventListener('click', async () => {
+  const b = $('b-salvar-fontes'); b.disabled = true; aviso($('m-fontes'), 'Salvando…');
+  try {
+    const sha = await gravar(ARQ_FON, JSON.stringify(semSha(fontes), null, 2) + '\n', fontes._sha, 'Painel: atualiza fontes do robô');
+    if (sha === null) throw new Error('O arquivo de fontes mudou desde que você abriu esta aba. Recarregue a aba Fontes e refaça a alteração.');
+    fontes._sha = sha; fontesOrig = JSON.stringify(semSha(fontes)); mudouFontes();
+    aviso($('m-fontes'), 'Fontes salvas! Valem a partir da próxima rodada do robô.', 'ok');
+  } catch (err) { aviso($('m-fontes'), err.message, 'erro'); mudouFontes(); }
+});
+
+/* ---------- estatísticas ---------- */
+async function abrirStats() {
+  caixaAnalytics();
+  try { await garantirNoticias(false); desenharStats(); }
+  catch (err) { $('stats').innerHTML = `<p class="msg erro">${esc(err.message)}</p>`; }
+}
+async function caixaAnalytics() {
+  let id = '';
+  try { id = ((await (await fetch('js/anuncios.js', { cache: 'no-store' })).text()).match(/const ANALYTICS = '([^']*)'/) || [])[1] || ''; } catch (e) {}
+  $('ga-box').innerHTML = id
+    ? `<p><b>Google Analytics ligado</b> (${esc(id)}). Visitas, matérias mais lidas, origem do público e tempo real ficam no painel do Google. Só conta quem aceita os cookies.</p>
+       <div class="botoes" style="margin:0"><a class="btn peq" href="https://analytics.google.com/analytics/web/" target="_blank" rel="noopener">Abrir Google Analytics</a><a class="btn sec peq" href="https://search.google.com/search-console" target="_blank" rel="noopener">Search Console</a></div>`
+    : `<p><b>Google Analytics ainda não configurado.</b> Crie a propriedade em analytics.google.com e passe o ID de métricas (começa com G-) para ativar.</p>
+       <a class="btn sec peq" href="https://analytics.google.com/analytics/web/" target="_blank" rel="noopener">Abrir Google Analytics</a>`;
+}
+function barras(pares, cores) {
+  const max = Math.max(1, ...pares.map(p => p[1]));
+  return pares.map(([nome, v, k]) => `<div class="hbar"><span>${esc(nome)}</span><div class="trilho"><div class="val" style="width:${(v / max * 100).toFixed(1)}%;${cores?.[k] ? `background:${cores[k]}` : ''}" title="${esc(nome)}: ${v}"></div></div><em>${v}</em></div>`).join('');
+}
+function desenharStats() {
+  const vis = noticias.filter(n => !n.oculta);
+  const agora = Date.now(), dia = 864e5;
+  const ult7 = vis.filter(n => agora - new Date(n.publicado_em) < 7 * dia).length;
+  const comImg = vis.filter(n => n.imagem?.url).length;
+  const conta = f => { const c = {}; vis.forEach(n => [].concat(f(n)).forEach(k => k && (c[k] = (c[k] || 0) + 1))); return c; };
+  const porEd = conta(n => n.editoria), porIA = conta(n => n.ia || 'antes'), porFonte = conta(n => (n.fontes || []).map(f => f.nome)), porTag = conta(n => n.tags || []);
+  const dias = [...Array(14)].map((_, i) => { const d = new Date(agora - (13 - i) * dia); return d.toLocaleDateString('sv-SE'); });
+  const porDia = conta(n => new Date(n.publicado_em).toLocaleDateString('sv-SE'));
+  const maxDia = Math.max(1, ...dias.map(d => porDia[d] || 0));
+  const top = (c, n) => Object.entries(c).sort((a, b) => b[1] - a[1]).slice(0, n);
+  $('stats').innerHTML = `<div class="tiles">
+      <div class="tile"><b>${vis.length}</b><span>matérias no ar</span></div>
+      <div class="tile"><b>${ult7}</b><span>publicadas nos últimos 7 dias</span></div>
+      <div class="tile"><b>${vis.length ? Math.round(comImg / vis.length * 100) : 0}%</b><span>com imagem própria</span></div>
+      <div class="tile"><b>${noticias.length - vis.length}</b><span>ocultas pelo admin</span></div>
+    </div>
+    <h2>Matérias por dia (últimos 14 dias)</h2>
+    <div class="colunas" role="img" aria-label="Matérias publicadas por dia nos últimos 14 dias">${dias.map(d => { const v = porDia[d] || 0; const [, m, dd] = d.split('-'); return `<div title="${dd}/${m}: ${v} matéria(s)">${v ? `<b>${v}</b>` : ''}<i style="height:${(v / maxDia * 100).toFixed(1)}%"></i><small>${dd}/${m}</small></div>`; }).join('')}</div>
+    <div class="grade2" style="margin-top:40px">
+      <div><h2>Por editoria</h2>${barras(Object.keys(ED).map(k => [ED[k], porEd[k] || 0, k]), COR_ED)}</div>
+      <div><h2>Quem escreveu</h2>${barras(top(porIA, 6).map(([k, v]) => [IA[k] || (k === 'antes' ? 'Sem registro' : k), v]))}</div>
+      <div><h2>Fontes mais usadas</h2><ol class="rank">${top(porFonte, 10).map(([k, v]) => `<li>${esc(k)} <span class="dica">(${v})</span></li>`).join('')}</ol></div>
+      <div><h2>Assuntos mais frequentes</h2><ol class="rank">${top(porTag, 10).map(([k, v]) => `<li>${esc(k)} <span class="dica">(${v})</span></li>`).join('')}</ol></div>
+    </div>
+    <p class="dica" style="margin-top:24px">Estes números são do conteúdo publicado. Visitas e leituras ficam no Google Analytics.</p>`;
+}
+
+/* ---------- entrar / sair ---------- */
 $('f-login').addEventListener('submit', async e => {
   e.preventDefault();
   const s = { repo: $('repo').value.trim().replace(/^https:\/\/github\.com\//, '').replace(/\/$/, ''), token: $('token').value.trim() };
@@ -148,26 +575,12 @@ $('f-login').addEventListener('submit', async e => {
   catch (err) { sessao = null; aviso($('m-login'), err.message || 'Sem conexão com o GitHub.', 'erro'); }
   $('b-entrar').disabled = false;
 });
-
-$('b-rodar').addEventListener('click', async () => {
-  const b = $('b-rodar'); b.disabled = true;
-  aviso($('m-painel'), 'Enviando a ordem para o robô…');
-  try {
-    const r = await gh(`/actions/workflows/${WF}/dispatches`, { method: 'POST', body: JSON.stringify({ ref: 'main', inputs: { por_editoria: $('qtd').value } }) });
-    if (r.status === 204) {
-      aviso($('m-painel'), 'Pronto! O robô começou. Uma rodada leva de 20 a 50 minutos (o Gemini grátis é lento); as matérias entram no site sozinhas no fim.', 'ok');
-      setTimeout(carregarRuns, 4000);
-    } else if (r.status === 403) {
-      throw new Error('O token só tem permissão de leitura. No GitHub, edite o token: em Repository access escolha "Only select repositories" com o gameframe, e em Permissions deixe "Actions" em "Read and write". Depois clique em Update e tente de novo (não precisa colar o token outra vez).');
-    } else throw new Error(`O GitHub respondeu ${r.status}.`);
-  } catch (err) { aviso($('m-painel'), err.message || 'Sem conexão com o GitHub.', 'erro'); b.disabled = false; }
-});
-
 $('b-sair').addEventListener('click', () => {
   try { localStorage.removeItem(CHAVE); } catch (e) {}
-  sessao = null; clearTimeout(timer);
+  sessao = null; noticias = null; fontes = null; clearTimeout(timer);
   $('token').value = ''; $('v-painel').hidden = true; $('v-login').hidden = false;
 });
+addEventListener('beforeunload', e => { if (fontes && JSON.stringify(semSha(fontes)) !== fontesOrig) e.preventDefault(); });
 
 let salvo = null;
 try { salvo = JSON.parse(localStorage.getItem(CHAVE)); } catch (e) {}

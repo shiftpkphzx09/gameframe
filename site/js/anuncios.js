@@ -1,6 +1,7 @@
-/* GameFrame – consentimento de cookies (LGPD) e espaços de anúncio.
+/* GameFrame – consentimento de cookies (LGPD), Google Analytics e espaços de anúncio.
    Depois que o AdSense aprovar o site, preencha CLIENTE e os SLOTS abaixo e publique. */
 {
+const ANALYTICS = '';          // ID de métricas do Google Analytics 4, ex.: 'G-ABC123XYZ9' (Administrador → Fluxos de dados)
 const CLIENTE = '';            // ex.: 'ca-pub-1234567890123456' (painel do AdSense → Conta → Informações da conta)
 const SLOTS = {                // IDs dos blocos de anúncio criados no AdSense (Anúncios → Por bloco de anúncios)
   faixa: '',                   // horizontal, abaixo da manchete
@@ -22,6 +23,30 @@ function carregarAdSense() {
   s.crossOrigin = 'anonymous';
   s.src = `https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${CLIENTE}`;
   document.head.appendChild(s);
+}
+
+/* Google Analytics: só carrega com consentimento. O site navega por #âncoras, então cada
+   tela vira uma "página" (/brasil, /n-<id>…) enviada à mão a cada troca de tela. */
+let gaCarregado = false;
+function carregarAnalytics() {
+  if (!ANALYTICS || gaCarregado || ler() !== 'aceito') return;
+  gaCarregado = true;
+  const s = document.createElement('script');
+  s.async = true;
+  s.src = `https://www.googletagmanager.com/gtag/js?id=${ANALYTICS}`;
+  document.head.appendChild(s);
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function () { dataLayer.push(arguments); };
+  gtag('js', new Date());
+  gtag('config', ANALYTICS, { send_page_view: false });
+  pagina();
+}
+function pagina() {
+  if (!gaCarregado) return;
+  const h = location.hash.slice(1);
+  const caminho = location.pathname.replace(/index\.html$/, '') + (h || (location.pathname.endsWith('.html') ? '' : 'brasil'));
+  const titulo = document.querySelector('main h1')?.textContent.trim();
+  gtag('event', 'page_view', { page_location: location.origin + caminho, page_title: titulo ? `${titulo} | GameFrame` : document.title });
 }
 
 /* HTML de um espaço de anúncio: bloco do AdSense (com consentimento) ou anúncio da casa */
@@ -47,14 +72,15 @@ function mostrarAviso() { if (aviso) aviso.hidden = false; }
 function decidir(v) {
   gravar(v);
   if (aviso) aviso.hidden = true;
-  if (v === 'aceito') { carregarAdSense(); window.dispatchEvent(new Event('gf-consentimento')); }
-  else if (scriptCarregado) location.reload(); // retirou o consentimento: recarrega sem o script do Google
+  if (v === 'aceito') { carregarAdSense(); carregarAnalytics(); window.dispatchEvent(new Event('gf-consentimento')); }
+  else if (scriptCarregado || gaCarregado) location.reload(); // retirou o consentimento: recarrega sem o script do Google
 }
 document.getElementById('ck-aceitar')?.addEventListener('click', () => decidir('aceito'));
 document.getElementById('ck-recusar')?.addEventListener('click', () => decidir('recusado'));
 document.addEventListener('click', e => { if (e.target.closest('[data-cookies]')) mostrarAviso(); });
 if (!ler()) mostrarAviso();
 carregarAdSense();
+carregarAnalytics();
 
-window.GF = { anuncio, ativarAnuncios };
+window.GF = { anuncio, ativarAnuncios, pagina };
 }

@@ -164,6 +164,7 @@ function rota() {
   else if (h === 'sobre') main.innerHTML = document.getElementById('sobre-tpl').innerHTML;
   else paginaEditoria(ED[h] ? h : 'brasil');
   window.GF?.ativarAnuncios();
+  window.GF?.pagina?.();
   window.scrollTo(0, 0);
 }
 
@@ -181,6 +182,7 @@ window.addEventListener('gf-consentimento', () => todas.length && rota());  // a
 
 fetch('data/noticias.json', { cache: 'no-cache' })
   .then(r => r.json())
-  .then(d => { todas = d.sort((a, b) => b.publicado_em.localeCompare(a.publicado_em)); rota(); })
+  // ocultas: removidas pelo admin (ficam no arquivo para o robô não publicar de novo); fixadas: no topo
+  .then(d => { todas = d.filter(n => !n.oculta).sort((a, b) => (b.fixada ? 1 : 0) - (a.fixada ? 1 : 0) || b.publicado_em.localeCompare(a.publicado_em)); rota(); })
   .catch(() => { main.innerHTML = '<div class="band in"><p class="vazio">Não deu para carregar as notícias agora. Tente de novo em instantes.</p></div>'; });
 }

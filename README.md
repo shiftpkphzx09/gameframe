@@ -77,15 +77,23 @@ O plano grátis do Gemini permite só cerca de 20 pedidos por dia no modelo prin
 
 Sem essa chave, o robô funciona só com o Gemini, como antes.
 
-## Painel do admin (botão para rodar o robô)
+## Painel do admin
 
 Acesse **`/admin.html`** no seu site (`https://gameframe.com.br/admin.html`). A página não tem link no menu e pede para os buscadores não indexarem.
 
 - **Login:** seu repositório (`usuario/gameframe`) mais um **token do GitHub**. Quem confere o token é o próprio GitHub, então ninguém consegue entrar só abrindo o código do site.
-- **Como criar o token:** GitHub → Settings → Developer settings → Personal access tokens → **Fine-grained tokens** → *Only select repositories* (só o do GameFrame) → Permissions → **Actions: Read and write**. Só isso. Se vazar, revogue na mesma tela e crie outro.
-- **No painel:** mostra se as notícias de hoje já saíram, tem o botão **"Rodar o robô agora"** (com 3, 5 ou 8 matérias por editoria) e a lista das últimas execuções com link para o log.
+- **Como criar o token:** GitHub → Settings → Developer settings → Personal access tokens → **Fine-grained tokens** → *Only select repositories* (só o do GameFrame) → Permissions → **Actions: Read and write** e **Contents: Read and write**. Se vazar, revogue na mesma tela e crie outro.
 - O token fica salvo só no seu navegador (se marcar "Lembrar neste aparelho"). O botão "Sair" apaga.
-- As rodadas automáticas continuam ativas. Se preferir rodar **só pelo botão**, apague as linhas `schedule:` e `- cron:` do arquivo `.github/workflows/publicar.yml`.
+
+**Abas do painel**
+- **Robô:** mostra se o robô já rodou hoje, tem o botão **"Rodar o robô agora"** (3, 5 ou 8 matérias por editoria) e as últimas execuções com link para o log.
+- **Matérias:** busca e filtro; **editar** título, linha fina, texto, editoria, tipo, tags, fontes e imagem (por endereço ou **enviando do computador**: a imagem é reduzida e salva em `site/img/uploads/`); **fixar no topo**; **ocultar** (a matéria some do site mas fica no arquivo, para o robô não publicar o mesmo assunto de novo); **criar matéria nova** à mão. Cada salvamento vira um commit e o site atualiza em 1 a 2 minutos.
+- **Fontes:** liga/desliga cada feed do robô, marca como confiável ou brasileira, adiciona e remove feeds. Vale a partir da próxima rodada.
+- **Estatísticas:** números do conteúdo (matérias por dia, por editoria, por IA, fontes e assuntos mais usados) e atalho para o Google Analytics.
+
+Pode editar com o robô rodando: no fim da rodada ele junta as matérias novas com a versão do repositório, e as suas edições prevalecem (`robo/mesclar.py`).
+
+As rodadas automáticas continuam ativas. Se preferir rodar **só pelo botão**, apague as linhas `schedule:` e `- cron:` do arquivo `.github/workflows/publicar.yml`.
 
 ## Rodar o robô no seu PC com a chave num arquivo
 
@@ -126,6 +134,12 @@ O site já vem com:
 - **Política de privacidade** (`site/privacidade.html`), escrita para a LGPD e com o texto que o AdSense exige sobre cookies do Google.
 - **Aviso de cookies**, com "Aceitar" e "Recusar". O script de anúncios do Google **só carrega se o leitor aceitar**. O link "Preferências de cookies" no rodapé reabre o aviso.
 - **Três espaços de anúncio:** faixa abaixo da manchete, retângulo na coluna lateral e um bloco no meio de cada matéria. Enquanto o AdSense não estiver ativo, eles mostram **"Anuncie no GameFrame"** com o seu e-mail, o que já serve para vender patrocínio direto a lojas, eventos e times.
+
+### Ativando o Google Analytics
+1. Em https://analytics.google.com crie uma conta e uma **propriedade** "GameFrame" (fuso de Brasília, moeda Real) e um **fluxo de dados da Web** com `https://gameframe.com.br`.
+2. No fluxo, em **Medição otimizada** → engrenagem, **desligue "Alterações de página com base em eventos do histórico de navegação"**: o site já envia cada troca de tela sozinho, e deixar ligado contaria visitas em dobro.
+3. Copie o **ID de métricas** (começa com `G-`), coloque em `ANALYTICS` no início de `site/js/anuncios.js` e faça commit.
+4. O Analytics só carrega para quem aceita os cookies (LGPD); a política de privacidade já explica isso.
 
 ### Ativando o Google AdSense
 1. Espere ter algumas semanas de conteúdo no ar. Revise algumas matérias à mão: isso ajuda muito na aprovação.

@@ -288,6 +288,8 @@ def coletar(fontes: list[dict]) -> list[dict]:
     agora = dt.datetime.now(dt.timezone.utc)
     itens = []
     for f in fontes:
+        if f.get("ativa") is False:  # desligada no painel do admin
+            continue
         try:
             feed = feedparser.parse(baixar(f["url"]))
         except Exception as e:  # feed fora do ar não derruba o robô
