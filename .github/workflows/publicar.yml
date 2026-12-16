@@ -90,6 +90,7 @@ jobs:
 
   deploy:                 # separado do empacotamento: se falhar, dá para repetir só esta etapa
     needs: empacotar
+    if: always() && needs.empacotar.result == 'success'
     runs-on: ubuntu-latest
     environment:
       name: github-pages
