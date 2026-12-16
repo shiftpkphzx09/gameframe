@@ -24,6 +24,7 @@ import datetime as dt
 import hashlib
 import html
 import json
+import math
 import re
 import os
 import sys
@@ -91,6 +92,43 @@ def similaridade(a: set[str], b: set[str]) -> float:
     if comuns < 3:  # títulos curtos com 1-2 palavras iguais não são o mesmo assunto
         return 0.0
     return comuns / len(a | b)
+
+
+# Mesmo assunto com outras palavras ("Ridge Racer 2 chega ao Arcade Archives" x "Ridge Racer 2 chega
+# aos consoles pela primeira vez"): cada palavra pesa pelo quanto é rara nas notícias coletadas no dia,
+# então nomes próprios ("Kohli", "Doomsdrop") contam muito e palavras comuns quase nada.
+RARIDADE: dict[str, float] = {}
+LIMITE_MESMO_ASSUNTO = 0.15  # calibrado em 2026-12-16 (851 itens coletados, 39 matérias): pegou 21 de 25
+                             # repetidas reais e barrou 1 de 11 notícias diferentes do mesmo jogo
+
+
+def calibrar_raridade(textos: list[str]) -> None:
+    contagem: dict[str, int] = {}
+    for t in textos:
+        for tok in tokens(t):
+            contagem[tok] = contagem.get(tok, 0) + 1
+    n = len(textos)
+    RARIDADE.clear()
+    RARIDADE.update({tok: math.log((n + 1) / (c + 1)) for tok, c in contagem.items()})
+    RARIDADE["_padrao"] = math.log(n + 1)  # palavra nunca vista: tão rara quanto possível
+
+
+def peso_assunto(a: set[str], b: set[str]) -> float:
+    if not RARIDADE or len(a & b) < 2:
+        return 0.0
+    w = lambda s: sum(RARIDADE.get(t, RARIDADE["_padrao"]) for t in s)
+    return w(a & b) / max(w(a | b), 1e-9)  # Jaccard com peso pela raridade
+
+
+def assunto_da_materia(m: dict) -> set[str]:
+    return tokens(" ".join([m.get("titulo", ""), m.get("linha_fina", ""), m.get("titulo_fonte", "")]))
+
+
+def assunto_repetido(novo: set[str], ja_temos: list[dict]) -> str | None:
+    for p in ja_temos:
+        if peso_assunto(novo, assunto_da_materia(p)) >= LIMITE_MESMO_ASSUNTO:
+            return p["titulo"]
+    return None
 
 
 def slugify(texto: str) -> str:
@@ -363,7 +401,7 @@ def pontuar(grupo: list[dict], editoria: str = "") -> float:
 
 NAO_NOTICIA = re.compile(
     r"\b(podcast|poll|enquete|replay|review|an[aá]lise|unboxing|quiz|hor[oó]scopo|free to watch|watch on|cupom|cupons|sitewide|how to|ranked|tier list|guide|guia|"
-    r"como (fazer|conseguir|obter|desbloquear|encontrar)|the \d+ best|os \d+ melhores|walkthrough|detonado|decks de|artigos e not[ií]cias de|faqs?|value report|episode|epis[oó]dio|s\d+ ?e\d+|deck (magic|pok[eé]mon|yu-gi-oh|one piece|lorcana))\b|\d+% off\b|\bvs\.? [^|]+\|", re.I)
+    r"como (fazer|conseguir|obter|desbloquear|encontrar)|the \d+ best|os \d+ melhores|walkthrough|detonado|decks de|artigos e not[ií]cias de|faqs?|value report|episode|epis[oó]dio|s\d+ ?e\d+|deck (magic|pok[eé]mon|yu-gi-oh|one piece|lorcana)|explained|explicad[oa]s?)\b|\d+% off\b|\bvs\.? [^|]+\||^(what|which|where|when) (are|is|was|to)\b|^o que (é|são)\b|\|\s*(brewer'?s kitchen|instant deck tech|budget magic|against the odds|much abrew|goldfish gladiators|single scoop|stream highlights|deck tech)\b", re.I)  # guias e séries de vídeo
 
 
 GAMES = re.compile(
@@ -792,6 +830,7 @@ def escrever(chave: dict, editoria: str, g: list[dict], ja_temos: list[dict], po
     # mesma notícia já publicada (ex.: veio em inglês no Mundo e em português no Brasil)?
     novo = tokens(materia["titulo"])
     repetida = next((p["titulo"] for p in ja_temos if similaridade(novo, tokens(p["titulo"])) >= 0.4), None)
+    repetida = repetida or assunto_repetido(assunto_da_materia(materia) | {t for i in g for t in i["tokens"]}, ja_temos)
     if repetida:
         print(f"     - repetida, já temos: {repetida[:70]}")
         return None
@@ -854,6 +893,8 @@ def main() -> None:
         print(f"\n== coletando {editoria.upper()} ==")
         coletados[editoria] = coletar(fontes.get(editoria, []))
     pool = [i for itens in coletados.values() for i in itens if i.get("imagem")]
+    calibrar_raridade([i["titulo"] + " " + i["resumo"][:300] for itens in coletados.values() for i in itens]
+                      + [p["titulo"] + " " + p.get("linha_fina", "") for p in publicadas])
 
     # rodízio entre as editorias (Brasil, Mundo, Card Games, Brasil...): se a cota das IAs acabar
     # no meio da rodada, todas as editorias já receberam matérias
@@ -874,6 +915,11 @@ def main() -> None:
                 continue
             g = f["pautas"].pop(0)
             if ja_publicado(g, novas):
+                continue
+            # mesmo assunto já publicado com outras palavras? descarta antes de gastar cota de IA
+            repetida = assunto_repetido({t for i in g for t in i["tokens"]}, publicadas + novas)
+            if repetida:
+                print(f"\n   [{editoria}] {g[0]['titulo'][:80]}\n     - mesmo assunto de: {repetida[:70]}")
                 continue
             f["tentativas"] += 1
             andou = True
