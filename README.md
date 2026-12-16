@@ -18,7 +18,7 @@ gameframe/
 
 ## Como o robô trabalha
 
-1. **Coleta**: lê os feeds RSS de cada editoria (`brasil`, `mundo`, `cards`) das últimas 48 h.
+1. **Coleta**: lê os feeds RSS de cada editoria (`brasil`, `mundo`, `cards`, `dc500`) das últimas 48 h. A editoria `dc500` (Commander Duel 500) também lê a lista de artigos do MTGDC500, que não tem RSS, olhando até 45 dias para trás; a aba dela traz um guia fixo do formato (em `site/index.html`, `#dc500-tpl`) acima das matérias.
 2. **Agrupamento**: junta matérias de veículos diferentes sobre o mesmo assunto.
 3. **Conferência**: só vira pauta o assunto confirmado por **2 ou mais fontes independentes**, ou publicado por fonte marcada `"confiavel": true`. Também pula o que já foi publicado.
 4. **Redação**: o Google Gemini (`gemini-3.8-flash`, **plano grátis**) escreve uma matéria **nova** em PT-BR, só com fatos das fontes, marcando rumores como rumores. Pode recusar a pauta (`publicar=false`) se não for sobre games, se for publicidade ou se o material for fraco.

@@ -19,6 +19,7 @@
 body[data-ed=brasil]{--acento:#FFDF00;--faixa:#009C3B;--faixa2:#00702A}
 body[data-ed=mundo]{--acento:#FFC2A6;--faixa:#C2361C;--faixa2:#8D2112}
 body[data-ed=cards]{--acento:#C9B6FF;--faixa:#5427C2;--faixa2:#3A1690}
+body[data-ed=dc500]{--acento:#7FE6CB;--faixa:#0E7C66;--faixa2:#08574A}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:90px}
 body{margin:0;background:var(--noite);color:var(--gelo);font:16px/1.55 var(--texto);overflow-x:clip}
@@ -117,6 +118,30 @@ a.credito:hover{text-decoration:underline}
 .passos li::before{content:counter(p);grid-row:span 2;width:56px;height:56px;border-radius:8px;background:var(--azul);color:var(--sol);font:bold 28px/56px var(--texto);text-align:center}
 .passos b{font-size:20px}
 .passos span{color:var(--apoio)}
+
+/* Commander Duel 500: guia do formato no topo da aba */
+.guia-dc{max-width:1240px;margin:0 auto}
+.guia-topo{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:28px;align-items:center;padding:28px;border-radius:14px;background:linear-gradient(135deg,var(--faixa),var(--faixa2))}
+.guia-topo h1{font-size:clamp(32px,4.4vw,52px);letter-spacing:-.04em;margin:10px 0 12px;color:#fff}
+.guia-topo .rotulo{color:var(--sol)}
+.guia-topo .lead{font-size:19px;color:#E9FFF8;margin:0}
+.guia-numeros{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.guia-numeros li{background:#05241Ecc;border-radius:10px;padding:14px 16px}
+.guia-numeros b{display:block;font-size:30px;color:var(--sol);letter-spacing:-.03em}
+.guia-numeros span{font-size:14px;color:#CFEFE6}
+.guia-grade{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:20px 0 32px}
+.guia-grade section{background:var(--painel);border-radius:12px;padding:20px 22px;border-top:4px solid var(--acento)}
+.guia-grade h2{font-size:20px;margin:0 0 10px}
+.guia-grade ul,.guia-grade ol{margin:0;padding-left:20px;color:var(--corpo)}
+.guia-grade li{margin:6px 0}
+.guia-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:14px}
+.guia-links a{display:flex;flex-direction:column;gap:6px;padding:16px 18px;border:1px solid var(--linha);border-radius:10px;background:var(--painel);text-decoration:none}
+.guia-links a:hover{border-color:var(--acento)}
+.guia-links b{color:var(--acento);font-size:18px}
+.guia-links span{font-size:14px;color:var(--apoio)}
+.guia-fonte{margin-top:16px}
+.guia-fonte a{color:var(--acento)}
+@media(max-width:800px){.guia-topo{grid-template-columns:1fr;padding:22px}}
 
 /* rodapé */
 .rodape{border-top:1px solid var(--linha);margin-top:48px}

@@ -162,7 +162,7 @@ details ol{padding-left:20px}
       <div class="barra">
         <input id="m-busca" type="search" placeholder="Buscar por título, tag ou texto" aria-label="Buscar matérias">
         <select id="m-filtro" aria-label="Filtrar">
-          <option value="">Todas as editorias</option><option value="brasil">Brasil</option><option value="mundo">Mundo</option><option value="cards">Card Games</option>
+          <option value="">Todas as editorias</option><option value="brasil">Brasil</option><option value="mundo">Mundo</option><option value="cards">Card Games</option><option value="dc500">Commander Duel 500</option>
           <option value="fixada">Fixadas</option><option value="oculta">Ocultas</option>
         </select>
         <button class="btn peq" id="b-nova" type="button">+ Nova matéria</button>
@@ -178,7 +178,7 @@ details ol{padding-left:20px}
       <div id="lista-fontes">Carregando…</div>
       <h2>Adicionar fonte (feed RSS)</h2>
       <form class="nova-fonte" id="f-fonte">
-        <div><label for="nf-ed">Editoria</label><select id="nf-ed"><option value="brasil">Brasil</option><option value="mundo">Mundo</option><option value="cards">Card Games</option></select></div>
+        <div><label for="nf-ed">Editoria</label><select id="nf-ed"><option value="brasil">Brasil</option><option value="mundo">Mundo</option><option value="cards">Card Games</option><option value="dc500">Commander Duel 500</option></select></div>
         <div><label for="nf-nome">Nome</label><input id="nf-nome" type="text" required placeholder="Ex.: Nome do site"></div>
         <div><label for="nf-url">Endereço do feed RSS</label><input id="nf-url" type="url" required placeholder="https://site.com/feed"></div>
         <button class="btn peq" type="submit">Adicionar</button>
@@ -199,9 +199,9 @@ details ol{padding-left:20px}
 {
 const WF = 'publicar.yml', CHAVE = 'gameframe-admin';
 const ARQ_NOT = 'site/data/noticias.json', ARQ_FON = 'robo/fontes.json';
-const ED = { brasil: 'Brasil', mundo: 'Mundo', cards: 'Card Games' };
-const COR_ED = { brasil: '#009C3B', mundo: '#C2361C', cards: '#5427C2' };
-const TIPO = { noticia: 'Notícia', lancamento: 'Lançamento', anuncio: 'Anúncio', atualizacao: 'Atualização', evento: 'Evento', esports: 'eSports', promocao: 'Promoção', rumor: 'Rumor' };
+const ED = { brasil: 'Brasil', mundo: 'Mundo', cards: 'Card Games', dc500: 'Commander Duel 500' };
+const COR_ED = { brasil: '#009C3B', mundo: '#C2361C', cards: '#5427C2', dc500: '#0E7C66' };
+const TIPO = { noticia: 'Notícia', lancamento: 'Lançamento', anuncio: 'Anúncio', atualizacao: 'Atualização', evento: 'Evento', esports: 'eSports', promocao: 'Promoção', rumor: 'Rumor', guia: 'Guia', analise: 'Análise' };
 const IA = { gemini: 'Gemini', groq: 'Groq', manual: 'Feita no painel' };
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));

@@ -1,6 +1,8 @@
 name: Robô de notícias + publicação
 
 on:
+  # Agenda: o GitHub registra o cron quando este arquivo muda no main. Se as rodadas agendadas
+  # não aparecerem em `gh run list --event schedule`, qualquer edição neste arquivo registra de novo.
   schedule:
     - cron: "17 9 * * *"   # 06:17 (Brasília) — minuto quebrado: o GitHub costuma pular agendamentos na hora cheia
     - cron: "43 19 * * *"  # 16:43 (Brasília) — 2ª rodada (Groq tem cota de sobra; repetidas são descartadas)

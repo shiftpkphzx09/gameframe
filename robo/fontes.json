@@ -1,5 +1,5 @@
 {
-  "_comentario": "Fontes RSS por editoria. 'confiavel': true = fonte consolidada; uma notícia só de fonte não-confiável precisa ser confirmada por uma 2ª fonte. Feeds que falharem são apenas ignorados no dia. Os sites da Liga (LigaMagic, LigaPokemon etc.) bloqueiam robôs, então as matérias deles chegam pela busca do Google Notícias, sem acessar os sites.",
+  "_comentario": "Fontes RSS por editoria. 'confiavel': true = fonte consolidada; uma notícia só de fonte não-confiável precisa ser confirmada por uma 2ª fonte. Feeds que falharem são apenas ignorados no dia. Os sites da Liga (LigaMagic, LigaPokemon etc.) bloqueiam robôs, então as matérias deles chegam pela busca do Google Notícias, sem acessar os sites. Commander Duel 500 (dc500): o MTGDC500 não tem RSS, então o robô lê a lista de artigos (tipo 'mtgdc500'); 'janela_horas' é quanto tempo para trás cada fonte é lida. O duelcommander500.com.br (Farpas de Mana) pede uso só como referência (robots.txt), por isso aparece só como link no guia da aba, não como fonte.",
   "brasil": [
     {
       "nome": "Google Notícias (games BR)",
@@ -250,6 +250,23 @@
       "url": "https://bleedingcool.com/games/feed/",
       "confiavel": false,
       "br": false
+    }
+  ],
+  "dc500": [
+    {
+      "nome": "MTGDC500",
+      "url": "https://mtgdc500.com.br/artigos",
+      "tipo": "mtgdc500",
+      "janela_horas": 1080,
+      "confiavel": true,
+      "br": true
+    },
+    {
+      "nome": "Commander Duel 500 (Google Notícias)",
+      "url": "https://news.google.com/rss/search?q=%22Duel+Commander+500%22+OR+%22Commander+Duel+500%22+OR+DC500+OR+MTGDC500+when%3A7d&hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+      "janela_horas": 168,
+      "confiavel": false,
+      "br": true
     }
   ]
 }
