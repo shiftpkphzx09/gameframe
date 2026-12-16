@@ -606,10 +606,15 @@
    }
   ],
   "cartas": [],
-  "imagem": null,
+  "imagem": {
+   "url": "https://maquinadoesporte.com.br/wp-content/uploads/2026/09/PIF-avalia-fusao-de-Eletronic-Arts-e-Savvy-Games-Group-Arte-Maquina-do-Esporte.jpg",
+   "credito": "Divulgação",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQanRFb2paTUxfcGIybEZtRFc1WFVlbG11Tk5sMl92RzE0V2ZpaTlYaTZLSzRFZW1BV2NtNzZYbEpZRjZpdFU0MWYtRjNqeC1zQTNEMVRxdUZqOThQQTFkeHRkbEY3NVNlSFRQOHU4bXRpRWVsb1lQMWk3N2VLT29rcTdxNzFVNzUxNGpEcEFLRTMwRE90eGx3NnhNZ3ZTR0IzOURGbFZTTGN0QXgyeEM3aE1TYnQ2ZG9Tbkp3VWhpWWt3djM50gHTAUFVX3lxTFBzWHdrLWR2R2I5cWF3Z2F1a2g3Vkp1Z2VpRU9MVUx5NFh5NkYzYVZiRERlcmJ1anFXOGlRRGo2NG5fb3Y3U3pOZ0lVdExZQ2JjSnhiT0VvOHhETjFWZlZOVDI5WUNPQ3J5dmYtZTV5TXZsZWZiYnl2WE5FamRLOWFJd1o4YnJEZjRTS3QxakhvT0ljTXBIRmFrSnFFZEI5V2kwcXF6OFNPd0J3RVJnWG5oSHU4TUJkZmxHalRaTWtGRlRyM2lMZS1iaTA1N1BzdWp1LWM?oc=5"
+  },
   "titulo_fonte": "Electronic Arts se une a grupo saudita para criar gigante dos games",
   "conferida_por": 2,
-  "ia": "groq"
+  "ia": "groq",
+  "editado_em": "2026-12-16T22:44:04+00:00"
  },
  {
   "id": "pioneer-recebe-nova-lista-de-banimentos-e-jeweled-lotus-dispara-de-pre-6df8730c",
