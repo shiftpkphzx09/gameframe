@@ -20,13 +20,16 @@ permissions:
   pages: write
   id-token: write
 
+# uma rodada do robô por vez; publicações de edições do painel (push) têm fila própria,
+# para entrarem no ar em 1-2 minutos mesmo com o robô rodando
+concurrency:
+  group: ${{ github.event_name == 'push' && 'pages' || 'robo' }}
+  cancel-in-progress: false
+
 jobs:
   robo:
     if: github.event_name != 'push'
     runs-on: ubuntu-latest
-    concurrency:            # uma rodada do robô por vez
-      group: robo
-      cancel-in-progress: false
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -76,9 +79,6 @@ jobs:
     needs: robo
     if: always() && (needs.robo.result == 'success' || needs.robo.result == 'skipped')
     runs-on: ubuntu-latest
-    concurrency:            # publicação separada do robô: edições do painel entram no ar
-      group: pages          # em 1-2 minutos mesmo com o robô rodando
-      cancel-in-progress: false
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
