@@ -87,6 +87,7 @@ Acesse **`/admin.html`** no seu site (`https://gameframe.com.br/admin.html`). A 
 
 **Abas do painel**
 - **Robô:** mostra se o robô já rodou hoje, tem o botão **"Rodar o robô agora"** (3, 5 ou 8 matérias por editoria) e as últimas execuções com link para o log.
+- **Pedir matéria:** escreva um tema (ou use os atalhos do Commander Duel 500: metagame da semana, comandantes em alta, resultado do CLM), escolha a editoria e, se quiser, cole até 3 links de referência. O robô busca o tema no Google Notícias (30 dias) e, no DC500, nos artigos e no metagame do MTGDC500, e escreve **uma** matéria. Sem fontes suficientes (2 veículos, um link seu ou uma fonte confiável), ele não escreve nada e o pedido aparece como "Sem matéria" (o log explica). Na linha de comando: `python robo/coletor.py --tema "..." --editoria-pedido dc500 [--links "url1 url2"]`.
 - **Matérias:** busca e filtro; **editar** título, linha fina, texto, editoria, tipo, tags, fontes e imagem (por endereço ou **enviando do computador**: a imagem é reduzida e salva em `site/img/uploads/`); **fixar no topo**; **ocultar** (a matéria some do site mas fica no arquivo, para o robô não publicar o mesmo assunto de novo); **criar matéria nova** à mão. Cada salvamento vira um commit e o site atualiza em 1 a 2 minutos.
 - **Fontes:** liga/desliga cada feed do robô, marca como confiável ou brasileira, adiciona e remove feeds. Vale a partir da próxima rodada.
 - **Estatísticas:** números do conteúdo (matérias por dia, por editoria, por IA, fontes e assuntos mais usados) e atalho para o Google Analytics.

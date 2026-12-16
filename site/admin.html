@@ -48,6 +48,9 @@ h3{font-size:16px;margin:0}
 details{margin-top:18px;color:var(--mute)}
 details ol{padding-left:20px}
 .estreito{max-width:640px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 0}
+.chips button{border:1px solid var(--linha);background:var(--bg2);color:var(--ink);border-radius:999px;padding:8px 14px;font:600 14px var(--texto);cursor:pointer;min-height:36px}
+.chips button:hover{border-color:var(--azul)}
 /* abas */
 .abas-adm{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 24px;border-bottom:2px solid var(--linha)}
 .abas-adm button{border:0;background:none;font:bold 16px var(--texto);color:var(--mute);padding:12px 16px;cursor:pointer;border-bottom:3px solid transparent;margin-bottom:-2px}
@@ -140,6 +143,7 @@ details ol{padding-left:20px}
     <p class="sub" id="p-repo"></p>
     <div class="abas-adm" role="tablist">
       <button type="button" role="tab" aria-selected="true" aria-controls="t-robo" id="a-robo">Robô</button>
+      <button type="button" role="tab" aria-selected="false" aria-controls="t-pedir" id="a-pedir">Pedir matéria</button>
       <button type="button" role="tab" aria-selected="false" aria-controls="t-materias" id="a-materias">Matérias</button>
       <button type="button" role="tab" aria-selected="false" aria-controls="t-fontes" id="a-fontes">Fontes</button>
       <button type="button" role="tab" aria-selected="false" aria-controls="t-stats" id="a-stats">Estatísticas</button>
@@ -155,6 +159,29 @@ details ol{padding-left:20px}
       <p class="dica">O robô também roda sozinho duas vezes por dia (por volta de 06:17 e 16:43). Você pode editar matérias mesmo com ele rodando: suas edições são preservadas.</p>
       <h2>Últimas execuções</h2>
       <ul class="runs" id="runs"><li>Carregando…</li></ul>
+    </div>
+
+    <!-- PEDIR MATÉRIA -->
+    <div role="tabpanel" id="t-pedir" aria-labelledby="a-pedir" class="estreito" hidden>
+      <p class="sub">Escolha um tema e o robô procura fontes sobre ele (Google Notícias dos últimos 30 dias e, no Commander Duel 500, os artigos e o metagame do MTGDC500) e escreve uma matéria. Ele só publica se achar fontes: nada de inventar.</p>
+      <form id="f-pedir">
+        <label for="p-tema">Tema da matéria</label>
+        <input id="p-tema" type="text" required maxlength="200" placeholder="Ex.: comandantes em alta no metagame do DC500">
+        <div class="chips" aria-label="Sugestões para o Commander Duel 500">
+          <button type="button" data-tema="metagame da semana no Duel Commander 500: comandantes mais jogados e com melhor desempenho">Metagame da semana</button>
+          <button type="button" data-tema="comandantes em alta e em queda no metagame do Duel Commander 500">Comandantes em alta</button>
+          <button type="button" data-tema="resultados do Circuito LigaMagic de Duel Commander 500">Resultado do CLM</button>
+        </div>
+        <label for="p-ed">Editoria</label>
+        <select id="p-ed"><option value="dc500">Commander Duel 500</option><option value="cards">Card Games</option><option value="brasil">Brasil</option><option value="mundo">Mundo</option></select>
+        <label for="p-links">Links de referência <span class="dica">(opcional, até 3, um por linha)</span></label>
+        <textarea id="p-links" rows="3" placeholder="https://..."></textarea>
+        <p class="dica">Com um link seu, o robô já pode escrever só com ele. Sem link, precisa achar o tema em dois veículos diferentes ou numa fonte confiável.</p>
+        <button class="btn grande" id="b-pedir" type="submit">Pedir matéria</button>
+      </form>
+      <p class="msg" id="m-pedir" hidden></p>
+      <h2>Pedidos recentes</h2>
+      <ul class="runs" id="runs-pedido"><li>Carregando…</li></ul>
     </div>
 
     <!-- MATÉRIAS -->
@@ -273,7 +300,7 @@ async function entrar(s, salvar) {
 }
 
 /* ---------- abas ---------- */
-const ABAS = { robo: carregarRuns, materias: abrirMaterias, fontes: abrirFontes, stats: abrirStats };
+const ABAS = { robo: carregarRuns, pedir: carregarPedidos, materias: abrirMaterias, fontes: abrirFontes, stats: abrirStats };
 document.querySelector('.abas-adm').addEventListener('click', e => {
   const b = e.target.closest('[role=tab]'); if (!b) return;
   document.querySelectorAll('.abas-adm [role=tab]').forEach(x => {
@@ -289,7 +316,7 @@ async function carregarRuns() {
     const r = await gh(`/actions/workflows/${WF}/runs?per_page=10`);
     if (!r.ok) throw new Error();
     const { workflow_runs: runs = [] } = await r.json();
-    const robo = runs.filter(x => x.event !== 'push');
+    const robo = runs.filter(x => x.event !== 'push' && !(x.display_title || '').startsWith('Pauta pedida'));  // pedidos têm aba própria
     const rodando = robo.some(x => x.status !== 'completed');
     const okHoje = robo.some(x => x.conclusion === 'success' && new Date(x.created_at).toLocaleDateString('sv-SE') === hojeLocal());
     const h = $('hoje');
@@ -319,6 +346,51 @@ $('b-rodar').addEventListener('click', async () => {
       throw new Error('O token não tem permissão para rodar o robô. No GitHub, edite o token e deixe "Actions" em "Read and write". Depois clique em Update e tente de novo (não precisa colar o token outra vez).');
     } else throw new Error(`O GitHub respondeu ${r.status}.`);
   } catch (err) { aviso($('m-painel'), err.message || 'Sem conexão com o GitHub.', 'erro'); b.disabled = false; }
+});
+
+/* ---------- pedir matéria ---------- */
+let timerPedido;
+async function carregarPedidos() {
+  clearTimeout(timerPedido);
+  try {
+    const r = await gh(`/actions/workflows/${WF}/runs?event=workflow_dispatch&per_page=30`);
+    if (!r.ok) throw new Error();
+    const { workflow_runs: runs = [] } = await r.json();
+    const pedidos = runs.filter(x => (x.display_title || '').startsWith('Pauta pedida')).slice(0, 8);
+    $('runs-pedido').innerHTML = pedidos.map(x => {
+      const st = x.status === 'completed' ? x.conclusion : x.status;
+      const cls = x.status === 'completed' ? x.conclusion : 'run';
+      // "Falhou" num pedido quase sempre é: não achou fontes, ou a IA recusou. O log diz qual.
+      const txt = st === 'failure' ? 'Sem matéria' : (STATUS[st] || st);
+      return `<li><span class="st ${esc(cls)}">${esc(txt)}</span><span>${esc(x.display_title.replace(/^Pauta pedida: /, ''))}<br><small class="dica">${esc(dataCurta(x.created_at))}</small></span><a href="${esc(x.html_url)}" target="_blank" rel="noopener">Ver log</a></li>`;
+    }).join('') || '<li>Nenhum pedido ainda.</li>';
+    if (pedidos.some(x => x.status !== 'completed') && !$('t-pedir').hidden) timerPedido = setTimeout(carregarPedidos, 15000);
+  } catch (e) {
+    $('runs-pedido').innerHTML = '<li>Não consegui carregar os pedidos.</li>';
+  }
+}
+document.querySelector('.chips').addEventListener('click', e => {
+  const b = e.target.closest('[data-tema]'); if (!b) return;
+  $('p-tema').value = b.dataset.tema; $('p-ed').value = 'dc500'; $('p-tema').focus();
+});
+$('f-pedir').addEventListener('submit', async e => {
+  e.preventDefault();
+  const b = $('b-pedir'); b.disabled = true;
+  const links = $('p-links').value.split(/\s+/).filter(l => /^https?:\/\//.test(l)).slice(0, 3).join(' ');
+  aviso($('m-pedir'), 'Enviando o pedido para o robô…');
+  try {
+    const r = await gh(`/actions/workflows/${WF}/dispatches`, { method: 'POST', body: JSON.stringify({ ref: 'main', inputs: { tema: $('p-tema').value.trim(), editoria: $('p-ed').value, links } }) });
+    if (r.status === 204) {
+      aviso($('m-pedir'), 'Pedido enviado! Leva de 2 a 5 minutos (se o robô estiver no meio de uma rodada, o pedido espera ela acabar). A matéria entra no site sozinha.', 'ok');
+      $('p-tema').value = ''; $('p-links').value = '';
+      setTimeout(carregarPedidos, 5000);
+    } else if (r.status === 403) {
+      throw new Error('O token não tem permissão para rodar o robô. No GitHub, edite o token e deixe "Actions" em "Read and write".');
+    } else if (r.status === 422) {
+      throw new Error('O GitHub ainda não conhece o formulário de pedidos. Aguarde alguns minutos e tente de novo.');
+    } else throw new Error(`O GitHub respondeu ${r.status}.`);
+  } catch (err) { aviso($('m-pedir'), err.message || 'Sem conexão com o GitHub.', 'erro'); }
+  b.disabled = false;
 });
 
 /* ---------- matérias ---------- */

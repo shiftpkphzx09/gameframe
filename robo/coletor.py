@@ -400,6 +400,9 @@ def coletar(fontes: list[dict]) -> list[dict]:
         if f.get("tipo") == "mtgdc500":
             itens += coletar_mtgdc500(f, agora)
             continue
+        if f.get("tipo") == "mtgdc500_meta":
+            itens += coletar_metagame(f, agora)
+            continue
         try:
             feed = feedparser.parse(baixar(f["url"]))
         except Exception as e:  # feed fora do ar não derruba o robô
@@ -471,6 +474,42 @@ def coletar_mtgdc500(f: dict, agora: dt.datetime) -> list[dict]:
     return itens
 
 
+def coletar_metagame(f: dict, agora: dt.datetime) -> list[dict]:
+    """Página de metagame do MTGDC500 (números de verdade: presença, TOP 4, tendência). Vira no máximo uma
+    matéria por semana: o link leva a semana no fim, e só o link conta para saber se já foi publicada."""
+    try:
+        bruto = baixar(f["url"]).decode("utf-8", errors="replace")
+    except Exception as e:
+        print(f"   ! falhou {f['nome']}: {e}")
+        return []
+    texto = re.sub(r"(?is)<(script|style|nav|header|footer|form|select)[^>]*>.*?</\1>", " ", bruto)
+    texto = html.unescape(re.sub(r"<[^>]+>", "\n", texto))
+    linhas = [l.strip() for l in texto.splitlines() if l.strip()]
+    texto = " ".join(linhas)
+    ini = texto.find("Leitura rápida")
+    texto = texto[ini if ini >= 0 else 0:][:6000]
+    if len(texto) < 300:
+        print(f"   - {f['nome']}: página sem dados")
+        return []
+    ano, semana, _ = agora.isocalendar()
+    titulo = f"Metagame do Duel Commander 500 no MTGDC500 (semana {semana} de {ano})"
+    print(f"   - {f['nome']}: 1 item (semana {semana})")
+    return [{
+        "titulo": titulo,
+        "resumo": "Dados da página de metagame do MTGDC500, consultada em "
+                  f"{agora.day} de {MESES[agora.month - 1]} de {agora.year}: " + texto,
+        "texto": "",
+        "link": f"{f['url']}#semana-{ano}-{semana}",
+        "imagem": "",
+        "fonte": f["nome"],
+        "confiavel": True,
+        "br": True,
+        "data": agora.isoformat(),
+        "tokens": tokens(titulo),
+        "so_link": True,
+    }]
+
+
 # ------------------------------------------- 2. agrupamento + 3. conferência
 def agrupar(itens: list[dict]) -> list[list[dict]]:
     grupos: list[list[dict]] = []
@@ -502,12 +541,18 @@ def pontuar(grupo: list[dict], editoria: str = "") -> float:
     # Card Games: eventos e torneios na frente (LigaFest, regionais, Worlds, pré-lançamentos...);
     # a Liga conta como mais uma fonte brasileira, com um pequeno empurrão
     texto = " ".join(i["titulo"] + " " + i["resumo"][:300] for i in grupo)
-    evento = editoria == "cards" and bool(EVENTOS.search(texto))
+    evento = editoria in ("cards", "dc500") and bool(EVENTOS.search(texto))
+    # Commander Duel 500: metagame (o que está ganhando, comandantes em alta, resultados) vem primeiro
+    meta = editoria == "dc500" and bool(METAGAME.search(texto))
     liga = editoria == "cards" and any(e_liga(i) for i in grupo)
     direta = any("news.google.com" not in i["link"] for i in grupo)  # fonte direta = texto completo e imagem
     brasil = any(i.get("br") for i in grupo)  # foco do portal: cena brasileira na frente
     return (fontes_distintas * 4 + any(i["confiavel"] for i in grupo) + 1.5 * direta
-            + 0.5 * any(i.get("imagem") for i in grupo) + 3 * brasil + 5 * evento + 1 * liga)
+            + 0.5 * any(i.get("imagem") for i in grupo) + 3 * brasil + 5 * evento + 1 * liga + 6 * meta)
+
+
+METAGAME = re.compile(r"\b(metagame|meta|top ?[48]|tier|comandantes? (mais|em alta)|win ?rate|taxa de vit[oó]ria|"
+                      r"resultados?|campe[aã]o|clm ?\d*|circuito|matchups?|staples?|banlist|banid[ao]s?)\b", re.I)
 
 
 NAO_NOTICIA = re.compile(
@@ -575,7 +620,7 @@ def ja_publicado(grupo: list[dict], publicadas: list[dict]) -> bool:
         if links & {f["link"] for f in p.get("fontes", [])}:
             return True
         alvo = tokens(p.get("titulo_fonte", ""))
-        if any(similaridade(i["tokens"], alvo) >= 0.5 for i in grupo):
+        if any(similaridade(i["tokens"], alvo) >= 0.5 for i in grupo if not i.get("so_link")):
             return True
     return False
 
@@ -840,7 +885,7 @@ def chamar_ia(chaves: dict, pedido: str) -> tuple[str, str]:
     raise falha_gemini or RuntimeError("nenhuma IA configurada")
 
 
-def redigir(chave: dict, editoria: str, grupo: list[dict], aviso_extra: str = "") -> dict | None:
+def redigir(chave: dict, editoria: str, grupo: list[dict], aviso_extra: str = "", pedido: str = "") -> dict | None:
     material = "\n\n".join(
         f"[Fonte {k + 1}] {i['fonte']} ({i['data'][:10]})" + (f", artigo de {i['autor']}" if i.get("autor") else "") + f"\nTítulo: {i['titulo']}\nResumo: {i['resumo'] or '(sem resumo)'}"
         + (f"\nTrecho da matéria original: {i['texto']}" if i.get("texto") else "")
@@ -869,12 +914,19 @@ def redigir(chave: dict, editoria: str, grupo: list[dict], aviso_extra: str = ""
             "- Na primeira menção, explique em uma frase que o Commander Duel 500 (ou Duel Commander 500, DC500) é o Duel Commander 1x1 "
             "com teto de R$500 nas cartas do deck, sem contar o comandante.\n"
             "- Nomes de cartas e comandantes: nome oficial em inglês, como os jogadores falam, e liste-os em 'cartas' (jogo 'magic').\n"
+            "- Foco da editoria: METAGAME. Sempre que as fontes trouxerem, destaque quais comandantes e estratégias estão mais presentes, "
+            "quem tem melhor desempenho (TOP 4, títulos, taxa de vitória), quem está crescendo ou caindo e o que isso muda para quem vai jogar "
+            "o próximo torneio. Números só exatamente como estão nas fontes; diga a fonte (ex.: 'segundo os dados do MTGDC500') e não invente período.\n"
             "- Torneios: quando, onde (loja, cidade), número de jogadores, comandantes no topo e campeão, se estiverem nas fontes.\n"
             "- Use tipo 'guia' para guias e explicações, 'analise' para análises de deck ou metagame, 'evento' para torneios."
         )
     pedido = (
         f"Editoria: {EDITORIAS[editoria]}{regional}\n\nMaterial apurado de {len(grupo)} fonte(s):\n\n{material}\n\n"
-        "Escreva a matéria do GameFrame sobre esse assunto." + (f"\n\nATENÇÃO: {aviso_extra}" if aviso_extra else "")
+        "Escreva a matéria do GameFrame sobre esse assunto."
+        + (f"\n\nPAUTA PEDIDA PELO EDITOR: {pedido}\nEscreva sobre esse tema, usando só o que as fontes dizem sobre ele; ignore as fontes "
+           "que não tratem do tema. Publique, a não ser que nenhuma fonte traga algo sobre o tema (aí publicar=false e explique em 'motivo')."
+           if pedido else "")
+        + (f"\n\nATENÇÃO: {aviso_extra}" if aviso_extra else "")
     )
     try:
         texto, ia = chamar_ia(chave, pedido)
@@ -926,18 +978,18 @@ def redigir(chave: dict, editoria: str, grupo: list[dict], aviso_extra: str = ""
     return materia
 
 
-def escrever(chave: dict, editoria: str, g: list[dict], ja_temos: list[dict], pool: list[dict]) -> dict | None:
+def escrever(chave: dict, editoria: str, g: list[dict], ja_temos: list[dict], pool: list[dict], pedido: str = "") -> dict | None:
     """Redige a matéria de um assunto e monta o item do site. Devolve None se não for publicada."""
     enriquecer(g)
     # a data de publicação de cada fonte também vai para a IA, então conta como fato com fonte
     datas = " ".join(f"{int(i['data'][8:10])} de {MESES[int(i['data'][5:7]) - 1]} de {i['data'][:4]}" for i in g if len(i.get("data", "")) >= 10)
     texto_fonte = " ".join(i["titulo"] + " " + i["resumo"] + " " + i.get("texto", "") for i in g) + " " + datas
-    materia = redigir(chave, editoria, g)
+    materia = redigir(chave, editoria, g, pedido=pedido)
     if materia and materia["publicar"]:
         taxa = taxa_copia(" ".join(materia["corpo"]), texto_fonte)
         if taxa > LIMITE_COPIA:
             print(f"     ~ parecido demais com a fonte ({taxa:.0%}), reescrevendo")
-            materia = redigir(chave, editoria, g, "a versão anterior ficou parecida demais com a fonte; reescreva com estrutura e frases totalmente suas.")
+            materia = redigir(chave, editoria, g, pedido=pedido, aviso_extra="a versão anterior ficou parecida demais com a fonte; reescreva com estrutura e frases totalmente suas.")
             if materia and taxa_copia(" ".join(materia["corpo"]), texto_fonte) > LIMITE_COPIA:
                 print("     x descartada por originalidade insuficiente")
                 return None
@@ -945,7 +997,7 @@ def escrever(chave: dict, editoria: str, g: list[dict], ja_temos: list[dict], po
         inventados = fatos_sem_fonte(materia, texto_fonte)
         if inventados:
             print(f"     ~ dados que não estão nas fontes ({', '.join(inventados)}), reescrevendo")
-            materia = redigir(chave, editoria, g, "a versão anterior trouxe dados que NÃO estão nas fontes ("
+            materia = redigir(chave, editoria, g, pedido=pedido, aviso_extra="a versão anterior trouxe dados que NÃO estão nas fontes ("
                               + ", ".join(inventados) + "). Reescreva usando só o que as fontes dizem.")
             if materia and materia["publicar"] and fatos_sem_fonte(materia, texto_fonte):
                 print(f"     x descartada: insiste em dados sem fonte ({', '.join(fatos_sem_fonte(materia, texto_fonte))})")
@@ -959,7 +1011,8 @@ def escrever(chave: dict, editoria: str, g: list[dict], ja_temos: list[dict], po
     novo = tokens(materia["titulo"])
     repetida = next((p["titulo"] for p in ja_temos if similaridade(novo, tokens(p["titulo"])) >= 0.4), None)
     repetida = repetida or assunto_repetido(assunto_da_materia(materia) | {t for i in g for t in i["tokens"]}, ja_temos)
-    if repetida:
+    # pauta pedida pelo editor e metagame da semana podem voltar a um assunto já coberto
+    if repetida and not (pedido or any(i.get("so_link") for i in g)):
         print(f"     - repetida, já temos: {repetida[:70]}")
         return None
 
@@ -988,12 +1041,86 @@ def escrever(chave: dict, editoria: str, g: list[dict], ja_temos: list[dict], po
     }
 
 
+# ------------------------------------------------------- pauta pedida no painel
+def fontes_do_pedido(tema: str, editoria: str, links: list[str], fontes: dict) -> list[dict]:
+    """Material para uma matéria pedida pelo editor: links que ele mandou, busca do tema no Google Notícias
+    (30 dias, em português e em inglês) e, no Commander Duel 500, os artigos e o metagame do MTGDC500."""
+    agora = dt.datetime.now(dt.timezone.utc)
+    itens = []
+    for link in links:  # o editor escolheu: contam como fonte confiável
+        texto, img = ler_pagina(link)
+        if not texto:
+            print(f"   ! não consegui ler {link}")
+            continue
+        try:
+            bruto = baixar(link)[:400_000].decode("utf-8", errors="replace")
+            titulo = meta_tag(bruto, "og:title", "twitter:title") or limpar_html((re.search(r"(?is)<title>(.*?)</title>", bruto) or [""," "])[1])
+        except Exception:
+            titulo = ""
+        itens.append({"titulo": titulo or tema, "resumo": texto, "texto": "", "link": link, "imagem": img,
+                      "fonte": urllib.parse.urlparse(link).netloc.removeprefix("www."), "confiavel": True, "br": True,
+                      "data": agora.isoformat(), "tokens": tokens(titulo or tema)})
+    q = urllib.parse.quote_plus(f"{tema} when:30d")
+    busca = [
+        {"nome": "Google Notícias", "url": f"https://news.google.com/rss/search?q={q}&hl=pt-BR&gl=BR&ceid=BR:pt-419", "janela_horas": 720, "br": True},
+        {"nome": "Google News", "url": f"https://news.google.com/rss/search?q={q}&hl=en-US&gl=US&ceid=US:en", "janela_horas": 720},
+    ]
+    if editoria == "dc500":
+        for f in fontes.get("dc500", []):
+            if f.get("tipo") == "mtgdc500":
+                busca.append({**f, "janela_horas": 24 * 365})
+            elif f.get("tipo") == "mtgdc500_meta":
+                busca.append(f)
+    achados = coletar(busca)
+    alvo = {t for t in tokens(tema) if t not in GENERICAS}
+    relevancia = lambda i: len(alvo & tokens(i["titulo"] + " " + i["resumo"][:600]))
+    meta_pedido = editoria == "dc500" and METAGAME.search(tema)
+    bons = [i for i in achados if relevancia(i) or (meta_pedido and i.get("so_link"))]
+    # notícia antes de guia/lista (fora do DC500, onde guia também vale), depois a mais ligada ao tema
+    guia = lambda i: editoria != "dc500" and bool(NAO_NOTICIA.search(i["titulo"]))
+    bons.sort(key=lambda i: (not guia(i), relevancia(i), "news.google.com" not in i["link"], i["data"]), reverse=True)
+    vistos, grupo = set(), list(itens)
+    for i in bons:
+        k = normalizar(i["fonte"]) + "|" + normalizar(i["titulo"])[:60]
+        if k not in vistos and len(grupo) < 6:
+            vistos.add(k)
+            grupo.append(i)
+    return grupo
+
+
+def rodar_pedido(args, chave: dict, publicadas: list[dict], fontes: dict) -> None:
+    tema = args.tema.strip()[:200]
+    links = [l for l in re.split(r"[\s,]+", args.links or "") if l.startswith(("http://", "https://"))][:3]
+    print(f"\n== PAUTA PEDIDA: {tema} ({args.editoria_pedido}) ==")
+    grupo = fontes_do_pedido(tema, args.editoria_pedido, links, fontes)
+    for i in grupo:
+        print(f"   · {i['fonte']}: {i['titulo'][:90]}")
+    if not grupo or not conferido(grupo):
+        print("\nNão achei fontes suficientes sobre esse tema (precisa de 2 veículos diferentes, ou um link seu, "
+              "ou uma fonte confiável). Tente um tema mais específico ou mande um link de referência.")
+        sys.exit(1)
+    if args.simular:
+        print("\n(simulação: nada foi gravado)")
+        return
+    item = escrever(chave, args.editoria_pedido, grupo, publicadas, [i for i in grupo if i.get("imagem")], pedido=tema)
+    if not item:
+        print("\nA IA não publicou a matéria pedida (veja o motivo acima).")
+        sys.exit(1)
+    item["pedida"] = tema
+    todas = ([item] + publicadas)[:MAX_NOTICIAS_GUARDADAS]
+    ARQ_NOTICIAS.write_text(json.dumps(todas, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"\n+ matéria pedida publicada: {item['titulo']}")
+
+
 # ---------------------------------------------------------------- principal
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--simular", action="store_true", help="não chama a IA nem grava nada")
     ap.add_argument("--por-editoria", type=int, default=5, help="máximo de matérias novas por editoria")
     ap.add_argument("--so", choices=list(EDITORIAS), nargs="+", help="rodar só estas editorias (ex.: --so cards)")
+    ap.add_argument("--tema", default="", help="pauta pedida no painel: escreve só uma matéria sobre este tema")
+    ap.add_argument("--editoria-pedido", choices=list(EDITORIAS), default="dc500")
+    ap.add_argument("--links", default="", help="links de referência para a pauta pedida (até 3)")
     args = ap.parse_args()
 
     fontes = json.loads(ARQ_FONTES.read_text(encoding="utf-8"))
@@ -1013,6 +1140,10 @@ def main() -> None:
         if not any(chave.values()):
             sys.exit("Falta a chave GEMINI_API_KEY e/ou GROQ_API_KEY (no arquivo .env ou nos secrets do GitHub).")
         print("IAs configuradas: " + ", ".join(k for k, v in chave.items() if v))
+
+    if args.tema.strip():
+        rodar_pedido(args, chave, publicadas, fontes)
+        return
 
     cota_acabou = False
     novas = []
@@ -1047,7 +1178,7 @@ def main() -> None:
                 continue
             # mesmo assunto já publicado com outras palavras? descarta antes de gastar cota de IA
             repetida = assunto_repetido({t for i in g for t in i["tokens"]}, publicadas + novas)
-            if repetida:
+            if repetida and not any(i.get("so_link") for i in g):
                 print(f"\n   [{editoria}] {g[0]['titulo'][:80]}\n     - mesmo assunto de: {repetida[:70]}")
                 continue
             f["tentativas"] += 1

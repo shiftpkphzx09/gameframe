@@ -1,4 +1,5 @@
 name: Robô de notícias + publicação
+run-name: ${{ inputs.tema && format('Pauta pedida: {0}', inputs.tema) || '' }}
 
 on:
   # Agenda: o GitHub registra o cron quando este arquivo muda no main. Se as rodadas agendadas
@@ -13,6 +14,19 @@ on:
         type: choice
         options: ["3", "5", "8"]
         default: "5"
+      tema:                 # pauta pedida no painel: com tema, o robô escreve só uma matéria sobre ele
+        description: "Pauta pedida (deixe vazio para a rodada normal)"
+        type: string
+        default: ""
+      editoria:
+        description: "Editoria da pauta pedida"
+        type: choice
+        options: ["dc500", "cards", "brasil", "mundo"]
+        default: "dc500"
+      links:
+        description: "Links de referência da pauta (opcional, até 3)"
+        type: string
+        default: ""
   push:
     branches: [main]
     paths: ["site/**", ".github/workflows/publicar.yml"]
@@ -43,7 +57,15 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}  # opcional: segunda IA grátis, usada quando o Gemini fica sem cota
           POR_EDITORIA: ${{ inputs.por_editoria || '5' }}
-        run: python robo/coletor.py --por-editoria "$POR_EDITORIA"
+          TEMA: ${{ inputs.tema }}          # passados por variável de ambiente, nunca colados no comando
+          EDITORIA: ${{ inputs.editoria || 'dc500' }}
+          LINKS: ${{ inputs.links }}
+        run: |
+          if [ -n "$TEMA" ]; then
+            python robo/coletor.py --tema "$TEMA" --editoria-pedido "$EDITORIA" --links "$LINKS"
+          else
+            python robo/coletor.py --por-editoria "$POR_EDITORIA"
+          fi
       - name: Salvar notícias no repositório
         run: |
           git config user.name "gameframe-bot"
