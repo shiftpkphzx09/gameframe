@@ -2,8 +2,8 @@ name: Robô de notícias + publicação
 
 on:
   schedule:
-    - cron: "0 10 * * *"   # todo dia às 07:00 (Brasília)
-    # - cron: "0 20 * * *" # descomente para uma 2ª rodada às 17:00 (dobra o custo da IA)
+    - cron: "17 9 * * *"   # 06:17 (Brasília) — minuto quebrado: o GitHub costuma pular agendamentos na hora cheia
+    - cron: "43 19 * * *"  # 16:43 (Brasília) — 2ª rodada (Groq tem cota de sobra; repetidas são descartadas)
   workflow_dispatch:        # disparado pelo painel admin (site/admin.html) ou pelo botão "Run workflow"
     inputs:
       por_editoria:

@@ -63,7 +63,7 @@ cd site; python -m http.server 8000     # abra http://localhost:8000
    ```
 3. No repositório: **Settings → Secrets and variables → Actions → New repository secret**, com nome `GEMINI_API_KEY` e valor igual à sua chave do Google AI Studio.
 4. **Settings → Pages → Source: GitHub Actions**.
-5. **Actions → "Robô de notícias + publicação" → Run workflow** para a primeira rodada. Depois disso ele roda sozinho **todo dia às 07:00 (Brasília)**.
+5. **Actions → "Robô de notícias + publicação" → Run workflow** para a primeira rodada. Depois disso ele roda sozinho **duas vezes por dia, por volta de 06:17 e 16:43 (Brasília)** — o GitHub pode atrasar ou pular agendamentos em horários de pico.
 
 O site fica em `https://SEU_USUARIO.github.io/gameframe/` até você ligar o domínio.
 
@@ -85,7 +85,7 @@ Acesse **`/admin.html`** no seu site (`https://gameframe.com.br/admin.html`). A 
 - **Como criar o token:** GitHub → Settings → Developer settings → Personal access tokens → **Fine-grained tokens** → *Only select repositories* (só o do GameFrame) → Permissions → **Actions: Read and write**. Só isso. Se vazar, revogue na mesma tela e crie outro.
 - **No painel:** mostra se as notícias de hoje já saíram, tem o botão **"Rodar o robô agora"** (com 3, 5 ou 8 matérias por editoria) e a lista das últimas execuções com link para o log.
 - O token fica salvo só no seu navegador (se marcar "Lembrar neste aparelho"). O botão "Sair" apaga.
-- A rodada automática das 07:00 continua ativa. Se preferir rodar **só pelo botão**, apague as linhas `schedule:` e `- cron:` do arquivo `.github/workflows/publicar.yml`.
+- As rodadas automáticas continuam ativas. Se preferir rodar **só pelo botão**, apague as linhas `schedule:` e `- cron:` do arquivo `.github/workflows/publicar.yml`.
 
 ## Rodar o robô no seu PC com a chave num arquivo
 
