@@ -46,7 +46,23 @@ jobs:
           git config user.email "gameframe-bot@users.noreply.github.com"
           git add site/data/noticias.json site/img/cartas
           git diff --cached --quiet || git commit -m "Notícias do dia $(date -u +%F)"
-          git push
+          # se alguém enviou mudanças enquanto o robô rodava, junta antes de enviar
+          # (em conflito no noticias.json, vale a versão do robô)
+          for tentativa in 1 2 3 4 5; do
+            git pull --rebase -X theirs origin main && git push && exit 0
+            echo "push recusado (tentativa $tentativa); tentando de novo"
+            git rebase --abort 2>/dev/null || true
+            sleep $((tentativa * 5))
+          done
+          exit 1
+      - name: Guardar as matérias se não deu para salvar
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: noticias-nao-salvas
+          path: |
+            site/data/noticias.json
+            site/img/cartas
 
   deploy:
     needs: robo

@@ -692,7 +692,16 @@ def redigir(chave: dict, editoria: str, grupo: list[dict], aviso_extra: str = ""
     if not isinstance(materia, dict) or any(k not in materia for k in ESQUEMA_ATIVO["required"]):
         print("     ! resposta sem todos os campos")
         return None
-    # a Groq segue o esquema com menos rigor: confere os tipos antes de usar
+    # a Groq segue o esquema com menos rigor: corrige os desvios óbvios e confere os tipos antes de usar
+    if isinstance(materia.get("corpo"), str):
+        materia["corpo"] = [p.strip() for p in re.split(r"\n\s*\n|\n", materia["corpo"]) if p.strip()]
+    if isinstance(materia.get("tags"), str):
+        materia["tags"] = [t.strip() for t in materia["tags"].split(",") if t.strip()]
+    if isinstance(materia.get("publicar"), str):
+        materia["publicar"] = materia["publicar"].strip().lower() in ("true", "sim", "yes")
+    for campo in ("titulo", "linha_fina", "motivo", "jogo", "tipo"):
+        if materia.get(campo) is None:
+            materia[campo] = ""
     textos = lambda v: isinstance(v, list) and all(isinstance(x, str) and x.strip() for x in v)
     if not (isinstance(materia["publicar"], bool) and isinstance(materia["titulo"], str) and isinstance(materia["linha_fina"], str)
             and textos(materia["tags"]) and (textos(materia["corpo"]) or not materia["publicar"])):
