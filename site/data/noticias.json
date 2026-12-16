@@ -1,5 +1,861 @@
 [
  {
+  "id": "kotor-remake-quase-ficou-fora-do-the-game-awards-apos-vazamento-diz-re-2d89782d",
+  "editoria": "mundo",
+  "titulo": "KOTOR Remake quase ficou fora do The Game Awards após vazamento, diz reportagem",
+  "linha_fina": "Geoff Keighley teria pedido pagamento à Saber Interactive para manter a revelação no evento após vazamento prévio.",
+  "corpo": [
+   "A reaparição de Star Wars: Knights of the Old Republic Remake durante o The Game Awards 2026 esteve perto de não acontecer. Segundo uma reportagem da Bloomberg assinada por Jason Schreier, o vazamento prévio do trailer na loja da Microsoft quase fez o apresentador e organizador Geoff Keighley remover a apresentação do remake do alinhamento final da transmissão.",
+   "Originalmente, o novo vídeo de KOTOR Remake seria exibido gratuitamente como o anúncio de encerramento do evento. No entanto, após a loja da Microsoft disponibilizar o trailer horas antes do show em 10 de dezembro, Keighley considerou cortar a revelação. Durante as conversas com a desenvolvedora e publicadora Saber Interactive, o organizador teria solicitado que a empresa pagasse por um espaço pago para manter o jogo no programa, agora reposicionado como o penúltimo anúncio da noite.",
+   "Apesar da solicitação, o CEO da Saber Interactive, Matt Karch, afirmou à Bloomberg que a desenvolvedora ainda não realizou nenhum pagamento. O executivo comentou que, considerando os projetos atuais e futuros da empresa em parceria com o evento, espera que ambas as partes cheguem a um acordo.",
+   "O remake de Knights of the Old Republic foi anunciado originalmente em 2021 sob o comando da Aspyr e da PlayStation. Após problemas no desenvolvimento, o projeto foi transferido para a Saber Interactive e planejado como um lançamento multiplataforma."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "Star Wars",
+   "KOTOR Remake",
+   "The Game Awards",
+   "Saber Interactive"
+  ],
+  "publicado_em": "2026-12-16T22:00:45+00:00",
+  "fontes": [
+   {
+    "nome": "Rock Paper Shotgun",
+    "link": "https://www.rockpapershotgun.com/star-wars-knights-of-the-old-republic-remake-devs-saber-were-reportedly-asked-to-pay-to-keep-their-trailer-in-the-game-awards-after-it-leaked"
+   },
+   {
+    "nome": "Eurogamer",
+    "link": "https://www.eurogamer.net/game-awards-star-wars-knights-of-the-old-republic-remake-leak"
+   },
+   {
+    "nome": "Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNU2dVWEtETDVuT2otS2t1a2I2YU83M2J1VzRTOXZoSEsxU1YtQzA3T0pweVpGWjV5SV9pangwT1VZeEhtczluTnhIV3g1UjNaQTZmNng4RTc5aWZPdHlWWExzenpsQmN2bkNtaGRIV21FWTc2eEZ0UnQ3YUdkZ0tfQktQYmJQTVZkRGpyVFI1c19Ic3NUaTY2dkV4dURkbGtXRnpxbEtEcXd6eXROSG96SWRsLWpfRThvWHcxaA?oc=5"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://assetsio.gnwcdn.com/kotor-revan.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "credito": "Rock Paper Shotgun",
+   "link": "https://www.rockpapershotgun.com/star-wars-knights-of-the-old-republic-remake-devs-saber-were-reportedly-asked-to-pay-to-keep-their-trailer-in-the-game-awards-after-it-leaked"
+  },
+  "titulo_fonte": "Star Wars: Knights of the Old Republic remake devs Saber were reportedly asked to pay to keep their trailer in the Game Awards after it leaked",
+  "conferida_por": 3,
+  "ia": "gemini"
+ },
+ {
+  "id": "analise-do-meta-do-duel-commander-500-no-circuito-liga-magic-17-0b8544a9",
+  "editoria": "dc500",
+  "titulo": "Análise do meta do Duel Commander 500 no Circuito Liga Magic 17",
+  "linha_fina": "Evander Araujo avalia os principais decks e suas chances no CLM 17.",
+  "corpo": [
+   "O Duel Commander 500 (ou DC500) é a variante 1x1 do Duel Commander com teto de R$500 nas cartas do deck, excluindo o comandante. Em artigo publicado no MTGDC500 em 07/12/2026, Evander Araujo apresenta sua visão sobre o metagame do Circuito Liga Magic 17.",
+   "A análise destaca três arquétipos que dominam o cenário: o deck comandado por Cloud, Midgar Mercenary, responsável por cerca de 12% do meta e com a melhor taxa de vitória geral; o Quintorius, History Chaser, que ocupa o segundo lugar com aproximadamente 4% e funciona como principal resposta ao Cloud; e o King T'Challa, que representa cerca de 5% e é o controle mais forte, embora apresente taxa de vitória negativa na maioria dos matchups.",
+   "Outros decks que podem surpreender incluem Toph, Greatest Earthbender, previsto para ser o segundo mais jogado com 6%; Phelia, Exuberant Shepherd, reconhecido pela consistência e boa taxa de vitória; Light‑Paws, Emperor's Voice, que luta contra decks brancos sem Brilliant Wings e controles; Ellie, Vengeful Hunter, representante do ramo Rakdos; além de decks menores como Deadpool, Trading Card e Aang, Swift Savior, que ainda buscam espaço no topo.",
+   "Araujo recomenda que os jogadores ajustem seus decks para enfrentar bem os três principais arquétipos, já que eles compõem a maior parte do meta. Preparar respostas eficazes contra Cloud, Quintorius e King T'Challa será crucial para garantir uma vaga na próxima Libertadores."
+  ],
+  "tipo": "analise",
+  "tags": [
+   "magic",
+   "duel commander",
+   "dc500"
+  ],
+  "publicado_em": "2026-12-16T22:03:50+00:00",
+  "fontes": [
+   {
+    "nome": "MTGDC500",
+    "link": "https://mtgdc500.com.br/artigos/confusion-in-the-ranks-circuito-liga-magic-17"
+   }
+  ],
+  "cartas": [
+   {
+    "nome": "Cloud, Midgar Mercenary",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/2/c/2cf7e8a3-fad7-413d-b17c-7519a9cf5fb5.jpg?1783906652",
+    "arte": "https://cards.scryfall.io/art_crop/front/2/c/2cf7e8a3-fad7-413d-b17c-7519a9cf5fb5.jpg?1783906652",
+    "link": "https://scryfall.com/card/fin/10/cloud-midgar-mercenary",
+    "credito": "Scryfall · arte de Kazto Furuya",
+    "citada": "Cloud, Midgar Mercenary"
+   },
+   {
+    "nome": "Quintorius, History Chaser",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/0/7/0742f19d-179c-43c4-ab95-4160c56b4384.jpg?1783903867",
+    "arte": "https://cards.scryfall.io/art_crop/front/0/7/0742f19d-179c-43c4-ab95-4160c56b4384.jpg?1783903867",
+    "link": "https://scryfall.com/card/soc/7/quintorius-history-chaser",
+    "credito": "Scryfall · arte de Darren Tan",
+    "citada": "Quintorius, History Chaser"
+   },
+   {
+    "nome": "King T'Challa // Black Panther, Hope Enduring",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/a/d/add7d3ce-aa58-4da0-8c2a-cfd01c3a8975.jpg?1783902911",
+    "arte": "https://cards.scryfall.io/art_crop/front/a/d/add7d3ce-aa58-4da0-8c2a-cfd01c3a8975.jpg?1783902911",
+    "link": "https://scryfall.com/card/msh/219/king-tchalla-black-panther-hope-enduring",
+    "credito": "Scryfall · arte de Aaron J. Riley & Eric Wilkerson",
+    "citada": "King T'Challa"
+   },
+   {
+    "nome": "Toph, Greatest Earthbender",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/b/1/b15acc09-dd32-4e93-a788-7c0ae965a0c8.jpg?1783904838",
+    "arte": "https://cards.scryfall.io/art_crop/front/b/1/b15acc09-dd32-4e93-a788-7c0ae965a0c8.jpg?1783904838",
+    "link": "https://scryfall.com/card/tle/70/toph-greatest-earthbender",
+    "credito": "Scryfall · arte de Brian Yuen",
+    "citada": "Toph, Greatest Earthbender"
+   },
+   {
+    "nome": "Phelia, Exuberant Shepherd",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/5/5/55707746-da6e-46e5-a5ca-7ac843fdc38e.jpg?1783911298",
+    "arte": "https://cards.scryfall.io/art_crop/front/5/5/55707746-da6e-46e5-a5ca-7ac843fdc38e.jpg?1783911298",
+    "link": "https://scryfall.com/card/mh3/40/phelia-exuberant-shepherd",
+    "credito": "Scryfall · arte de Rudy Siswanto",
+    "citada": "Phelia, Exuberant Shepherd"
+   },
+   {
+    "nome": "Light-Paws, Emperor's Voice",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/3/9/39555a72-a57b-45ee-9222-ce3b9e8de126.jpg?1791803693",
+    "arte": "https://cards.scryfall.io/art_crop/front/3/9/39555a72-a57b-45ee-9222-ce3b9e8de126.jpg?1791803693",
+    "link": "https://scryfall.com/card/neo/25/light-paws-emperors-voice",
+    "credito": "Scryfall · arte de Randy Vargas",
+    "citada": "Light-Paws, Emperor's Voice"
+   },
+   {
+    "nome": "Ellie, Vengeful Hunter",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/d/d/dd0b3ace-91aa-46b7-8265-b8bc22dff5f7.jpg?1783905136",
+    "arte": "https://cards.scryfall.io/art_crop/front/d/d/dd0b3ace-91aa-46b7-8265-b8bc22dff5f7.jpg?1783905136",
+    "link": "https://scryfall.com/card/sld/2203/ellie-vengeful-hunter",
+    "credito": "Scryfall · arte de Irvin Rodriguez",
+    "citada": "Ellie, Vengeful Hunter"
+   },
+   {
+    "nome": "Deadpool, Trading Card",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/3/a/3a14d6c5-cfd1-4860-834a-5a0dc9df0320.jpg?1783907438",
+    "arte": "https://cards.scryfall.io/art_crop/front/3/a/3a14d6c5-cfd1-4860-834a-5a0dc9df0320.jpg?1783907438",
+    "link": "https://scryfall.com/card/sld/1753/deadpool-trading-card",
+    "credito": "Scryfall · arte de Justine Cruz",
+    "citada": "Deadpool, Trading Card"
+   }
+  ],
+  "imagem": {
+   "url": "https://mtgdc500.com.br/uploads/capas/artigo-31.webp?v=1796672441",
+   "credito": "MTGDC500",
+   "link": "https://mtgdc500.com.br/artigos/confusion-in-the-ranks-circuito-liga-magic-17"
+  },
+  "titulo_fonte": "Confusion in the Ranks: Circuito Liga Magic 17",
+  "conferida_por": 1,
+  "ia": "groq"
+ },
+ {
+  "id": "ea-se-une-ao-savvy-games-e-nasce-a-savvy-entertainment-36006c16",
+  "editoria": "mundo",
+  "titulo": "EA se une ao Savvy Games e nasce a Savvy Entertainment",
+  "linha_fina": "Fundo soberano da Arábia Saudita confirma criação de novo conglomerado de jogos",
+  "corpo": [
+   "A Public Investment Fund (PIF) da Arábia Saudita oficializou a fusão entre a Electronic Arts (EA) e o Savvy Games Group, dando origem à Savvy Entertainment. O acordo, que já havia sido indicado em reportagens anteriores, consolida o investimento de US$ 55 bilhões – realizado em parceria com a Silver Lake e a Affinity Partners – sob um único guarda-chuva corporativo. Andrew Wilson, CEO da EA há mais de 25 anos, passará a chefiar a nova entidade, mantendo também a direção da EA, enquanto o CFO Stuart Canfield amplia seu mandato para ambos os negócios.",
+   "A Savvy Entertainment reunirá o portfólio da EA – incluindo franquias como Battlefield, The Sims, Madden NFL e EA Sports FC – com marcas do Savvy Games, como Monopoly Go, a desenvolvedora de Pokémon Go (Scopely/Niantic) e a organizadora de esports ESL FACEIT. Segundo comunicado do PIF, as empresas continuarão operando com suas identidades criativas e autonomia, mas poderão colaborar comercialmente em áreas de IP, tecnologia e distribuição global.",
+   "Desde a aquisição, a EA reduziu cerca de 3 % de sua força‑workforce – aproximadamente 400 funcionários – e encerrou o estúdio BioWare, além de cancelar o desenvolvimento de Mass Effect 5 e um projeto inédito da franquia The Sims. O PIF destacou que a nova estrutura enfrentará revisão regulatória, mas que a combinação de “equipes criativas extraordinárias, IPs amados e as maiores comunidades de jogadores” deve impulsionar o crescimento e novos formatos de entretenimento."
+  ],
+  "tipo": "anuncio",
+  "tags": [
+   "EA",
+   "Savvy Entertainment",
+   "PIF",
+   "games"
+  ],
+  "publicado_em": "2026-12-16T22:06:20+00:00",
+  "fontes": [
+   {
+    "nome": "Rock Paper Shotgun",
+    "link": "https://www.rockpapershotgun.com/following-its-purchase-the-saudi-public-investment-fund-is-consolidating-ea-into-their-savvy-games-group-to-form-the-merged-savvy-entertainment"
+   },
+   {
+    "nome": "Eurogamer",
+    "link": "https://www.eurogamer.net/saudi-arabia-public-investment-fund-savvy-games-group-ea-merger"
+   },
+   {
+    "nome": "IGN",
+    "link": "https://www.ign.com/articles/ea-merges-with-pokemon-go-owner-savvy-games-group-to-form-saudi-arabia-public-investment-fund-megacorp-savvy-entertainment"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://assetsio.gnwcdn.com/SaudEA.png?width=690&quality=85&format=jpg&auto=webp",
+   "credito": "Rock Paper Shotgun",
+   "link": "https://www.rockpapershotgun.com/following-its-purchase-the-saudi-public-investment-fund-is-consolidating-ea-into-their-savvy-games-group-to-form-the-merged-savvy-entertainment"
+  },
+  "titulo_fonte": "Following its purchase, the Saudi Public Investment Fund is consolidating EA into their Savvy Games Group to form the merged Savvy Entertainment",
+  "conferida_por": 3,
+  "ia": "groq"
+ },
+ {
+  "id": "kits-de-liga-pokemon-chegam-as-lojas-play-pokemon-em-janeiro-de-2027-4898f020",
+  "editoria": "cards",
+  "titulo": "Kits de Liga Pokémon chegam às lojas Play! Pokémon em janeiro de 2027",
+  "linha_fina": "Novos kits da Liga Pokémon serão disponibilizados nas lojas oficiais a partir de janeiro de 2027.",
+  "corpo": [
+   "A Pokémon.com confirmou que, a partir de janeiro de 2027, as Play! Pokémon Stores começarão a receber novos Kits de Liga Pokémon. O anúncio indica que as lojas oficiais da franquia vão ampliar o portfólio de produtos voltados para o cenário competitivo do Pokémon TCG.",
+   "Os Kits de Liga são voltados para jogadores que participam de eventos oficiais, oferecendo cartas, marcadores e materiais de apoio para partidas de liga. Ainda não foram divulgados detalhes sobre o conteúdo exato ou preços, mas a chegada dos kits marca a expansão da oferta da Pokémon nas lojas físicas no próximo ano."
+  ],
+  "tipo": "anuncio",
+  "tags": [
+   "pokemon",
+   "tcg",
+   "play! pokemon"
+  ],
+  "publicado_em": "2026-12-16T22:06:27+00:00",
+  "fontes": [
+   {
+    "nome": "Pokemon.com",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOWh6YUlQLXZqeU1IdFdEcXZ0bXFobVF0cHZXQTFsYXdXVlVhYUdpd1NpeDVmeUc3cDJKTC02YTRHZUEyUGJodnBDSWltNE92dEZ3Q2QwdzhsN0Jzd2dPdWxXMVZ1dGExY290WThzZDJrUnhLMDBTdW82a3ExX0FCOE1kY1VxZmdodEtPRmVxNmotSnRMVXNTX3M4M3hHZ3lOakhNOFBTR3psWnJDZnA5NGpuUXVfQUNrd0o0?oc=5"
+   }
+  ],
+  "cartas": [],
+  "imagem": null,
+  "titulo_fonte": "Novos Kits de Liga Pokémon estão chegando às Play! Pokémon Stores em janeiro de 2027",
+  "conferida_por": 1,
+  "ia": "groq"
+ },
+ {
+  "id": "bungie-anuncia-marathon-free-starter-edition-para-marco-de-2027-f894a1be",
+  "editoria": "mundo",
+  "titulo": "Bungie anuncia Marathon Free Starter Edition para março de 2027",
+  "linha_fina": "Versão grátis será lançada junto à atualização Evolved, facilitando convite de amigos",
+  "corpo": [
+   "A Bungie confirmou que Marathon receberá uma \"Free Starter Edition\" a partir de março de 2027, simultaneamente ao grande update \"Evolved\". A edição gratuita permitirá que novos jogadores experimentem grande parte do conteúdo do FPS, incluindo missões em Tau Ceti IV, loot e modo cooperativo, com a opção de migrar para a versão completa a qualquer momento.",
+   "Para quem já possui o jogo, a mudança será mínima: a única novidade será a possibilidade de convidar e jogar com amigos que ainda não compraram Marathon. A empresa reforçou que nada será alterado na experiência dos jogadores atuais, exceto a facilidade de convite.",
+   "A iniciativa chega após a semana de acesso aberto, que gerou um salto de cerca de 45 mil jogadores simultâneos na Steam em apenas 24 horas. A Bungie espera que a versão gratuita mantenha o interesse e ajude a ampliar a base de usuários, especialmente com as novidades prometidas para o update Evolved, como nova zona, eventos, inimigos e revisão de progressão."
+  ],
+  "tipo": "anuncio",
+  "tags": [
+   "Marathon",
+   "Bungie",
+   "PC",
+   "FPS",
+   "Steam"
+  ],
+  "publicado_em": "2026-12-16T22:07:33+00:00",
+  "fontes": [
+   {
+    "nome": "GamesRadar",
+    "link": "https://www.gamesradar.com/games/fps/as-bungie-tries-to-get-marathon-back-on-track-the-fps-is-getting-a-free-starter-edition/"
+   },
+   {
+    "nome": "PC Gamer",
+    "link": "https://www.pcgamer.com/games/fps/marathon-is-getting-a-free-starter-edition-in-early-2027/"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://cdn.mos.cms.futurecdn.net/LD3DZJn82A5UB7X8YAtTpf-1920-80.jpg",
+   "credito": "GamesRadar",
+   "link": "https://www.gamesradar.com/games/fps/as-bungie-tries-to-get-marathon-back-on-track-the-fps-is-getting-a-free-starter-edition/"
+  },
+  "titulo_fonte": "As Bungie tries to get Marathon back on track, the FPS is getting a Free Starter Edition",
+  "conferida_por": 2,
+  "ia": "groq"
+ },
+ {
+  "id": "star-city-games-divulga-tres-novos-decks-commander-para-2026-5c059a2a",
+  "editoria": "cards",
+  "titulo": "Star City Games divulga três novos decks Commander para 2026",
+  "linha_fina": "Eleven, the Mage; Phage the Untouchable; e Iroh, Tea Master chegam com listas completas",
+  "corpo": [
+   "A Star City Games publicou, em 16 de dezembro de 2026, três listas de decks para o formato Commander de Magic: The Gathering, oferecendo as opções para compra direta no site da loja. Cada deck é construído ao redor de um comandante exclusivo e traz uma combinação de criaturas, artefatos, encantamentos e terrenos que refletem diferentes estilos de jogo.",
+   "O deck liderado por Eleven, the Mage apresenta, além do próprio comandante, criaturas como Mike, the Dungeon Master e uma variedade de dragões antigos. Artefatos notáveis como Charcoal Diamond, Commander's Sphere e The Deck of Many Things complementam a estratégia, enquanto o leque de terrenos inclui desde Command Tower até Exotic Orchard, proporcionando boa base de mana.",
+   "Phage the Untouchable traz um plano mais focado em criaturas de custo baixo e efeitos de sacrifício, com cartas como Banshee, Bloodghast e Cryptbreaker preenchendo o campo. O deck ainda conta com artefatos como Campfire e Grindclock e um conjunto de encantamentos que reforçam o controle do adversário, como Necropotence e Oubliette.",
+   "Já o deck de Iroh, Tea Master mistura referências ao universo de Final Fantasy com mecânicas de Commander, incluindo criaturas como Appa, the Vigilant e City Pigeon. Entre os artefatos, destacam‑se itens temáticos como Golden Egg e Helm of Awakening, enquanto o suporte de terreno inclui opções como Urborg e Wasteland para garantir a estabilidade de mana."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "magic",
+   "commander",
+   "star city games",
+   "mtg",
+   "decklists"
+  ],
+  "publicado_em": "2026-12-16T22:08:04+00:00",
+  "fontes": [
+   {
+    "nome": "Star City Games",
+    "link": "https://articles.starcitygames.com/magic-the-gathering/commander-vs-520-decks-straight-from-the-naughty-list/"
+   }
+  ],
+  "cartas": [
+   {
+    "nome": "Phage the Untouchable",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/d/4/d497a5a3-65fb-4c12-b3f2-8ce4cf4e0f6f.jpg?1783939355",
+    "arte": "https://cards.scryfall.io/art_crop/front/d/4/d497a5a3-65fb-4c12-b3f2-8ce4cf4e0f6f.jpg?1783939355",
+    "link": "https://scryfall.com/card/cns/120/phage-the-untouchable",
+    "credito": "Scryfall · arte de Ron Spears",
+    "citada": "Phage the Untouchable"
+   },
+   {
+    "nome": "Iroh, Tea Master",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/d/1/d1f5e10d-0a89-4129-9717-a921f20d3616.jpg?1783904925",
+    "arte": "https://cards.scryfall.io/art_crop/front/d/1/d1f5e10d-0a89-4129-9717-a921f20d3616.jpg?1783904925",
+    "link": "https://scryfall.com/card/tla/228/iroh-tea-master",
+    "credito": "Scryfall · arte de Brian Yuen",
+    "citada": "Iroh, Tea Master"
+   }
+  ],
+  "imagem": {
+   "url": "https://scg-static.starcitygames.com/articles/2026/12/a60cc3d0-s49ep09_thumb.jpg",
+   "credito": "Star City Games",
+   "link": "https://articles.starcitygames.com/magic-the-gathering/commander-vs-520-decks-straight-from-the-naughty-list/"
+  },
+  "titulo_fonte": "Commander VS #520: Decks Straight From The Naughty List",
+  "conferida_por": 1,
+  "ia": "groq"
+ },
+ {
+  "id": "guia-de-achados-baratos-no-dc500-top-10-cartas-por-ate-r-5-28f09e5a",
+  "editoria": "dc500",
+  "titulo": "Guia de achados baratos no DC500: top 10 cartas por até R$5",
+  "linha_fina": "Descubra quais cartas da Star Trek valem a pena para montar seu deck dentro do teto de R$500.",
+  "corpo": [
+   "O Duel Commander 500 (ou DC500) é a versão 1x1 do Duel Commander que impõe um teto de R$500 nas cartas do deck, excluindo o comandante, exigindo criatividade e controle de orçamento dos jogadores.",
+   "Em artigo publicado no MTGDC500 em 28 de novembro de 2026, Evander Araujo apresenta o “Black Market Connections”, um levantamento de achados econômicos nas edições Star Trek que podem ser inseridos em decks do DC500 sem estourar o limite de gasto.",
+   "Ele destaca, por exemplo, Thundertrap Trainer por R$0,40, uma carta padrão para decks Gut, True Soul Zealot; Tasha Yar, Out of Time, que oferece ímpeto e valor ao morrer por cerca de R$3,90; e Ertai Resurrected, que apesar de custar R$4,49, traz efeitos de entrada e lampejo que compensam o investimento. Outras opções mencionadas incluem Augur of Bolas, True Soul Zealot, Spider‑Man 2099 (R$1,75), Forsaken Miner, Gravecrawler, Barbarian Ring e Malakir Rebirth, todas com excelente custo‑benefício dentro do limite de R$5.",
+   "A proposta de Evander é simples: garimpar ouro nas cartas baratas, montar decks competitivos sem ultrapassar o teto e ainda manter espaço para o comandante. A lista completa de 10 cartas pode servir como ponto de partida para quem deseja testar novas ideias antes do próximo CLM, como o CLM 17 citado ao final do artigo."
+  ],
+  "tipo": "guia",
+  "tags": [
+   "magic",
+   "duel commander",
+   "budget",
+   "dc500",
+   "mtg"
+  ],
+  "publicado_em": "2026-12-16T22:08:29+00:00",
+  "fontes": [
+   {
+    "nome": "MTGDC500",
+    "link": "https://mtgdc500.com.br/artigos/black-market-connections-achados-de-star-trek"
+   }
+  ],
+  "cartas": [
+   {
+    "nome": "Augur of Bolas",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/9/3/934b4a7a-f42f-401b-8411-5ecb26bafe01.jpg?1783908779",
+    "arte": "https://cards.scryfall.io/art_crop/front/9/3/934b4a7a-f42f-401b-8411-5ecb26bafe01.jpg?1783908779",
+    "link": "https://scryfall.com/card/j25/286/augur-of-bolas",
+    "credito": "Scryfall · arte de Alex Konstad",
+    "citada": "Augur of Bolas"
+   },
+   {
+    "nome": "Thundertrap Trainer",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/9/c/9cf3af94-b7c8-415c-a5a1-d89967fd0bba.jpg?1783910839",
+    "arte": "https://cards.scryfall.io/art_crop/front/9/c/9cf3af94-b7c8-415c-a5a1-d89967fd0bba.jpg?1783910839",
+    "link": "https://scryfall.com/card/blb/78/thundertrap-trainer",
+    "credito": "Scryfall · arte de Matt Stewart",
+    "citada": "Thundertrap Trainer"
+   },
+   {
+    "nome": "Spider-Man 2099",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/2/a/2a72c7e7-34f5-4cb0-9959-35516e398e49.jpg?1791803585",
+    "arte": "https://cards.scryfall.io/art_crop/front/2/a/2a72c7e7-34f5-4cb0-9959-35516e398e49.jpg?1791803585",
+    "link": "https://scryfall.com/card/spm/150/spider-man-2099",
+    "credito": "Scryfall · arte de Toni Infante",
+    "citada": "Spider-Man 2099"
+   },
+   {
+    "nome": "Forsaken Miner",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/1/6/1679f74d-00f8-436c-9f8c-aa3f843a546c.jpg?1783911833",
+    "arte": "https://cards.scryfall.io/art_crop/front/1/6/1679f74d-00f8-436c-9f8c-aa3f843a546c.jpg?1783911833",
+    "link": "https://scryfall.com/card/otj/88/forsaken-miner",
+    "credito": "Scryfall · arte de Andrey Kuzinskiy",
+    "citada": "Forsaken Miner"
+   },
+   {
+    "nome": "Gravecrawler",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/6/9/6987d609-ba0f-42bf-9b61-bdfb943c03b5.jpg?1783907138",
+    "arte": "https://cards.scryfall.io/art_crop/front/6/9/6987d609-ba0f-42bf-9b61-bdfb943c03b5.jpg?1783907138",
+    "link": "https://scryfall.com/card/tdc/93/gravecrawler",
+    "credito": "Scryfall · arte de Danny Schwartz",
+    "citada": "Gravecrawler"
+   },
+   {
+    "nome": "Tasha Yar, Out of Time",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/5/f/5f6cbe6c-5cd8-4eec-82b7-25d5bf5641c0.jpg?1793100738",
+    "arte": "https://cards.scryfall.io/art_crop/front/5/f/5f6cbe6c-5cd8-4eec-82b7-25d5bf5641c0.jpg?1793100738",
+    "link": "https://scryfall.com/card/trk/176/tasha-yar-out-of-time",
+    "credito": "Scryfall · arte de Patricia Pria",
+    "citada": "Tasha Yar, Out of Time"
+   },
+   {
+    "nome": "Barbarian Ring",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/c/1/c184406c-b22c-4b9b-9d3a-3e7b17efd8a0.jpg?1783911208",
+    "arte": "https://cards.scryfall.io/art_crop/front/c/1/c184406c-b22c-4b9b-9d3a-3e7b17efd8a0.jpg?1783911208",
+    "link": "https://scryfall.com/card/mh3/299/barbarian-ring",
+    "credito": "Scryfall · arte de John Avon",
+    "citada": "Barbarian Ring"
+   },
+   {
+    "nome": "Malakir Rebirth // Malakir Mire",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/6/0/609d3ecf-f88d-4268-a8d3-4bf2bcf5df60.jpg?1783929378",
+    "arte": "https://cards.scryfall.io/art_crop/front/6/0/609d3ecf-f88d-4268-a8d3-4bf2bcf5df60.jpg?1783929378",
+    "link": "https://scryfall.com/card/znr/111/malakir-rebirth-malakir-mire",
+    "credito": "Scryfall · arte de Marta Nael",
+    "citada": "Malakir Rebirth"
+   }
+  ],
+  "imagem": {
+   "url": "https://mtgdc500.com.br/uploads/capas/artigo-29.webp?v=1795887938",
+   "credito": "MTGDC500",
+   "link": "https://mtgdc500.com.br/artigos/black-market-connections-achados-de-star-trek"
+  },
+  "titulo_fonte": "Black Market Connections: Achados de Star Trek",
+  "conferida_por": 1,
+  "ia": "groq"
+ },
+ {
+  "id": "alchemy-games-leva-brew-dash-aos-consoles-a9a98d56",
+  "editoria": "brasil",
+  "titulo": "Alchemy Games leva Brew & Dash aos consoles",
+  "linha_fina": "Jogo desenvolvido em Godot chega às plataformas de console.",
+  "corpo": [
+   "Alchemy Games anunciou que seu título Brew & Dash, desenvolvido com o motor Godot, será lançado para consoles.",
+   "A informação foi confirmada nas publicações Gamers & Games e Pizza Fria, sinalizando a expansão da distribuidora para as plataformas de console."
+  ],
+  "tipo": "anuncio",
+  "tags": [
+   "Alchemy Games",
+   "Brew & Dash",
+   "Godot",
+   "consoles"
+  ],
+  "publicado_em": "2026-12-16T22:08:38+00:00",
+  "fontes": [
+   {
+    "nome": "Gamers & Games",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSjV3bUthOVFwUlF0OVNJLVUwRnhNOGZLQ0xiSDg3YkxKNF9LcVhYRU95Y2RHRlpwS1VDNXJiMFRrTzNHdlVzWTNHVmk4cnktTW50eVVLeTRxSHJrbU0tZlpPRG9UUE1iaVRYZURNeF9fY3FiNEpwVFo0SXlvTWFtU1pwRHJVcUJSek1XeGR2aFgwVm1rRXA0a3lzM2tlN2lCUk9xVm1oMTQ1Yzh0SkN5d1hocUhVQ1Z4cllpVNIBwgFBVV95cUxOVVJjTjVzS1FLSk9iTFBaZDd5SWpRZUFKSGpKcnpFa3dhU0dmWmloTWwzVjVvQS1EVkRrWjVXbjFYR3NPbkYwMUs0bXg1UXN0X0hGaExneVlhRFFoWnNCMk9QUXdyRTZrV2lZOXFzLWRGMDJwa1NGd1VjMHpfcFFfWTIxQ0hCTFlycGxtdXJRQ2J0eHNkdDZLS1RIWVpyNFpLLVVtMDlCamtHWWlTUE54MlI1MWhzS3BHX1pmSndKbDVqUQ?oc=5"
+   },
+   {
+    "nome": "Pizza Fria",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ldXJ0OC1ZOUQyaVBkZjE4VnNjUHF5YTBYd09lSFBtSV8tNko1VHZPM0s2M09NU1FaTnN2eHZFLTZuUTZpQWcxdkNoUGFHR0dES3JRVTRHa1RXUmQyb1dDa095TUdtUDBHdmtwdjZsdWE?oc=5"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4144590/dc516b91017916195674753288ea22069dcb245b/ss_dc516b91017916195674753288ea22069dcb245b.1920x1080.jpg",
+   "credito": "Divulgação via Steam",
+   "link": "https://store.steampowered.com/app/4144590/",
+   "jogo": "Brew & Dash"
+  },
+  "titulo_fonte": "Alchemy Games leva jogos em Godot aos consoles com o lançamento de Brew & Dash",
+  "conferida_por": 2,
+  "ia": "groq"
+ },
+ {
+  "id": "ea-se-alia-ao-grupo-saudita-savvy-games-e-cria-nova-gigante-de-games-e-18c79584",
+  "editoria": "brasil",
+  "titulo": "EA se alia ao grupo saudita Savvy Games e cria nova gigante de games e esports",
+  "linha_fina": "Parceria visa ampliar presença global em jogos, esports e entretenimento.",
+  "corpo": [
+   "A Electronic Arts (EA) confirmou, nesta sexta-feira, a formação de uma joint venture com o grupo saudita Savvy Games. O objetivo, segundo os comunicados, é criar uma nova gigante que atuará nos setores de videogames, esports e entretenimento, combinando a expertise da EA em desenvolvimento e publicação com o capital e a influência regional da Savvy Games.",
+   "A aliança traz a promessa de fortalecer a presença da EA no Oriente Médio e expandir seu alcance global. A parceria ainda não revelou detalhes sobre a estrutura societária, investimentos específicos ou cronograma de lançamentos, mas indica uma estratégia clara de ampliar a atuação da empresa em mercados emergentes e em setores de competição crescente, como os esportes eletrônicos."
+  ],
+  "tipo": "anuncio",
+  "tags": [
+   "EA",
+   "Savvy Games",
+   "games",
+   "esports",
+   "saudi Arabia"
+  ],
+  "publicado_em": "2026-12-16T22:09:54+00:00",
+  "fontes": [
+   {
+    "nome": "TechTudo",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQanRFb2paTUxfcGIybEZtRFc1WFVlbG11Tk5sMl92RzE0V2ZpaTlYaTZLSzRFZW1BV2NtNzZYbEpZRjZpdFU0MWYtRjNqeC1zQTNEMVRxdUZqOThQQTFkeHRkbEY3NVNlSFRQOHU4bXRpRWVsb1lQMWk3N2VLT29rcTdxNzFVNzUxNGpEcEFLRTMwRE90eGx3NnhNZ3ZTR0IzOURGbFZTTGN0QXgyeEM3aE1TYnQ2ZG9Tbkp3VWhpWWt3djM50gHTAUFVX3lxTFBzWHdrLWR2R2I5cWF3Z2F1a2g3Vkp1Z2VpRU9MVUx5NFh5NkYzYVZiRERlcmJ1anFXOGlRRGo2NG5fb3Y3U3pOZ0lVdExZQ2JjSnhiT0VvOHhETjFWZlZOVDI5WUNPQ3J5dmYtZTV5TXZsZWZiYnl2WE5FamRLOWFJd1o4YnJEZjRTS3QxakhvT0ljTXBIRmFrSnFFZEI5V2kwcXF6OFNPd0J3RVJnWG5oSHU4TUJkZmxHalRaTWtGRlRyM2lMZS1iaTA1N1BzdWp1LWM?oc=5"
+   },
+   {
+    "nome": "Omelete",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWlAyS2x4S2RoX3kycC1VX1NXdXlhZUtRZXdJdVpLTnYySEhBQm9JYll0dl9xckt0YUZwdEFtRHBOUi1ZZjFaS1FZUlk5WlJMTXNDVVo3Q1VFcXgyZlNwYm9oeklQS1JRY1hSWW5leEkwQnVNaUU2bVdZRmktUV9ya01SZFNsZ0ZyTV9Kbk96YThsQQ?oc=5"
+   }
+  ],
+  "cartas": [],
+  "imagem": null,
+  "titulo_fonte": "Electronic Arts se une a grupo saudita para criar gigante dos games",
+  "conferida_por": 2,
+  "ia": "groq"
+ },
+ {
+  "id": "pioneer-recebe-nova-lista-de-banimentos-e-jeweled-lotus-dispara-de-pre-6df8730c",
+  "editoria": "cards",
+  "titulo": "Pioneer recebe nova lista de banimentos e Jeweled Lotus dispara de preço",
+  "linha_fina": "Anúncio de atualização de banimentos para 14 de dezembro eleva preço de Jeweled Lotus e destaca tendências de cartas no Pioneer.",
+  "corpo": [
+   "Gavin Verhay anunciou que a lista de banimentos do formato Commander será atualizada em 14 de dezembro, trazendo mudanças que afetam diretamente o Pioneer. A notícia já provocou um salto no preço de Jeweled Lotus, que passou de US$ 41 para cerca de US$ 100, com alguns exemplares ainda sendo negociados na faixa dos US$ 60.",
+   "Nas plataformas de venda, como a TCGPlayer, o volume de cópias vendidas de Jeweled Lotus subiu de poucas unidades diárias para até 30 por dia. Embora haja especulação de que a carta possa ser desbanida, a própria fonte considera isso improvável.",
+   "Enquanto a comunidade já se volta para a ainda não lançada coleção Nauctis, a carta Kiora, Sovereign of the Deep teve seu preço multiplicado em torno de 250 %, atingindo US$ 12, impulsionada pelo seu tema de criaturas marinhas e pela presença em March of the Machine: Aftermath.",
+   "Deep Space 9 também registrou alta de 27 %, chegando a US$ 63, e agora aparece em decks Modern além do archetype Tron. O card tem sido usado em combos de Copy Cat, combinando Shape Anew com Felidar Guardian e Saheeli Rai para gerar múltiplas entradas da artefato.",
+   "No cenário competitivo de Pioneer, Jace, the Mind Sculptor recebeu uma última chance de destaque, enfrentando Rakdos Chainwhirler em um duelo de UB Control de 2010 contra a carta de 2018."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "magic",
+   "mtg",
+   "pioneer",
+   "commander",
+   "cards"
+  ],
+  "publicado_em": "2026-12-16T22:11:43+00:00",
+  "fontes": [
+   {
+    "nome": "MTGGoldfish",
+    "link": "https://www.mtggoldfish.com/articles/weekly-update-dec-06-pioneer-bannings-shake-up"
+   }
+  ],
+  "cartas": [
+   {
+    "nome": "Jeweled Lotus",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/d/7/d7183700-6941-4a3d-a581-4f33bea795e9.jpg?1783915595",
+    "arte": "https://cards.scryfall.io/art_crop/front/d/7/d7183700-6941-4a3d-a581-4f33bea795e9.jpg?1783915595",
+    "link": "https://scryfall.com/card/cmm/396/jeweled-lotus",
+    "credito": "Scryfall · arte de Alayna Danner",
+    "citada": "Jeweled Lotus"
+   },
+   {
+    "nome": "Kiora, Sovereign of the Deep",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/7/b/7b599f53-614c-4b1f-9899-15d5d1e35879.jpg?1783916513",
+    "arte": "https://cards.scryfall.io/art_crop/front/7/b/7b599f53-614c-4b1f-9899-15d5d1e35879.jpg?1783916513",
+    "link": "https://scryfall.com/card/mat/35/kiora-sovereign-of-the-deep",
+    "credito": "Scryfall · arte de Chris Rallis",
+    "citada": "Kiora, Sovereign of the Deep"
+   },
+   {
+    "nome": "Deep Space 9",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/7/6/76b039c5-e0a1-410a-954b-52f304e31f7f.jpg?1792508419",
+    "arte": "https://cards.scryfall.io/art_crop/front/7/6/76b039c5-e0a1-410a-954b-52f304e31f7f.jpg?1792508419",
+    "link": "https://scryfall.com/card/trk/263/deep-space-9",
+    "credito": "Scryfall · arte de Paolo Puggioni",
+    "citada": "Deep Space 9"
+   },
+   {
+    "nome": "Felidar Guardian",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/4/4/44bdbed8-5d21-4bf5-8a32-9623b1139c85.jpg?1783936780",
+    "arte": "https://cards.scryfall.io/art_crop/front/4/4/44bdbed8-5d21-4bf5-8a32-9623b1139c85.jpg?1783936780",
+    "link": "https://scryfall.com/card/aer/19/felidar-guardian",
+    "credito": "Scryfall · arte de Jakub Kasper",
+    "citada": "Felidar Guardian"
+   },
+   {
+    "nome": "Saheeli Rai",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/9/4/94b38464-39cd-4ee6-b9bf-a0bc1e128d9a.jpg?1783937167",
+    "arte": "https://cards.scryfall.io/art_crop/front/9/4/94b38464-39cd-4ee6-b9bf-a0bc1e128d9a.jpg?1783937167",
+    "link": "https://scryfall.com/card/kld/186/saheeli-rai",
+    "credito": "Scryfall · arte de Willian Murai",
+    "citada": "Saheeli Rai"
+   },
+   {
+    "nome": "Jace, the Mind Sculptor",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/c/8/c8817585-0d32-4d56-9142-0d29512e86a9.jpg?1783930196",
+    "arte": "https://cards.scryfall.io/art_crop/front/c/8/c8817585-0d32-4d56-9142-0d29512e86a9.jpg?1783930196",
+    "link": "https://scryfall.com/card/2xm/56/jace-the-mind-sculptor",
+    "credito": "Scryfall · arte de Jason Chan",
+    "citada": "Jace, the Mind Sculptor"
+   }
+  ],
+  "imagem": {
+   "url": "https://cards.scryfall.io/art_crop/front/d/7/d7183700-6941-4a3d-a581-4f33bea795e9.jpg?1783915595",
+   "credito": "Scryfall · arte de Alayna Danner",
+   "link": "https://scryfall.com/card/cmm/396/jeweled-lotus"
+  },
+  "titulo_fonte": "Weekly Update (Dec 06): Pioneer Bannings Shake Up",
+  "conferida_por": 1,
+  "ia": "groq"
+ },
+ {
+  "id": "ex-lider-criativo-da-bungie-assume-novo-estudio-da-activision-para-rev-834024dd",
+  "editoria": "brasil",
+  "titulo": "Ex‑líder criativo da Bungie assume novo estúdio da Activision para reviver Halo",
+  "linha_fina": "Methodical Games será responsável pelo próximo capítulo da franquia, após a Microsoft repassar o selo.",
+  "corpo": [
+   "Um veterano da Bungie, que já comandou a direção criativa da série Destiny, foi anunciado como a principal força criativa por trás do próximo Halo, agora sob a batuta da Methodical Games, estúdio recém‑formado da Activision.",
+   "A mudança surge após a Microsoft reconhecer que, nos últimos dez anos, a linha principal de Halo não atingiu as expectativas, levando a empresa a buscar uma revitalização externa para a marca.",
+   "A Methodical Games foi criada especificamente para assumir o desenvolvimento da saga, mas ainda não há prazo definido; fontes indicam que o título ainda está nos estágios iniciais e pode levar vários anos até chegar ao público.",
+   "Embora detalhes de gameplay ou ambientação ainda sejam escassos, a nomeação do ex‑Bungie sinaliza um esforço sério de trazer novas ideias e experiência à franquia, que ainda conta com uma base de fãs enorme no Brasil e no mundo."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "Halo",
+   "Activision",
+   "Bungie",
+   "Methodical Games"
+  ],
+  "publicado_em": "2026-12-16T22:12:21+00:00",
+  "fontes": [
+   {
+    "nome": "IGN Brasil",
+    "link": "https://br.ign.com/halo-campaign-evolved/158601/ex-lider-criativo-da-bungie-retorna-a-halo-pela-methodical-games-da-activision"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://sm.ign.com/ign_br/news/e/ex-bungie-/ex-bungie-creative-lead-returns-to-halo-under-activisions-me_r4ej.jpg",
+   "credito": "IGN Brasil",
+   "link": "https://br.ign.com/halo-campaign-evolved/158601/ex-lider-criativo-da-bungie-retorna-a-halo-pela-methodical-games-da-activision"
+  },
+  "titulo_fonte": "Ex-líder criativo da Bungie retorna a Halo pela Methodical Games, da Activision",
+  "conferida_por": 1,
+  "ia": "groq"
+ },
+ {
+  "id": "squadron-42-chega-ao-pc-em-30-de-junho-de-2027-apos-14-anos-de-espera-0610544d",
+  "editoria": "mundo",
+  "titulo": "Squadron 42 chega ao PC em 30 de junho de 2027 após 14 anos de espera",
+  "linha_fina": "Campanha single-player de Star Citizen tem data oficial de lançamento",
+  "corpo": [
+   "A desenvolvedora Cloud Imperium Games confirmou que Squadron 42, a campanha single‑player do universo Star Citizen, será lançada para PC em 30 de junho de 2027. O título, anunciado pela primeira vez no Kickstarter de 2012, chega 14 anos depois da sua revelação inicial, marcando um dos lançamentos mais esperados da comunidade de simuladores espaciais.",
+   "Situado no ano de 2945, o jogo coloca o jogador como recruta da United Empire of Earth (UEE) Navy, embarcado em uma gigantesca nave‑capital. A trama promete decisões rápidas, relacionamentos a bordo e missões que podem mudar o rumo da própria legião. O elenco de vozes e captura de movimentos reúne nomes de peso da Hollywood, como Mark Hamill, Gary Oldman, Gillian Anderson, Ben Mendelsohn, Henry Cavill, Andy Serkis, John Rhys‑Davies, entre outros.",
+   "Squadron 42 surge enquanto o projeto principal, Star Citizen, ainda está em fase alpha e já ultrapassou a impressionante marca de US$ 1,1 bilhão em financiamento coletivo. O investimento colossal, iniciado em 2012, fez do jogo um dos mais caros da história, mas a campanha single‑player foi desenvolvida como um spin‑off narrativo independente, inspirado nos clássicos da série Wing Commander.",
+   "\"Blending spectacular, expansive set pieces with intimate, character‑driven narratives,\" afirma o press release oficial, destacando a combinação de grandes cenários espaciais com histórias focadas nos personagens. O jogo promete alternar entre combate de caças, batalhas espaciais e missões a pé em estações e outposts, oferecendo ao jogador liberdade tática e estratégica.",
+   "Com o anúncio, a Cloud Imperium Games busca um ponto de virada de relações públicas após anos de desenvolvimento prolongado. A data de 30 de junho de 2027 coloca Squadron 42 como o primeiro grande título da empresa a sair do estágio de acesso antecipado, trazendo esperanças de que o universo de Star Citizen finalmente tenha um desfecho narrativo concreto."
+  ],
+  "tipo": "anuncio",
+  "tags": [
+   "star citizen",
+   "squadron 42",
+   "pc",
+   "cloud imperium games",
+   "space"
+  ],
+  "publicado_em": "2026-12-16T22:12:36+00:00",
+  "fontes": [
+   {
+    "nome": "PC Gamer",
+    "link": "https://www.pcgamer.com/games/sim/squadron-42-star-citizens-singleplayer-campaign-is-finally-set-to-launch-in-june-2027-15-years-after-it-was-announced/"
+   },
+   {
+    "nome": "GamesRadar",
+    "link": "https://www.gamesradar.com/games/action/after-14-years-star-citizen-devs-are-finally-releasing-a-game-a-spin-off-to-their-unfinished-space-mmo-thats-also-been-over-a-decade-in-the-making/"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://cdn.mos.cms.futurecdn.net/xujwArJRuRerpwz6BhxiUn-1920-80.jpg",
+   "credito": "PC Gamer",
+   "link": "https://www.pcgamer.com/games/sim/squadron-42-star-citizens-singleplayer-campaign-is-finally-set-to-launch-in-june-2027-15-years-after-it-was-announced/"
+  },
+  "titulo_fonte": "Squadron 42, Star Citizen's singleplayer campaign, is finally set to launch in June 2027—15 years after it was announced",
+  "conferida_por": 2,
+  "ia": "groq"
+ },
+ {
+  "id": "warcraft-pode-antecipar-tendencias-para-o-futuro-do-commander-em-magic-eb0a05a3",
+  "editoria": "cards",
+  "titulo": "Warcraft pode antecipar tendências para o futuro do Commander em Magic",
+  "linha_fina": "MTGGoldfish aponta paralelos entre a evolução de Warcraft e a do formato Commander.",
+  "corpo": [
+   "Um artigo recente da MTGGoldfish, datado de 16 de dezembro de 2026, sugere que a evolução de Warcraft pode oferecer pistas sobre a direção que o formato Commander de Magic: The Gathering seguirá. A matéria destaca que “Warcraft’s evolution and Magic’s evolution have strong parallels” e questiona se o futuro conteúdo de “WOW Forever” pode ser um vislumbre das próximas mudanças no Commander.",
+   "A publicação não traz anúncios oficiais da Wizards of the Coast nem detalhes concretos sobre cartas, mecânicas ou lançamentos. Trata‑se de uma especulação baseada em observações de tendências entre os dois universos, portanto o texto deve ser considerado um rumor até que a empresa confirme qualquer novidade."
+  ],
+  "tipo": "rumor",
+  "tags": [
+   "magic",
+   "warcraft",
+   "commander",
+   "mtg"
+  ],
+  "publicado_em": "2026-12-16T22:13:03+00:00",
+  "fontes": [
+   {
+    "nome": "MTGGoldfish",
+    "link": "https://www.mtggoldfish.com/articles/warcraft-reveals-commander-s-future"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://images1.mtggoldfish.com/featured_images/11837/thumb_wow_commander_2_featured.webp",
+   "credito": "MTGGoldfish",
+   "link": "https://www.mtggoldfish.com/articles/warcraft-reveals-commander-s-future"
+  },
+  "titulo_fonte": "Warcraft Reveals Commander's Future",
+  "conferida_por": 1,
+  "ia": "groq"
+ },
+ {
+  "id": "commander-clash-ao-vivo-na-magiccon-atlanta-gera-caos-entre-o-publico-c220812d",
+  "editoria": "cards",
+  "titulo": "Commander Clash ao vivo na MagicCon Atlanta gera caos entre o público",
+  "linha_fina": "Podcast revela desbannings de Griselbrand e Sylvan Primordial e destaca novo formato de Pauper e partidas de Commander de quatro jogadores.",
+  "corpo": [
+   "O MagicCon de Atlanta trouxe ao vivo o Commander Clash, um torneio que mistura a tradicional partida de Commander com a presença barulhenta do público, gerando momentos de caos e diversão.",
+   "O episódio 282 do Commander Clash Podcast, apresentado por Crim (TheAsianAvenger), Seth (SaffronOlive) e Richard (BlackTuna), analisou os recentes desbannings de Griselbrand e Sylvan Primordial, explicando o impacto dessas cartas no formato.",
+   "O evento também renovou o sistema de brackets e destacou o formato Pauper, onde apenas cartas comuns são permitidas, além de introduzir partidas de Commander para quatro jogadores, cada uma com um tema semanal diferente.",
+   "Os apresentadores responderam perguntas da comunidade ao vivo, reforçando a conexão entre jogadores e organizadores, e lembraram que o conteúdo é exclusivo para quem acompanha o MagicCon."
+  ],
+  "tipo": "evento",
+  "tags": [
+   "magic",
+   "commander",
+   "magiccon",
+   "podcast",
+   "mtg"
+  ],
+  "publicado_em": "2026-12-16T22:13:47+00:00",
+  "fontes": [
+   {
+    "nome": "MTGGoldfish",
+    "link": "https://www.mtggoldfish.com/articles/commander-but-the-audience-causes-chaos-commander-clash-live-magiccon-atlanta"
+   }
+  ],
+  "cartas": [
+   {
+    "nome": "Griselbrand",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/4/0/4069e510-f3f3-4668-9f13-3546fa9bc7c3.jpg?1797248856",
+    "arte": "https://cards.scryfall.io/art_crop/front/4/0/4069e510-f3f3-4668-9f13-3546fa9bc7c3.jpg?1797248856",
+    "link": "https://scryfall.com/card/inr/115/griselbrand",
+    "credito": "Scryfall · arte de Igor Kieryluk",
+    "citada": "Griselbrand"
+   },
+   {
+    "nome": "Sylvan Primordial",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/0/4/0483c869-38dc-4b0b-82f3-dd08a1ab985f.jpg?1797249755",
+    "arte": "https://cards.scryfall.io/art_crop/front/0/4/0483c869-38dc-4b0b-82f3-dd08a1ab985f.jpg?1797249755",
+    "link": "https://scryfall.com/card/gtc/136/sylvan-primordial",
+    "credito": "Scryfall · arte de Stephan Martiniere",
+    "citada": "Sylvan Primordial"
+   }
+  ],
+  "imagem": {
+   "url": "https://images1.mtggoldfish.com/featured_images/11842/CC_Live_Atlanta_featured.webp",
+   "credito": "MTGGoldfish",
+   "link": "https://www.mtggoldfish.com/articles/commander-but-the-audience-causes-chaos-commander-clash-live-magiccon-atlanta"
+  },
+  "titulo_fonte": "Commander, but the Audience Causes Chaos | Commander Clash Live MagicCon Atlanta",
+  "conferida_por": 1,
+  "ia": "groq"
+ },
+ {
+  "id": "playtonic-revela-trailer-da-definitive-edition-de-yooka-laylee-e-o-imp-ceb53192",
+  "editoria": "brasil",
+  "titulo": "Playtonic revela trailer da Definitive Edition de Yooka-Laylee e o Impossible Lair para Switch 2",
+  "linha_fina": "Versão aprimorada chega em 15 de dezembro de 2026 com melhorias visuais, trilha orquestrada e upgrade gratuito para quem já tem o jogo.",
+  "corpo": [
+   "A Playtonic divulgou o trailer oficial da Definitive Edition de Yooka‑Laylee and the Impossible Lair, anunciando que o título chega ao Nintendo Switch 2 no dia 15 de dezembro de 2026. O vídeo apresenta trechos da clássica aventura da dupla Yooka e Laylee, já adaptados para o novo console da Nintendo.",
+   "O material destaca aprimoramentos visuais significativos, uma trilha sonora totalmente orquestrada e conteúdo extra que enriquece a experiência original. Além disso, a editora garantiu que quem já possui o jogo na sua versão anterior receberá a atualização de forma gratuita, sem custo adicional.",
+   "Com o selo Definitive Edition, a Playtonic promete uma experiência mais polida e completa, reforçando o compromisso da série com a qualidade e a nostalgia dos fãs de plataformas. O lançamento está programado exclusivamente para o Nintendo Switch 2, mantendo a tradição de suportar a biblioteca da console."
+  ],
+  "tipo": "anuncio",
+  "tags": [
+   "Yooka-Laylee",
+   "Nintendo Switch 2",
+   "Playtonic",
+   "platformer",
+   "trailer"
+  ],
+  "publicado_em": "2026-12-16T22:14:11+00:00",
+  "fontes": [
+   {
+    "nome": "Nintendo Blast",
+    "link": "https://www.nintendoblast.com.br/2026/12/yooka-laylee-and-the-impossible-lair-definitive-edition-confira-trailer-de-lancamento-para-nintendo-switch-2.html"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://images.nintendolife.com/ffaffbd6a9d48/large.jpg",
+   "credito": "Nintendo Life",
+   "link": "https://www.nintendolife.com/reviews/nintendo-switch/yooka-laylee-and-the-impossible-lair"
+  },
+  "titulo_fonte": "Yooka-Laylee and the Impossible Lair: Definitive Edition - confira trailer de lançamento para Nintendo Switch 2",
+  "conferida_por": 1,
+  "ia": "groq"
+ },
+ {
+  "id": "silent-hill-townfall-chega-em-1a-pessoa-ambientado-na-escocia-dos-anos-f60e28c0",
+  "editoria": "mundo",
+  "titulo": "Silent Hill: Townfall chega em 1ª pessoa, ambientado na Escócia dos anos 90",
+  "linha_fina": "A nova entrega da série troca a clássica visão de trás por primeira pessoa e leva os jogadores à Escócia dos anos 90.",
+  "corpo": [
+   "Silent Hill: Townfall chegou ao mercado em setembro de 2026, marcando a primeira incursão da franquia em perspectiva de primeira pessoa. Além da mudança de câmera, o jogo transporta a atmosfera sombria da série para uma pequena cidade costeira da Escócia nos anos 1990, mantendo os elementos de horror que definem a saga.",
+   "Em entrevista ao GamesRadar, Jon McKellan, co‑fundador da Screen Burn Interactive e escritor‑diretor de Townfall, explicou que a equipe buscou algo \"único, diferente e novo\" quando a Konami lhes confiou o projeto. A ideia inicial era criar uma nova cidade na Europa do Norte; a escolha da Escócia veio da vontade de explorar arquitetura e sensações distintas, mantendo o clima opressor típico de Silent Hill. O diretor descreve o processo visual como a criação de \"beautiful corners\", pequenas áreas testadas para definir o visual final antes de expandir o mundo.",
+   "McKellan também revelou que os três protagonistas – Simon, Zoe e Richard – foram definidos nos primeiros três a seis meses de escrita, formando um núcleo sólido que guiou a narrativa. Segundo ele, apesar da nova localização e da mudança de perspectiva, a essência da série permaneceu intacta, oferecendo aos fãs uma experiência familiar sob uma luz totalmente diferente."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "silent hill",
+   "konami",
+   "first-person",
+   "scotland",
+   "2026"
+  ],
+  "publicado_em": "2026-12-16T22:14:20+00:00",
+  "fontes": [
+   {
+    "nome": "GamesRadar",
+    "link": "https://www.gamesradar.com/games/silent-hill/silent-hill-townfalls-jon-mckellan-on-nailing-that-town-in-a-whole-new-way-and-painting-the-familiar-in-a-different-light/"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://cdn.mos.cms.futurecdn.net/rAMvL9bdo5ZueahMPXoUE-1920-80.jpg",
+   "credito": "GamesRadar",
+   "link": "https://www.gamesradar.com/games/silent-hill/silent-hill-townfalls-jon-mckellan-on-nailing-that-town-in-a-whole-new-way-and-painting-the-familiar-in-a-different-light/"
+  },
+  "titulo_fonte": "Silent Hill: Townfall's Jon McKellan on nailing 'that town' in a whole new way and painting the familiar \"in a different light\"",
+  "conferida_por": 1,
+  "ia": "groq"
+ },
+ {
+  "id": "dokev-da-pearl-abyss-tem-nova-data-de-lancamento-2028-7ca79aa9",
+  "editoria": "brasil",
+  "titulo": "DokeV da Pearl Abyss tem nova data de lançamento: 2028",
+  "linha_fina": "Estúdio que lançou Crimson Desert anuncia trailer de gameplay e confirma lançamento para 2028.",
+  "corpo": [
+   "A Pearl Abyss divulgou nesta sexta‑feira (16/12) um novo trailer de gameplay de DokeV, o próximo título multiplayer do estúdio responsável por Crimson Desert. O vídeo destaca a imensidão do mundo, a variedade de atividades disponíveis e o estilo de combate que mistura captura de criaturas ao estilo Pokémon com tiroteios em terceira pessoa e habilidades especiais. Conforme a descrição, todo o material foi capturado diretamente na engine do jogo, embora carregue o aviso de que se trata de um produto em desenvolvimento e a versão final pode mudar.",
+   "No final do trailer aparece a informação de que DokeV está programado para ser lançado em 2028, marcando a primeira data oficial divulgada desde que o game foi anunciado há sete anos e teve seu primeiro trailer no Game Awards de 2021. A Pearl Abyss aproveitou a oportunidade para indicar que, após a fase intensiva de updates e correções em Crimson Desert – lançado em março de 2026 – o estúdio volta seu foco ao novo projeto, que tem como público‑alvo um público mais jovem.",
+   "A empresa ainda ressalta que DokeV chegará em múltiplas versões, incluindo uma \"Enhanced Edition\" que já está disponível para compra na Nuuvem, embora ainda não haja detalhes sobre preço ou plataformas específicas. O anúncio reforça a estratégia da Pearl Abyss de diversificar seu portfólio, passando de um MMORPG de grande escala para um título que combina elementos de coleta de criaturas e ação em terceira pessoa."
+  ],
+  "tipo": "anuncio",
+  "tags": [
+   "Pearl Abyss",
+   "DokeV",
+   "Crimson Desert",
+   "2028",
+   "multiplayer"
+  ],
+  "publicado_em": "2026-12-16T22:14:40+00:00",
+  "fontes": [
+   {
+    "nome": "Adrenaline",
+    "link": "https://www.adrenaline.com.br/games/dokev-o-proximo-jogo-do-estudio-de-crimson-desert-chega-em-2028/"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/dokev-pearl-abyss-estreia-2028.jpg",
+   "credito": "Adrenaline",
+   "link": "https://www.adrenaline.com.br/games/dokev-o-proximo-jogo-do-estudio-de-crimson-desert-chega-em-2028/"
+  },
+  "titulo_fonte": "DokeV, o próximo jogo do estúdio de Crimson Desert, chega em 2028",
+  "conferida_por": 1,
+  "ia": "groq"
+ },
+ {
   "id": "monster-jam-mania-chega-ao-switch-em-18-de-fevereiro-de-2027-b53a6997",
   "editoria": "brasil",
   "titulo": "Monster Jam Mania chega ao Switch em 18 de fevereiro de 2027",
