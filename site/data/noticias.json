@@ -111,7 +111,8 @@
   "titulo_fonte": "Metagame do Duel Commander 500 no MTGDC500 (semana 51 de 2026)",
   "conferida_por": 2,
   "ia": "gemini",
-  "pedida": "metagame da semana no Duel Commander 500: comandantes mais jogados e com melhor desempenho"
+  "pedida": "metagame da semana no Duel Commander 500: comandantes mais jogados e com melhor desempenho",
+  "oculta": true
  },
  {
   "id": "kotor-remake-quase-ficou-fora-do-the-game-awards-apos-vazamento-diz-re-2d89782d",
@@ -261,7 +262,8 @@
   },
   "titulo_fonte": "Confusion in the Ranks: Circuito Liga Magic 17",
   "conferida_por": 1,
-  "ia": "groq"
+  "ia": "groq",
+  "oculta": true
  },
  {
   "id": "ea-se-une-ao-savvy-games-e-nasce-a-savvy-entertainment-36006c16",
@@ -534,7 +536,8 @@
   },
   "titulo_fonte": "Black Market Connections: Achados de Star Trek",
   "conferida_por": 1,
-  "ia": "groq"
+  "ia": "groq",
+  "oculta": true
  },
  {
   "id": "alchemy-games-leva-brew-dash-aos-consoles-a9a98d56",

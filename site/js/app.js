@@ -3,9 +3,7 @@ const ED = {
   brasil: { nome: 'Brasil', desc: 'O que rola no cenário de games brasileiro' },
   mundo: { nome: 'Mundo', desc: 'A indústria de games lá fora' },
   cards: { nome: 'Card Games', desc: 'TCGs, decks, coleções e torneios' },
-  dc500: { nome: 'Commander Duel 500', desc: 'O formato brasileiro de Magic: notícias, torneios, decks e guia' },
 };
-const GUIA = { dc500: 'dc500-tpl' };  // editorias que também são informativas: guia fixo no topo da aba
 const TIPO = { rumor: 'Rumor', lancamento: 'Lançamento', anuncio: 'Anúncio', esports: 'eSports', atualizacao: 'Atualização', promocao: 'Promoção', evento: 'Evento', guia: 'Guia', analise: 'Análise', noticia: 'Notícia' };
 const main = document.getElementById('conteudo');
 const busca = document.getElementById('busca');
@@ -78,13 +76,6 @@ function lateral(lista) {
 
 function paginaEditoria(ed) {
   const lista = todas.filter(n => n.editoria === ed);
-  const guia = GUIA[ed] ? document.getElementById(GUIA[ed]).innerHTML : '';
-  if (guia) {
-    // aba informativa: guia do formato no topo, matérias logo abaixo
-    main.innerHTML = `${aviso()}${guia}<div class="band"><div class="grade-wrap"><div><h2 class="titulo-sec">Matérias de ${esc(ED[ed].nome)}</h2>
-      <div class="grade">${lista.map(card).join('') || '<p class="vazio">As primeiras matérias do formato chegam na próxima rodada do robô.</p>'}</div></div>${lateral(lista)}</div></div>`;
-    return;
-  }
   if (!lista.length) {
     main.innerHTML = `<div class="band in"><h1>${esc(ED[ed].nome)}</h1><p class="vazio">Ainda não há matérias nesta editoria. O robô publica novidades todo dia.</p></div>`;
     return;
@@ -192,6 +183,6 @@ window.addEventListener('gf-consentimento', () => todas.length && rota());  // a
 fetch('data/noticias.json', { cache: 'no-cache' })
   .then(r => r.json())
   // ocultas: removidas pelo admin (ficam no arquivo para o robô não publicar de novo); fixadas: no topo
-  .then(d => { todas = d.filter(n => !n.oculta).sort((a, b) => (b.fixada ? 1 : 0) - (a.fixada ? 1 : 0) || b.publicado_em.localeCompare(a.publicado_em)); rota(); })
+  .then(d => { todas = d.filter(n => !n.oculta && ED[n.editoria]).sort((a, b) => (b.fixada ? 1 : 0) - (a.fixada ? 1 : 0) || b.publicado_em.localeCompare(a.publicado_em)); rota(); })
   .catch(() => { main.innerHTML = '<div class="band in"><p class="vazio">Não deu para carregar as notícias agora. Tente de novo em instantes.</p></div>'; });
 }

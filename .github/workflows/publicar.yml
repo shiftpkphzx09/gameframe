@@ -21,8 +21,8 @@ on:
       editoria:
         description: "Editoria da pauta pedida"
         type: choice
-        options: ["dc500", "cards", "brasil", "mundo"]
-        default: "dc500"
+        options: ["cards", "brasil", "mundo"]
+        default: "cards"
       links:
         description: "Links de referência da pauta (opcional, até 3)"
         type: string
@@ -58,7 +58,7 @@ jobs:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}  # opcional: segunda IA grátis, usada quando o Gemini fica sem cota
           POR_EDITORIA: ${{ inputs.por_editoria || '5' }}
           TEMA: ${{ inputs.tema }}          # passados por variável de ambiente, nunca colados no comando
-          EDITORIA: ${{ inputs.editoria || 'dc500' }}
+          EDITORIA: ${{ inputs.editoria || 'cards' }}
           LINKS: ${{ inputs.links }}
         run: |
           if [ -n "$TEMA" ]; then

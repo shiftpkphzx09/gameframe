@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>GameFrame</title>
-<meta name="claude:search" content="Portal de notícias de games GameFrame, com foco no cenário brasileiro e abas Brasil, Mundo, Card Games e Commander Duel 500 (formato brasileiro de Magic, com guia do formato). O leitor navega por manchetes, abre matérias completas com links para as fontes e busca por jogos. Visual azul-noite com cabeçalho azul, amarelo sol e capas ilustradas com listras diagonais, estilo revista de games.">
+<meta name="claude:search" content="Portal de notícias de games GameFrame, com foco no cenário brasileiro e abas Brasil, Mundo e Card Games. O leitor navega por manchetes, abre matérias completas com links para as fontes e busca por jogos. Visual azul-noite com cabeçalho azul, amarelo sol e capas ilustradas com listras diagonais, estilo revista de games.">
 <meta name="description" content="GameFrame: notícias de games do Brasil e do mundo, com editoria dedicada a card games. Conferidas em mais de uma fonte, escritas do nosso jeito.">
 <meta name="theme-color" content="#163FE4">
 <meta property="og:title" content="GameFrame – notícias de games">
@@ -27,7 +27,6 @@
       <a href="#brasil" data-ed="brasil">Brasil</a>
       <a href="#mundo" data-ed="mundo">Mundo</a>
       <a href="#cards" data-ed="cards">Card Games</a>
-      <a href="#dc500" data-ed="dc500">Commander Duel 500</a>
     </nav>
     <label class="busca"><svg width="18" height="18" viewBox="0 0 20 20" stroke="white" stroke-width="2" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="6"/><path d="M13 13L19 19"/></svg><span class="sr">Buscar notícias</span><input id="busca" type="search" placeholder="Buscar notícias" autocomplete="off"></label>
   </div>
@@ -36,69 +35,6 @@
 <main id="conteudo" tabindex="-1">
   <p class="carregando">Carregando as notícias do dia…</p>
 </main>
-
-<section id="dc500-tpl" hidden>
-  <div class="band guia-dc">
-    <div class="guia-topo">
-      <div>
-        <p class="rotulo">Guia do formato</p>
-        <h1>Commander Duel 500</h1>
-        <p class="lead">Também chamado de Duel Commander 500 ou DC500: o Duel Commander, versão 1x1 do Commander, com um teto de <b>R$500</b> para as cartas do deck. O comandante não entra na conta. Ganhou força no Brasil, em torneios de loja e no Circuito LigaMagic.</p>
-      </div>
-      <ul class="guia-numeros" aria-label="O formato em números">
-        <li><b>1x1</b><span>partidas entre dois jogadores</span></li>
-        <li><b>20</b><span>pontos de vida</span></li>
-        <li><b>100</b><span>cartas, contando o comandante</span></li>
-        <li><b>R$500</b><span>de teto, sem o comandante</span></li>
-      </ul>
-    </div>
-    <div class="guia-grade">
-      <section>
-        <h2>Regras básicas</h2>
-        <ul>
-          <li>Deck com exatamente 100 cartas, incluindo o comandante (ou os comandantes, quando uma habilidade como Partner permite dois).</li>
-          <li>Sem cartas repetidas, fora terrenos básicos e exceções permitidas.</li>
-          <li>Todas as cartas respeitam a identidade de cores do comandante.</li>
-          <li>Vale a banlist do Duel Commander, que pode banir uma carta do deck todo ou só como comandante.</li>
-        </ul>
-      </section>
-      <section>
-        <h2>Como funciona o teto de R$500</h2>
-        <ul>
-          <li>É um limite, não uma meta: um deck mais barato continua válido.</li>
-          <li>Preços mudam. Uma lista dentro do teto hoje pode passar dele amanhã, então confira antes de cada torneio.</li>
-          <li>A fonte de preços e o momento da conferência são definidos por cada circuito ou organizador. Leia o regulamento do evento.</li>
-        </ul>
-      </section>
-      <section>
-        <h2>Commander, Duel Commander e DC500</h2>
-        <ul>
-          <li><b>Commander:</b> três ou mais jogadores, 40 pontos de vida, foco social.</li>
-          <li><b>Duel Commander:</b> 1x1, 20 pontos de vida e banlist própria, pensada para jogo competitivo.</li>
-          <li><b>DC500:</b> o Duel Commander com o teto de R$500. Carta cara pesa no orçamento, então custo-benefício vira parte da estratégia.</li>
-        </ul>
-      </section>
-      <section>
-        <h2>Primeiro deck, passo a passo</h2>
-        <ol>
-          <li>Escolha um comandante com um plano de jogo claro (aggro, midrange, controle ou combo).</li>
-          <li>Confira a banlist antes de comprar qualquer carta.</li>
-          <li>Estude listas que já jogaram torneios, sem precisar copiar carta por carta.</li>
-          <li>Monte dentro do orçamento e acompanhe o metagame.</li>
-          <li>Teste bastante e procure um torneio perto de você.</li>
-        </ol>
-      </section>
-    </div>
-    <h2 class="titulo-sec">Onde acompanhar</h2>
-    <div class="guia-links">
-      <a href="https://mtgdc500.com.br/" target="_blank" rel="noopener"><b>MTGDC500</b><span>Portal da comunidade: artigos, decklists, resultados e agenda de torneios, metagame e criador de decks.</span></a>
-      <a href="https://duelcommander500.com.br/" target="_blank" rel="noopener"><b>Farpas de Mana</b><span>duelcommander500.com.br: metagame, staples, lojas, eventos, validador de listas e o comitê do formato.</span></a>
-      <a href="https://www.duelcommander.org/banlist/" target="_blank" rel="noopener"><b>Banlist oficial</b><span>A lista de cartas banidas do Duel Commander, que o DC500 segue. Confira sempre a versão atual.</span></a>
-      <a href="https://mtgdc500.com.br/page/agenda_torneios" target="_blank" rel="noopener"><b>Agenda de torneios</b><span>Eventos e lojas que jogam o formato. Confirme horário, inscrição e regra de preços com a loja.</span></a>
-    </div>
-    <p class="meta guia-fonte">Guia escrito pelo GameFrame com base no artigo <a href="https://mtgdc500.com.br/artigos/o-que-e-o-duel-commander-500" target="_blank" rel="noopener">“O que é o Duel Commander 500”</a>, de Fábio Inoue, no MTGDC500. Regras de cada evento prevalecem.</p>
-  </div>
-</section>
 
 <section id="sobre-tpl" hidden>
   <div class="band sobre">

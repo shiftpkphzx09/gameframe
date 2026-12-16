@@ -48,9 +48,6 @@ h3{font-size:16px;margin:0}
 details{margin-top:18px;color:var(--mute)}
 details ol{padding-left:20px}
 .estreito{max-width:640px}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 0}
-.chips button{border:1px solid var(--linha);background:var(--bg2);color:var(--ink);border-radius:999px;padding:8px 14px;font:600 14px var(--texto);cursor:pointer;min-height:36px}
-.chips button:hover{border-color:var(--azul)}
 /* abas */
 .abas-adm{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 24px;border-bottom:2px solid var(--linha)}
 .abas-adm button{border:0;background:none;font:bold 16px var(--texto);color:var(--mute);padding:12px 16px;cursor:pointer;border-bottom:3px solid transparent;margin-bottom:-2px}
@@ -163,17 +160,12 @@ details ol{padding-left:20px}
 
     <!-- PEDIR MATÉRIA -->
     <div role="tabpanel" id="t-pedir" aria-labelledby="a-pedir" class="estreito" hidden>
-      <p class="sub">Escolha um tema e o robô procura fontes sobre ele (Google Notícias dos últimos 30 dias e, no Commander Duel 500, os artigos e o metagame do MTGDC500) e escreve uma matéria. Ele só publica se achar fontes: nada de inventar.</p>
+      <p class="sub">Escolha um tema e o robô procura fontes sobre ele (Google Notícias dos últimos 30 dias, em português e em inglês) e escreve uma matéria. Ele só publica se achar fontes: nada de inventar.</p>
       <form id="f-pedir">
         <label for="p-tema">Tema da matéria</label>
-        <input id="p-tema" type="text" required maxlength="200" placeholder="Ex.: comandantes em alta no metagame do DC500">
-        <div class="chips" aria-label="Sugestões para o Commander Duel 500">
-          <button type="button" data-tema="metagame da semana no Duel Commander 500: comandantes mais jogados e com melhor desempenho">Metagame da semana</button>
-          <button type="button" data-tema="comandantes em alta e em queda no metagame do Duel Commander 500">Comandantes em alta</button>
-          <button type="button" data-tema="resultados do Circuito LigaMagic de Duel Commander 500">Resultado do CLM</button>
-        </div>
+        <input id="p-tema" type="text" required maxlength="200" placeholder="Ex.: novo banimento no Pioneer">
         <label for="p-ed">Editoria</label>
-        <select id="p-ed"><option value="dc500">Commander Duel 500</option><option value="cards">Card Games</option><option value="brasil">Brasil</option><option value="mundo">Mundo</option></select>
+        <select id="p-ed"><option value="cards">Card Games</option><option value="brasil">Brasil</option><option value="mundo">Mundo</option></select>
         <label for="p-links">Links de referência <span class="dica">(opcional, até 3, um por linha)</span></label>
         <textarea id="p-links" rows="3" placeholder="https://..."></textarea>
         <p class="dica">Com um link seu, o robô já pode escrever só com ele. Sem link, precisa achar o tema em dois veículos diferentes ou numa fonte confiável.</p>
@@ -189,7 +181,7 @@ details ol{padding-left:20px}
       <div class="barra">
         <input id="m-busca" type="search" placeholder="Buscar por título, tag ou texto" aria-label="Buscar matérias">
         <select id="m-filtro" aria-label="Filtrar">
-          <option value="">Todas as editorias</option><option value="brasil">Brasil</option><option value="mundo">Mundo</option><option value="cards">Card Games</option><option value="dc500">Commander Duel 500</option>
+          <option value="">Todas as editorias</option><option value="brasil">Brasil</option><option value="mundo">Mundo</option><option value="cards">Card Games</option>
           <option value="fixada">Fixadas</option><option value="oculta">Ocultas</option>
         </select>
         <button class="btn peq" id="b-nova" type="button">+ Nova matéria</button>
@@ -205,7 +197,7 @@ details ol{padding-left:20px}
       <div id="lista-fontes">Carregando…</div>
       <h2>Adicionar fonte (feed RSS)</h2>
       <form class="nova-fonte" id="f-fonte">
-        <div><label for="nf-ed">Editoria</label><select id="nf-ed"><option value="brasil">Brasil</option><option value="mundo">Mundo</option><option value="cards">Card Games</option><option value="dc500">Commander Duel 500</option></select></div>
+        <div><label for="nf-ed">Editoria</label><select id="nf-ed"><option value="brasil">Brasil</option><option value="mundo">Mundo</option><option value="cards">Card Games</option></select></div>
         <div><label for="nf-nome">Nome</label><input id="nf-nome" type="text" required placeholder="Ex.: Nome do site"></div>
         <div><label for="nf-url">Endereço do feed RSS</label><input id="nf-url" type="url" required placeholder="https://site.com/feed"></div>
         <button class="btn peq" type="submit">Adicionar</button>
@@ -226,8 +218,8 @@ details ol{padding-left:20px}
 {
 const WF = 'publicar.yml', CHAVE = 'gameframe-admin';
 const ARQ_NOT = 'site/data/noticias.json', ARQ_FON = 'robo/fontes.json';
-const ED = { brasil: 'Brasil', mundo: 'Mundo', cards: 'Card Games', dc500: 'Commander Duel 500' };
-const COR_ED = { brasil: '#009C3B', mundo: '#C2361C', cards: '#5427C2', dc500: '#0E7C66' };
+const ED = { brasil: 'Brasil', mundo: 'Mundo', cards: 'Card Games' };
+const COR_ED = { brasil: '#009C3B', mundo: '#C2361C', cards: '#5427C2' };
 const TIPO = { noticia: 'Notícia', lancamento: 'Lançamento', anuncio: 'Anúncio', atualizacao: 'Atualização', evento: 'Evento', esports: 'eSports', promocao: 'Promoção', rumor: 'Rumor', guia: 'Guia', analise: 'Análise' };
 const IA = { gemini: 'Gemini', groq: 'Groq', manual: 'Feita no painel' };
 const $ = id => document.getElementById(id);
@@ -369,10 +361,6 @@ async function carregarPedidos() {
     $('runs-pedido').innerHTML = '<li>Não consegui carregar os pedidos.</li>';
   }
 }
-document.querySelector('.chips').addEventListener('click', e => {
-  const b = e.target.closest('[data-tema]'); if (!b) return;
-  $('p-tema').value = b.dataset.tema; $('p-ed').value = 'dc500'; $('p-tema').focus();
-});
 $('f-pedir').addEventListener('submit', async e => {
   e.preventDefault();
   const b = $('b-pedir'); b.disabled = true;

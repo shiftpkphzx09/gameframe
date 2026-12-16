@@ -2,8 +2,8 @@
 Robô de pauta do GameFrame.
 
 Fluxo diário:
-  1. COLETA      – lê os feeds RSS de cada editoria (Brasil, Mundo, Card Games, Commander Duel 500)
-                   e a lista de artigos do MTGDC500 (site sem RSS).
+  1. COLETA      – lê os feeds RSS de cada editoria (Brasil, Mundo, Card Games)
+                   e a lista de artigos do MTGDC500 (site sem RSS; só notícias, sem colunas).
   2. AGRUPAMENTO – junta matérias de fontes diferentes que falam do mesmo assunto.
   3. CONFERÊNCIA – só segue adiante o assunto confirmado por 2+ fontes
                    ou publicado por uma fonte marcada como confiável.
@@ -56,11 +56,7 @@ EDITORIAS = {
     "brasil": "Brasil – cenário brasileiro de games (lançamentos no BR, estúdios nacionais, preços, eSports BR, eventos como BGS)",
     "mundo": "Mundo – notícias internacionais da indústria de games",
     "cards": "Card Games – TCGs e card games digitais (Pokémon TCG, Magic, Yu-Gi-Oh!, One Piece, Lorcana, Hearthstone, Marvel Snap...)",
-    "dc500": "Commander Duel 500 – formato brasileiro de Magic: Duel Commander (1x1) com teto de R$500 nas cartas do deck, "
-             "sem contar o comandante. Notícias, torneios, metagame, comandantes, decks e guias do formato",
 }
-# Commander Duel 500: o formato tem vários nomes; serve para filtrar o que é do formato nas buscas
-DC500 = re.compile(r"\b(duel commander 500|commander duel 500|cmd duel 500|dc ?500|mtgdc500|duelcommander500)\b", re.I)
 
 STOPWORDS = set(
     "a o os as de da do das dos e em no na nos nas um uma para por com que se ao à é "
@@ -230,13 +226,12 @@ def ler_pagina(url: str) -> tuple[str, str]:
     m = re.search(r"(?is)<article[^>]*>(.*?)</article>", bruto)
     paragrafos = lambda h: " ".join(x for x in (limpar_html(y) for y in re.findall(r"(?is)<p[^>]*>(.*?)</p>", h)) if len(x) > 60)
     texto = paragrafos(m.group(1) if m else bruto)
-    if m and len(texto) < 400:  # o <article> era só o cabeçalho (ex.: MTGDC500): usa a página toda
+    if m and len(texto) < 400:  # o <article> era só o cabeçalho da página (ex.: MTGDC500): usa a página toda
         texto = paragrafos(bruto)
     if len(texto) < 200:
         d = meta_tag(bruto, "og:description", "description")
         texto = (texto + " " + d).strip()
-    # artigos do Commander Duel 500 são longos (análises de deck e de torneio): a IA recebe um trecho maior
-    return texto[:6000 if "mtgdc500" in url else 3500], imagem
+    return texto[:3500], imagem
 
 
 def enriquecer(grupo: list[dict]) -> None:
@@ -400,9 +395,6 @@ def coletar(fontes: list[dict]) -> list[dict]:
         if f.get("tipo") == "mtgdc500":
             itens += coletar_mtgdc500(f, agora)
             continue
-        if f.get("tipo") == "mtgdc500_meta":
-            itens += coletar_metagame(f, agora)
-            continue
         try:
             feed = feedparser.parse(baixar(f["url"]))
         except Exception as e:  # feed fora do ar não derruba o robô
@@ -426,6 +418,7 @@ def coletar(fontes: list[dict]) -> list[dict]:
                 "link": e.get("link", ""),
                 "imagem": imagem_do_rss(e),
                 "fonte": fonte_real,
+                "sem_nomes": bool(f.get("sem_nomes")),
                 "confiavel": bool(f.get("confiavel")),
                 "br": bool(f.get("br")),
                 "data": quando.isoformat(),
@@ -436,9 +429,17 @@ def coletar(fontes: list[dict]) -> list[dict]:
     return itens
 
 
+COLUNA = re.compile(r"^[^:]{3,45}:\s")  # "Lampejos de Genialidade: ...", "Serum Visions: ..."
+NOTICIA_COMUNIDADE = re.compile(
+    r"\b(banlist|banid[ao]s?|desbanid[ao]s?|banimentos?|comit[eê]|an[uú]ncio|anuncia\w*|novidades?|regulamento|novas? regras?|"
+    r"calend[aá]rio|circuito|campeonato|torneio|etapa|inscri[cç][oõ]es|lan[cç]amento|atualiza[cç][aã]o|evento)\b", re.I)
+
+
 def coletar_mtgdc500(f: dict, agora: dt.datetime) -> list[dict]:
-    """O MTGDC500 não tem RSS: lê a lista de artigos (/artigos), que traz título, resumo, autor, data e capa.
-    Uma página por rodada, e o robots.txt do site permite /artigos."""
+    """O MTGDC500 não tem RSS: lê a lista de artigos (/artigos), que traz título, resumo, data e capa.
+    Uma página por rodada, e o robots.txt do site permite /artigos. A maior parte do site são colunas de
+    opinião e análises que só fazem sentido no contexto da comunidade: passam só os textos com cara de
+    notícia (banlist, comitê, regulamento, circuito, torneio...) e nunca as colunas ("Nome da coluna: tema")."""
     try:
         bruto = baixar(f["url"]).decode("utf-8", errors="replace")
     except Exception as e:
@@ -456,12 +457,14 @@ def coletar_mtgdc500(f: dict, agora: dt.datetime) -> list[dict]:
             continue
         titulo = limpar_html(link[2])
         resumo = re.search(r'(?is)class="artigo-resumo"[^>]*>(.*?)</p>', bloco)
-        autor = re.search(r'(?is)class="artigo-author"[^>]*>\s*(?:Por\s+)?(.*?)</div>', bloco)
+        resumo = limpar_html(resumo[1]) if resumo else ""
+        if f.get("so_noticias") and (COLUNA.search(titulo) or not NOTICIA_COMUNIDADE.search(titulo + " " + resumo)):
+            continue
         capa = re.search(r'(?is)<img[^>]+src="([^"]+)"', bloco)
         itens.append({
             "titulo": titulo,
-            "resumo": limpar_html(resumo[1]) if resumo else "",
-            "autor": limpar_html(autor[1]) if autor else "",
+            "resumo": resumo,
+            "sem_nomes": bool(f.get("sem_nomes")),
             "link": urllib.parse.urljoin(base, html.unescape(link[1])),
             "imagem": imagem_valida(urllib.parse.urljoin(base, html.unescape(capa[1]))) if capa else "",
             "fonte": f["nome"],
@@ -472,44 +475,6 @@ def coletar_mtgdc500(f: dict, agora: dt.datetime) -> list[dict]:
         })
     print(f"   - {f['nome']}: {len(itens)} itens")
     return itens
-
-
-def coletar_metagame(f: dict, agora: dt.datetime) -> list[dict]:
-    """Página de metagame do MTGDC500 (números de verdade: presença, TOP 4, tendência). Vira no máximo uma
-    matéria por semana: o link leva a semana no fim, e só o link conta para saber se já foi publicada."""
-    try:
-        bruto = baixar(f["url"]).decode("utf-8", errors="replace")
-    except Exception as e:
-        print(f"   ! falhou {f['nome']}: {e}")
-        return []
-    texto = re.sub(r"(?is)<(script|style|nav|header|footer|form|select)[^>]*>.*?</\1>", " ", bruto)
-    texto = html.unescape(re.sub(r"<[^>]+>", "\n", texto))
-    linhas = [l.strip() for l in texto.splitlines() if l.strip()]
-    texto = " ".join(linhas)
-    ini = texto.find("Leitura rápida")
-    texto = texto[ini if ini >= 0 else 0:][:6000]
-    if len(texto) < 300:
-        print(f"   - {f['nome']}: página sem dados")
-        return []
-    ano, semana, _ = agora.isocalendar()
-    # sem "semana" no título: a IA tratava o rótulo como se o MTGDC500 publicasse um levantamento semanal
-    titulo = "Metagame do Duel Commander 500: números da página de metagame do MTGDC500"
-    print(f"   - {f['nome']}: 1 item (semana {semana})")
-    return [{
-        "titulo": titulo,
-        "resumo": "Dados da página de metagame do MTGDC500 (um painel atualizado continuamente, não um relatório semanal), "
-                  f"consultada pelo GameFrame em {agora.day} de {MESES[agora.month - 1]} de {agora.year}. Os números valem para o "
-                  "período indicado na própria página: " + texto,
-        "texto": "",
-        "link": f"{f['url']}#semana-{ano}-{semana}",
-        "imagem": "",
-        "fonte": f["nome"],
-        "confiavel": True,
-        "br": True,
-        "data": agora.isoformat(),
-        "tokens": tokens(titulo),
-        "so_link": True,
-    }]
 
 
 # ------------------------------------------- 2. agrupamento + 3. conferência
@@ -543,18 +508,12 @@ def pontuar(grupo: list[dict], editoria: str = "") -> float:
     # Card Games: eventos e torneios na frente (LigaFest, regionais, Worlds, pré-lançamentos...);
     # a Liga conta como mais uma fonte brasileira, com um pequeno empurrão
     texto = " ".join(i["titulo"] + " " + i["resumo"][:300] for i in grupo)
-    evento = editoria in ("cards", "dc500") and bool(EVENTOS.search(texto))
-    # Commander Duel 500: metagame (o que está ganhando, comandantes em alta, resultados) vem primeiro
-    meta = editoria == "dc500" and bool(METAGAME.search(texto))
+    evento = editoria == "cards" and bool(EVENTOS.search(texto))
     liga = editoria == "cards" and any(e_liga(i) for i in grupo)
     direta = any("news.google.com" not in i["link"] for i in grupo)  # fonte direta = texto completo e imagem
     brasil = any(i.get("br") for i in grupo)  # foco do portal: cena brasileira na frente
     return (fontes_distintas * 4 + any(i["confiavel"] for i in grupo) + 1.5 * direta
-            + 0.5 * any(i.get("imagem") for i in grupo) + 3 * brasil + 5 * evento + 1 * liga + 6 * meta)
-
-
-METAGAME = re.compile(r"\b(metagame|meta|top ?[48]|tier|comandantes? (mais|em alta)|win ?rate|taxa de vit[oó]ria|"
-                      r"resultados?|campe[aã]o|clm ?\d*|circuito|matchups?|staples?|banlist|banid[ao]s?)\b", re.I)
+            + 0.5 * any(i.get("imagem") for i in grupo) + 3 * brasil + 5 * evento + 1 * liga)
 
 
 NAO_NOTICIA = re.compile(
@@ -601,9 +560,6 @@ def e_noticia(grupo: list[dict], editoria: str = "") -> bool:
     grupo = [i for i in grupo if normalizar(i["fonte"]).strip() not in REDES_SOCIAIS]  # post não é matéria
     if not grupo:
         return False
-    if editoria == "dc500":
-        # editoria também informativa: guias, análises de deck e de metagame valem; só precisa ser do formato
-        return any(DC500.search(i["titulo"] + " " + i["resumo"][:400]) or "mtgdc500" in i["link"] for i in grupo)
     if all(e_liga(i) for i in grupo):
         # da Liga só passam matérias (não páginas de loja); o filtro de guias/listas não vale para elas
         return any(liga_e_artigo(i["titulo"]) for i in grupo)
@@ -622,7 +578,7 @@ def ja_publicado(grupo: list[dict], publicadas: list[dict]) -> bool:
         if links & {f["link"] for f in p.get("fontes", [])}:
             return True
         alvo = tokens(p.get("titulo_fonte", ""))
-        if any(similaridade(i["tokens"], alvo) >= 0.5 for i in grupo if not i.get("so_link")):
+        if any(similaridade(i["tokens"], alvo) >= 0.5 for i in grupo):
             return True
     return False
 
@@ -690,7 +646,7 @@ Regras inegociáveis:
 - Citações diretas só se estiverem nas fontes, curtas e atribuídas.
 - Se o material for curto, escreva uma NOTA CURTA (2 parágrafos) só com o que está confirmado, sem encher linguiça. Material curto não é motivo para recusar.
 - Cartas: se as fontes citarem cartas específicas de um card game pelo nome, liste-as em "cartas" com o nome oficial em inglês, exatamente como impresso na carta (Lorcana: "Personagem - Versão"), e escreva esse mesmo nome no texto ao citá-las. Só cartas que aparecem nas fontes; nunca invente. Lista vazia se nenhuma carta específica for citada.
-- Marque publicar=false só se o material não for sobre games/card games, for propaganda/oferta patrocinada, não tiver nenhum fato noticioso claro (ex.: podcast, review, guia, lista de ofertas) ou for sobre filme/série sem ligação com games. Exceção: na editoria Commander Duel 500, guias e análises do formato são publicáveis."""
+- Marque publicar=false só se o material não for sobre games/card games, for propaganda/oferta patrocinada, não tiver nenhum fato noticioso claro (ex.: podcast, review, guia, lista de ofertas) ou for sobre filme/série sem ligação com games."""
 
 ESQUEMA = {
     "type": "object",
@@ -700,7 +656,7 @@ ESQUEMA = {
         "titulo": {"type": "string", "description": "Título próprio, até 90 caracteres."},
         "linha_fina": {"type": "string", "description": "Subtítulo de uma frase."},
         "corpo": {"type": "array", "items": {"type": "string"}, "description": "2 a 6 parágrafos."},
-        "tipo": {"type": "string", "enum": ["noticia", "lancamento", "anuncio", "rumor", "esports", "atualizacao", "promocao", "evento", "guia", "analise"]},
+        "tipo": {"type": "string", "enum": ["noticia", "lancamento", "anuncio", "rumor", "esports", "atualizacao", "promocao", "evento"]},
         "tags": {"type": "array", "items": {"type": "string"}, "description": "Até 5 tags curtas (jogos, plataformas, empresas)."},
         "jogo": {"type": "string", "description": "Nome oficial, em inglês, do único jogo central da notícia (ex.: 'Grand Theft Auto VI'). Vazio se a notícia não for sobre um jogo específico."},
         "cartas": {
@@ -889,7 +845,7 @@ def chamar_ia(chaves: dict, pedido: str) -> tuple[str, str]:
 
 def redigir(chave: dict, editoria: str, grupo: list[dict], aviso_extra: str = "", pedido: str = "") -> dict | None:
     material = "\n\n".join(
-        f"[Fonte {k + 1}] {i['fonte']} ({i['data'][:10]})" + (f", artigo de {i['autor']}" if i.get("autor") else "") + f"\nTítulo: {i['titulo']}\nResumo: {i['resumo'] or '(sem resumo)'}"
+        f"[Fonte {k + 1}] {i['fonte']} ({i['data'][:10]})\nTítulo: {i['titulo']}\nResumo: {i['resumo'] or '(sem resumo)'}"
         + (f"\nTrecho da matéria original: {i['texto']}" if i.get("texto") else "")
         for k, i in enumerate(grupo[:6])
     )
@@ -905,22 +861,14 @@ def redigir(chave: dict, editoria: str, grupo: list[dict], aviso_extra: str = ""
             "Se as fontes não disserem nada sobre o Brasil, não invente: não cite datas, preços ou disponibilidade brasileiros.\n"
             "- Eventos e torneios: destaque quando, onde, formato, premiação e resultados, se estiverem nas fontes."
         )
-    if editoria == "dc500":
-        regional = (
-            "\n\nCOMO ESCREVER NA EDITORIA COMMANDER DUEL 500 (editoria de notícias E informativa):\n"
-            "- Aqui guias, análises de deck, de comandante e de metagame, relatos de torneio e textos de opinião da comunidade "
-            "SÃO publicáveis: escreva uma matéria que explique ao leitor o que o artigo original traz de útil. "
-            "Recuse só propaganda pura ou texto sem conteúdo sobre o formato.\n"
-            "- Quando a fonte for um artigo assinado, diga no texto quem escreveu e onde (ex.: 'em artigo no MTGDC500, Fulano analisa...'). "
-            "Opiniões do autor são dele: atribua, não apresente como fato.\n"
-            "- Na primeira menção, explique em uma frase que o Commander Duel 500 (ou Duel Commander 500, DC500) é o Duel Commander 1x1 "
-            "com teto de R$500 nas cartas do deck, sem contar o comandante.\n"
-            "- Nomes de cartas e comandantes: nome oficial em inglês, como os jogadores falam, e liste-os em 'cartas' (jogo 'magic').\n"
-            "- Foco da editoria: METAGAME. Sempre que as fontes trouxerem, destaque quais comandantes e estratégias estão mais presentes, "
-            "quem tem melhor desempenho (TOP 4, títulos, taxa de vitória), quem está crescendo ou caindo e o que isso muda para quem vai jogar "
-            "o próximo torneio. Números só exatamente como estão nas fontes; diga a fonte (ex.: 'segundo os dados do MTGDC500') e não invente período.\n"
-            "- Torneios: quando, onde (loja, cidade), número de jogadores, comandantes no topo e campeão, se estiverem nas fontes.\n"
-            "- Use tipo 'guia' para guias e explicações, 'analise' para análises de deck ou metagame, 'evento' para torneios."
+    if any(i.get("sem_nomes") for i in grupo):
+        regional += (
+            "\n\nCUIDADO COM ESTA FONTE (site de comunidade):\n"
+            "- Use só os FATOS NOTICIOSOS (anúncio, regra, banlist, data, local, formato do evento). Ignore opiniões, críticas, "
+            "bastidores e análises pessoais, e não reproduza julgamentos sobre pessoas, lojas ou organizadores.\n"
+            "- NÃO cite nomes de pessoas (autores, jogadores, juízes, organizadores, membros de comitê). Refira-se ao site "
+            "(ex.: 'segundo o portal MTGDC500') ou ao grupo (ex.: 'o comitê do formato'). Nomes de cartas, lojas e eventos podem.\n"
+            "- Se tirando opiniões e nomes não sobrar notícia clara, marque publicar=false."
         )
     pedido = (
         f"Editoria: {EDITORIAS[editoria]}{regional}\n\nMaterial apurado de {len(grupo)} fonte(s):\n\n{material}\n\n"
@@ -1013,8 +961,8 @@ def escrever(chave: dict, editoria: str, g: list[dict], ja_temos: list[dict], po
     novo = tokens(materia["titulo"])
     repetida = next((p["titulo"] for p in ja_temos if similaridade(novo, tokens(p["titulo"])) >= 0.4), None)
     repetida = repetida or assunto_repetido(assunto_da_materia(materia) | {t for i in g for t in i["tokens"]}, ja_temos)
-    # pauta pedida pelo editor e metagame da semana podem voltar a um assunto já coberto
-    if repetida and not (pedido or any(i.get("so_link") for i in g)):
+    # pauta pedida pelo editor pode voltar a um assunto já coberto
+    if repetida and not pedido:
         print(f"     - repetida, já temos: {repetida[:70]}")
         return None
 
@@ -1046,7 +994,7 @@ def escrever(chave: dict, editoria: str, g: list[dict], ja_temos: list[dict], po
 # ------------------------------------------------------- pauta pedida no painel
 def fontes_do_pedido(tema: str, editoria: str, links: list[str], fontes: dict) -> list[dict]:
     """Material para uma matéria pedida pelo editor: links que ele mandou, busca do tema no Google Notícias
-    (30 dias, em português e em inglês) e, no Commander Duel 500, os artigos e o metagame do MTGDC500."""
+    (30 dias, em português e em inglês)."""
     agora = dt.datetime.now(dt.timezone.utc)
     itens = []
     for link in links:  # o editor escolheu: contam como fonte confiável
@@ -1067,19 +1015,12 @@ def fontes_do_pedido(tema: str, editoria: str, links: list[str], fontes: dict) -
         {"nome": "Google Notícias", "url": f"https://news.google.com/rss/search?q={q}&hl=pt-BR&gl=BR&ceid=BR:pt-419", "janela_horas": 720, "br": True},
         {"nome": "Google News", "url": f"https://news.google.com/rss/search?q={q}&hl=en-US&gl=US&ceid=US:en", "janela_horas": 720},
     ]
-    if editoria == "dc500":
-        for f in fontes.get("dc500", []):
-            if f.get("tipo") == "mtgdc500":
-                busca.append({**f, "janela_horas": 24 * 365})
-            elif f.get("tipo") == "mtgdc500_meta":
-                busca.append(f)
     achados = coletar(busca)
     alvo = {t for t in tokens(tema) if t not in GENERICAS}
     relevancia = lambda i: len(alvo & tokens(i["titulo"] + " " + i["resumo"][:600]))
-    meta_pedido = editoria == "dc500" and METAGAME.search(tema)
-    bons = [i for i in achados if relevancia(i) or (meta_pedido and i.get("so_link"))]
-    # notícia antes de guia/lista (fora do DC500, onde guia também vale), depois a mais ligada ao tema
-    guia = lambda i: editoria != "dc500" and bool(NAO_NOTICIA.search(i["titulo"]))
+    bons = [i for i in achados if relevancia(i)]
+    # notícia antes de guia/lista, depois a mais ligada ao tema
+    guia = lambda i: bool(NAO_NOTICIA.search(i["titulo"]))
     bons.sort(key=lambda i: (not guia(i), relevancia(i), "news.google.com" not in i["link"], i["data"]), reverse=True)
     vistos, grupo = set(), list(itens)
     for i in bons:
@@ -1121,7 +1062,7 @@ def main() -> None:
     ap.add_argument("--por-editoria", type=int, default=5, help="máximo de matérias novas por editoria")
     ap.add_argument("--so", choices=list(EDITORIAS), nargs="+", help="rodar só estas editorias (ex.: --so cards)")
     ap.add_argument("--tema", default="", help="pauta pedida no painel: escreve só uma matéria sobre este tema")
-    ap.add_argument("--editoria-pedido", choices=list(EDITORIAS), default="dc500")
+    ap.add_argument("--editoria-pedido", choices=list(EDITORIAS), default="cards")
     ap.add_argument("--links", default="", help="links de referência para a pauta pedida (até 3)")
     args = ap.parse_args()
 
@@ -1180,7 +1121,7 @@ def main() -> None:
                 continue
             # mesmo assunto já publicado com outras palavras? descarta antes de gastar cota de IA
             repetida = assunto_repetido({t for i in g for t in i["tokens"]}, publicadas + novas)
-            if repetida and not any(i.get("so_link") for i in g):
+            if repetida:
                 print(f"\n   [{editoria}] {g[0]['titulo'][:80]}\n     - mesmo assunto de: {repetida[:70]}")
                 continue
             f["tentativas"] += 1
