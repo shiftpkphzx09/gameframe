@@ -1,5 +1,118 @@
 [
  {
+  "id": "banca-blast-reune-acervo-historico-de-revistas-brasileiras-de-games-em-f9255870",
+  "editoria": "brasil",
+  "titulo": "Banca Blast reúne acervo histórico de revistas brasileiras de games em leitor 3D",
+  "linha_fina": "Plataforma digital disponibiliza edições gratuitas publicadas desde 2009 e prepara volta ao formato impresso.",
+  "corpo": [
+   "A rede GameBlast estreou nesta semana a Banca Blast, uma plataforma online dedicada a hospedar e organizar todo o catálogo histórico de suas publicações digitais. O espaço reúne edições da Revista GameBlast, Nintendo Blast, PlayStation Blast e Xbox Blast, além de guias, artbooks e coletâneas lançados desde 2009.",
+   "O leitor funciona diretamente nos navegadores de computadores e celulares, contando com uma interface tridimensional que simula o ato de folhear as páginas ou um modo focado na tela cheia. O sistema também registra o progresso da leitura e permite salvar publicações em uma coleção pessoal. Para 2027, o projeto prevê ainda aplicativos dedicados para dispositivos Android e iOS.",
+   "Embora o acervo principal permaneça com acesso gratuito, o projeto conta com um plano de assinatura mensal de R$ 19,90 via Mercado Pago, que garante acesso a edições especiais premium, como a Revista Nintendo Blast #200. Os organizadores também planejam lançar modalidades de apoio voltadas a financiar tiragens impressas das publicações de forma recorrente."
+  ],
+  "tipo": "lancamento",
+  "tags": [
+   "GameBlast",
+   "Nintendo Blast",
+   "Brasil",
+   "Revistas de Games"
+  ],
+  "publicado_em": "2026-12-16T02:20:47+00:00",
+  "fontes": [
+   {
+    "nome": "Nintendo Blast",
+    "link": "https://www.nintendoblast.com.br/2026/12/banca-blast-leia-gratis-as-revistas-do.html"
+   },
+   {
+    "nome": "GameBlast",
+    "link": "https://www.gameblast.com.br/2026/12/banca-blast-leia-gratis-as-revistas-do.html"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhDOJXCNjK2pAxj9EJ7hzaYqnSn1W49SoZ5ZG_W097_M5S50nrgaF5zOf2WbTiLKxDd3IVongS4BlSWmMLZOygX43HhbTP53MZ1CsblGX1fJo5TCJXN1BRrMECyuuj8KdtXUoVpidwPzgfVPms4nAXbmPnzrfWTX9VNc0FVkPgEtA3zSExofmore7wOeEQ/s72-c/banca-blast-capa-anuncio.jpg",
+   "credito": "Nintendo Blast",
+   "link": "https://www.nintendoblast.com.br/2026/12/banca-blast-leia-gratis-as-revistas-do.html"
+  },
+  "titulo_fonte": "Banca Blast: leia grátis as revistas do Nintendo Blast em uma experiência 3D imersiva",
+  "conferida_por": 2
+ },
+ {
+  "id": "ator-de-saros-diz-que-nao-quer-mais-trabalhar-com-games-por-causa-da-c-a79c0fab",
+  "editoria": "brasil",
+  "titulo": "Ator de Saros diz que não quer mais trabalhar com games por causa da comunidade",
+  "linha_fina": "Rahul Kohli desabafou sobre a hostilidade de parte do público e afirmou não ter interesse em novos projetos no setor.",
+  "corpo": [
+   "O ator Rahul Kohli, responsável por viver o protagonista Arjun Devraj em Saros, revelou em entrevista ao Polygon que cogita não voltar a atuar em videogames. Conhecido por atuações em séries e participações em títulos como Gears 5 e Stray Gods, o artista apontou o ambiente tóxico de parte dos jogadores como o principal motivo para se afastar da indústria.",
+   "Apesar de ter elogiado o processo criativo e o trabalho de captura de movimentos no game, Kohli foi taxativo ao avaliar a convivência com o público. Segundo ele, o ambiente virou um \"campo de batalha\", ressaltando que produções no cinema e na TV costumam ter uma mentalidade mais progressista. O ator também desabafou sobre como a hostilidade é desproporcional quando envolve mulheres ou personagens de minorias.",
+   "A conversa também contou com a presença de Troy Baker, que relembrou reações adversas enfrentadas em The Last of Us Part II e comentou sobre a importância de ignorar ataques vazios, focando apenas no público que dialoga com boa-fé. Ainda que Kohli já tenha gravado sua participação em outro projeto de videogame não anunciado, o ator reforçou que não tem planos nem disposição para retornar ao mercado depois disso."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "Saros",
+   "Rahul Kohli",
+   "Indústria",
+   "PlayStation"
+  ],
+  "publicado_em": "2026-12-16T02:22:04+00:00",
+  "fontes": [
+   {
+    "nome": "TecMundo",
+    "link": "https://www.estadao.com.br/tecmundo/voxel/ator-de-saros-nao-quer-voltar-a-trabalhar-com-videogames-eu-nao-gosto-dessa-comunidade/"
+   },
+   {
+    "nome": "Adrenaline",
+    "link": "https://www.adrenaline.com.br/games/ator-de-saros-cogita-nunca-mais-trabalhar-com-games-nao-gosto-da-comunidade/"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://www.estadao.com.br/resizer/v2/ELMR3O7XG5JSPIHOM63MW3JSXA.jpg?quality=80&auth=e3e264d1702963a8eb9d65f9784d441bfc7f5a81e738195b5f698f835cef5c7b&width=710",
+   "credito": "TecMundo",
+   "link": "https://www.estadao.com.br/tecmundo/voxel/ator-de-saros-nao-quer-voltar-a-trabalhar-com-videogames-eu-nao-gosto-dessa-comunidade/"
+  },
+  "titulo_fonte": "Ator de Saros não quer voltar a trabalhar com videogames: ‘Eu não gosto dessa comunidade’",
+  "conferida_por": 2
+ },
+ {
+  "id": "rockstar-games-explica-construcao-de-jason-e-lucia-apos-criticas-sobre-ab4362c7",
+  "editoria": "brasil",
+  "titulo": "Rockstar Games explica construção de Jason e Lucia após críticas sobre GTA 6",
+  "linha_fina": "Estúdio revela como a história do casal é aprofundada através da exploração do mundo aberto.",
+  "corpo": [
+   "Grand Theft Auto VI segue sendo o principal assunto da indústria dos games após seu lançamento. Apesar do sucesso estrondoso de vendas e premiações, parte da comunidade, incluindo jogadores brasileiros, levantou debates sobre a suposta falta de profundidade de Jason e Lucia, alegando que os novos protagonistas seriam mais rasos em comparação com personagens marcantes de títulos anteriores da franquia.",
+   "Ao contrário de jogos passados que utilizavam muitas cenas explicativas e monólogos para contar a história dos personagens principais, a Rockstar Games adotou uma abordagem diferente em GTA VI. A narrativa do casal é construída de forma direta na campanha principal, mas ganha camadas profundas a partir da exploração do mundo aberto e do comportamento do próprio jogador ao longo da experiência.",
+   "Segundo informações compartilhadas pelos desenvolvedores, diversos detalhes do passado e do relacionamento de Jason e Lucia estão espalhados organicamente por Vice City. Diálogos inéditos sobre a infância, família e preferências da dupla são engatilhados durante ações cotidianas, como utilizar o transporte público, passear por bairros aleatórios ou parar para tomar um café.",
+   "Essa estrutura narrativa faz com que jogadores que focam apenas em avançar rapidamente pelas missões principais percam grande parte da construção dos protagonistas. A proposta da Rockstar recompensa quem explora o mapa com calma, revelando gradualmente quem são Jason e Lucia por meio de conversas espontâneas fora dos momentos de ação."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "Grand Theft Auto VI",
+   "Rockstar Games",
+   "GTA 6",
+   "PlayStation 5",
+   "Xbox Series"
+  ],
+  "publicado_em": "2026-12-16T02:22:20+00:00",
+  "fontes": [
+   {
+    "nome": "Estadão",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQM3F5YjhPb2Z0T1FkY1ROcUNweTlycUxpUXpQVkRrUWt5TGFHdC13bFF4R0tFOUo4UDRfWHFiZVhMb3FNQnhwTHAxRVBhR0xkTDdSbEdqOXh2Z2Y0Z280bFA1SFR4Mi0tOExfNXBRWm85V200QTBHT3luVnloNU9uZk9Ca1BzeVVSWFBiRzZKcWtXYU5QejAwdElZLVByVGl2X0k5MHVra0hTaU8ycDQ5M1JTMFNDMHlmZ0N1R09fOU1sdG5WN0RB?oc=5"
+   },
+   {
+    "nome": "TecMundo",
+    "link": "https://www.estadao.com.br/tecmundo/voxel/jason-e-lucia-sao-rasos-rockstar-games-explica-a-construcao-do-casal-de-gta-6/"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://www.estadao.com.br/resizer/v2/UQUNVAIIZZP2FJFVDGXX7W4BXM.jpg?quality=80&auth=60822a27d25704967324b5af6bb4f77aa2c772ef8a8c2c1dd4ff4bfd94eb1f5f&width=710",
+   "credito": "TecMundo",
+   "link": "https://www.estadao.com.br/tecmundo/voxel/jason-e-lucia-sao-rasos-rockstar-games-explica-a-construcao-do-casal-de-gta-6/"
+  },
+  "titulo_fonte": "Jason e Lucia são rasos? Rockstar Games explica a construção do casal de GTA 6",
+  "conferida_por": 2
+ },
+ {
   "id": "until-dawn-2-rodara-a-30-fps-sem-modos-de-desempenho-no-ps5-e-ps5-pro-d0e07daa",
   "editoria": "brasil",
   "titulo": "Until Dawn 2 rodará a 30 fps sem modos de desempenho no PS5 e PS5 Pro",
