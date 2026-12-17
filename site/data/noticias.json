@@ -1,5 +1,708 @@
 [
  {
+  "id": "mega-man-dual-override-ganha-data-de-lancamento-e-previa-com-novos-mes-8453ac8e",
+  "editoria": "brasil",
+  "titulo": "Mega Man: Dual Override ganha data de lançamento e prévia com novos Mestres Robôs",
+  "linha_fina": "Novo jogo da franquia chega em abril de 2027 com edições especial e padrão em pré-venda.",
+  "corpo": [
+   "A Capcom aproveitou a transmissão especial dos 39 anos da franquia para confirmar que Mega Man: Dual Override será lançado no dia 23 de abril de 2027. O anúncio veio acompanhado de um novo trailer focado nos Mestres Robôs e na abertura das pré-vendas digitais.",
+   "A prévia em vídeo destacou os confrontos contra os novos chefões, incluindo revelações como Sand Woman e Build Men, além de mostrar Proto Man em ação ao lado do protagonista. O vídeo se encerra com a aparição de uma figura misteriosa, que não teve sua identidade ou papel na trama detalhados pela desenvolvedora.",
+   "As pré-vendas já estão disponíveis nas edições Padrão e Deluxe. Quem adquirir o jogo antecipadamente garantirá o visual \"Sem Capacete\" para Mega Man e Proto Man, além do conjunto de itens \"Protótipos de Chips de Suporte\". A edição Deluxe contará com trajes adicionais, arranjos musicais clássicos e chips de ação exclusivos, como o Super Adaptador Neo e a Lâmina Metálica.",
+   "Mega Man: Dual Override terá versões para PC (via Steam, Epic Games Store e Xbox no PC), PlayStation 4, PlayStation 5, Xbox One, Xbox Series X|S, Nintendo Switch e Nintendo Switch 2."
+  ],
+  "tipo": "anuncio",
+  "tags": [
+   "Mega Man",
+   "Capcom",
+   "Nintendo Switch 2",
+   "PlayStation 5",
+   "PC"
+  ],
+  "publicado_em": "2026-12-17T15:52:02+00:00",
+  "fontes": [
+   {
+    "nome": "Critical Hits",
+    "link": "https://criticalhits.com.br/games/mega-man-dual-override-mostra-mestres-robos-em-terceiro-trailer/"
+   },
+   {
+    "nome": "Nintendo Blast",
+    "link": "https://www.nintendoblast.com.br/2026/12/mega-man-dual-override-chega-ao-switch-e-switch-2-em-23-de-abril-de-2027-confira-o-trailer.html"
+   },
+   {
+    "nome": "GameBlast",
+    "link": "https://www.gameblast.com.br/2026/12/mega-man-dual-override-sera-lancado-23-abril-2027.html"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj9z5JQV-hSXSy5NVKbngT1Clqdto6F694b_3wNComIpan6TGoDzgo2TZgWQGDxF1xkOE7CvzSnKrtktncitvPpZ7tuljJHU3iislmM0JAqLmNXq51b4mjupvas8l_pjidd5o8aEqZgKBYr3nziIjGe0dMhkiJzcClEyVwxWQBi3z9p8Db63e1c8ejXF1k/s1600/mega-man-dual-override-sera-lancado-23-abril-2027.png",
+   "credito": "GameBlast",
+   "link": "https://www.gameblast.com.br/2026/12/mega-man-dual-override-sera-lancado-23-abril-2027.html"
+  },
+  "titulo_fonte": "Mega Man: Dual Override mostra Mestres Robôs em terceiro trailer",
+  "conferida_por": 3,
+  "ia": "gemini"
+ },
+ {
+  "id": "star-trek-brilha-no-magic-cartas-que-ja-dominam-standard-e-alem-8cb54066",
+  "editoria": "cards",
+  "titulo": "Star Trek brilha no Magic: cartas que já dominam Standard e além",
+  "linha_fina": "The Naked Time, Captain James T. Kirk e Anthropological Mission se destacam após o Campeonato Mundial.",
+  "corpo": [
+   "O novo set Star Trek chegou ao cenário competitivo de Magic: The Gathering com força, ganhando destaque já no último Campeonato Mundial. Mesmo com pouco tempo de teste, várias cartas já encontraram espaço em decks Standard, e algumas já aparecem em listas de Modern e Pioneer, indicando um potencial de impacto de longo prazo.",
+   "Duas das mais citadas são The Naked Time e Captain James T. Kirk. Ambas se mostraram poderosas em estratégias agressivas, especialmente no deck Boros Pixie. The Naked Time oferece aceleração de mana e concede ímpeto e contadores +1/+1, enquanto seu terceiro capítulo impõe um custo que pode ser mitigado com Nurturing Pixie ou Torch the Tower. Já Captain James T. Kirk, ao receber ímpeto da The Naked Time, pode entrar com cinco de poder e impulsionar todo o campo, oferecendo uma forma rápida de fechar partidas.",
+   "Outro destaque inesperado foi Anthropological Mission, que impulsionou a criação do arquétipo Izzet Mission. Apesar de poucos jogadores registrarem a estratégia, Stefan Schütz a utilizou para conquistar o título mundial. O deck, que não inclui criaturas na maindeck, gera seleção de cartas nos dois primeiros gatilhos e vantagem de cartas nos demais, beneficiando-se ainda mais de Flashback para reutilizar feitiços e disparar o motor de geração de recursos.",
+   "Com a próxima rotação do Standard se aproximando, a relevância de The Naked Time, Captain James T. Kirk e outras cartas do set será ainda mais analisada. Enquanto Torch the Tower e Sunpearl Kirin podem sair do formato, a presença dessas cartas em listas de Modern e Pioneer sugere que o set Star Trek continuará influenciando o meta por um bom tempo."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "magic",
+   "star trek",
+   "standard",
+   "modern",
+   "pioneer"
+  ],
+  "publicado_em": "2026-12-17T15:56:59+00:00",
+  "fontes": [
+   {
+    "nome": "Card Kingdom Blog",
+    "link": "https://blog.cardkingdom.com/best-star-trek-cards-for-constructed/"
+   }
+  ],
+  "cartas": [
+   {
+    "nome": "The Naked Time",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/6/2/627c2ff6-88be-4c37-a676-0eddf453e8c6.jpg?1793359584",
+    "arte": "https://cards.scryfall.io/art_crop/front/6/2/627c2ff6-88be-4c37-a676-0eddf453e8c6.jpg?1793359584",
+    "link": "https://scryfall.com/card/trk/159/the-naked-time",
+    "credito": "Scryfall · arte de Jason Raish",
+    "citada": "The Naked Time"
+   },
+   {
+    "nome": "Captain James T. Kirk",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/4/0/40a0466d-20bb-4ed5-858d-947fb9144580.jpg?1784036779",
+    "arte": "https://cards.scryfall.io/art_crop/front/4/0/40a0466d-20bb-4ed5-858d-947fb9144580.jpg?1784036779",
+    "link": "https://scryfall.com/card/trk/142/captain-james-t-kirk",
+    "credito": "Scryfall · arte de Jason Pastrana",
+    "citada": "Captain James T. Kirk"
+   },
+   {
+    "nome": "Anthropological Mission",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/9/3/93b458aa-a928-48ef-b685-1306cc65ad06.jpg?1793012962",
+    "arte": "https://cards.scryfall.io/art_crop/front/9/3/93b458aa-a928-48ef-b685-1306cc65ad06.jpg?1793012962",
+    "link": "https://scryfall.com/card/trk/46/anthropological-mission",
+    "credito": "Scryfall · arte de Pablo Mendoza",
+    "citada": "Anthropological Mission"
+   },
+   {
+    "nome": "Torch the Tower",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/b/3/b3d6027c-813f-46df-95b4-e2e305a67620.jpg?1783915088",
+    "arte": "https://cards.scryfall.io/art_crop/front/b/3/b3d6027c-813f-46df-95b4-e2e305a67620.jpg?1783915088",
+    "link": "https://scryfall.com/card/woe/153/torch-the-tower",
+    "credito": "Scryfall · arte de Uriah Voth",
+    "citada": "Torch the Tower"
+   },
+   {
+    "nome": "Sunpearl Kirin",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/1/8/18292b9c-0f42-4ce2-8b85-35d06cf45a63.jpg?1783907404",
+    "arte": "https://cards.scryfall.io/art_crop/front/1/8/18292b9c-0f42-4ce2-8b85-35d06cf45a63.jpg?1783907404",
+    "link": "https://scryfall.com/card/tdm/29/sunpearl-kirin",
+    "credito": "Scryfall · arte de Allen Morris",
+    "citada": "Sunpearl Kirin"
+   },
+   {
+    "nome": "Nurturing Pixie",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/0/f/0fe155f6-888b-41a0-a9a0-be7bea998718.jpg?1783911855",
+    "arte": "https://cards.scryfall.io/art_crop/front/0/f/0fe155f6-888b-41a0-a9a0-be7bea998718.jpg?1783911855",
+    "link": "https://scryfall.com/card/otj/20/nurturing-pixie",
+    "credito": "Scryfall · arte de Iris Compiet",
+    "citada": "Nurturing Pixie"
+   },
+   {
+    "nome": "Starfield Shepherd",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/1/2/1226e575-aa78-4c68-be1d-6e5c2dc6315b.jpg?1783905988",
+    "arte": "https://cards.scryfall.io/art_crop/front/1/2/1226e575-aa78-4c68-be1d-6e5c2dc6315b.jpg?1783905988",
+    "link": "https://scryfall.com/card/eoe/37/starfield-shepherd",
+    "credito": "Scryfall · arte de Marta Nael",
+    "citada": "Starfield Shepherd"
+   }
+  ],
+  "imagem": {
+   "url": "https://blog.cardkingdom.com/wp-content/uploads/2026/12/TRK-for-Constructed_Header-1200x675-px-1.jpg",
+   "credito": "Card Kingdom Blog",
+   "link": "https://blog.cardkingdom.com/best-star-trek-cards-for-constructed/"
+  },
+  "titulo_fonte": "Best Star Trek Cards for Constructed",
+  "conferida_por": 1,
+  "ia": "groq"
+ },
+ {
+  "id": "persona-4-revival-ganha-previa-da-trilha-sonora-com-novas-versoes-e-fa-b6c36725",
+  "editoria": "brasil",
+  "titulo": "Persona 4 Revival ganha prévia da trilha sonora com novas versões e faixas inéditas",
+  "linha_fina": "Remake terá Ryota Kozuka na composição e Shiori Sasaki nos vocais.",
+  "corpo": [
+   "A Atlus divulgou um vídeo com as prévias da trilha sonora de Persona 4 Revival, mostrando o que os fãs podem esperar da ambientação musical do remake. O projeto conta com composições de Ryota Kozuka, da equipe de som da Atlus, e traz Shiori Sasaki como a nova vocalista, assumindo o posto que antes era de Shihoko Hirata.",
+   "O material revelado apresenta uma lista diversificada que mistura arranjos inéditos e releituras de faixas marcantes do clássico. Entre os destaques estão novas versões de temas conhecidos como Reach Out To The Truth, Time To Make History, Heartbeat, Heartbreak e Your Affection, além de composições inteiramente novas como Ash and Dust e Prime Time Golden Hour Show.",
+   "Persona 4 Revival coloca o jogador na pacata cidade de Inaba para investigar uma série de assassinatos misteriosos e o boato sobre o Canal da Meia-noite. A jogabilidade combina a rotina escolar, desenvolvimento de vínculos sociais e combates por turnos contra Sombras no mundo dentro da TV.",
+   "O lançamento do RPG está confirmado para 18 de fevereiro de 2027 no PC, PlayStation 5 e Xbox Series. Já os jogadores que pretendem jogar no Nintendo Switch 2 terão que esperar um pouco mais, com a versão marcada para chegar em 20 de maio de 2027."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "Persona 4 Revival",
+   "Atlus",
+   "PC",
+   "PlayStation 5",
+   "Xbox Series"
+  ],
+  "publicado_em": "2026-12-17T16:00:52+00:00",
+  "fontes": [
+   {
+    "nome": "GameBlast",
+    "link": "https://www.gameblast.com.br/2026/12/persona-4-revival-recebe-trailer-de-previa-da-trilha-sonora.html"
+   },
+   {
+    "nome": "Nintendo Blast",
+    "link": "https://www.nintendoblast.com.br/2026/12/persona-4-revival-recebe-video-de-previa-da-trilha-sonora.html"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiLhCM3TFfek_1OpFu_NmAYGUApdXFupnHUjwQtnauaIAjBFFcPiX4PcGWS2OtlEOiyQggq1AACIPOuXzXhMcaP7yWkApOU4OPXnJoGrvDPRvuOtzB1sOiC6QGFzemAfBWT73A1P4WqpCp3r3vHZvU8PaRX05aHjG1YrfmpuhnknkJiUNl-EhmVOgEW0wN4/s1600/persona-4-revival-trilha-sonora.jpg",
+   "credito": "GameBlast",
+   "link": "https://www.gameblast.com.br/2026/12/persona-4-revival-recebe-trailer-de-previa-da-trilha-sonora.html"
+  },
+  "titulo_fonte": "Persona 4 Revival recebe trailer de prévia da trilha sonora",
+  "conferida_por": 2,
+  "ia": "gemini"
+ },
+ {
+  "id": "wizards-revela-novos-cards-festivos-de-magic-com-destaque-para-bloombu-005f48f7",
+  "editoria": "cards",
+  "titulo": "Wizards revela novos cards festivos de Magic com destaque para Bloomburrow",
+  "linha_fina": "Promos de fim de ano trazem reinterpretação de clássico e uma criatura lendária de cinco cores cheia de animais.",
+  "corpo": [
+   "A Wizards of the Coast anunciou os cards promocionais festivos de 2026 para Magic: The Gathering. Entre as novidades estão a Feldon's Candy Cane, uma brincadeira com o clássico artefato Feldon's Cane, e a Heroes of Bloomburrow, que reúne diversas criaturas do popular plano de Bloomburrow em uma única ilustração.",
+   "A Heroes of Bloomburrow é uma criatura lendária de cinco cores, mas traz o selo de belota (acorn stamp), o que significa que ela não é legal em formatos sancionados pela Wizards, como o Commander. No entanto, nada impede que os jogadores usem a famosa \"Regra 0\" para combinar com seu grupo de jogo casual a liberação do card nas partidas.",
+   "A distribuição desses promos festivos será direcionada como um reconhecimento para lojas que apoiam o jogo organizado. A Wizards não detalhou quantas lojas receberão as cópias nem a quantidade exata. Historicamente, esses cards comemorativos costumam alcançar valores mais altos no mercado secundário por conta da tiragem limitada.",
+   "Vale destacar que, apesar do nome, a Heroes of Bloomburrow não faz parte do programa \"Heroes of the Realm\", que é uma linha de cards ultrarreservada dada exclusivamente a funcionários da empresa por trabalhos excepcionais."
+  ],
+  "tipo": "anuncio",
+  "tags": [
+   "Magic: The Gathering",
+   "MTG",
+   "Wizards of the Coast",
+   "Commander",
+   "TCG"
+  ],
+  "publicado_em": "2026-12-17T16:08:11+00:00",
+  "fontes": [
+   {
+    "nome": "Draftsim",
+    "link": "https://draftsim.com/mtg-heroes-of-bloomburrow-spoiler/"
+   }
+  ],
+  "cartas": [
+   {
+    "nome": "Feldon's Candy Cane",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/9/c/9c9285e2-628a-40e6-a765-e1a609a27146.jpg?1797313577",
+    "arte": "https://cards.scryfall.io/art_crop/front/9/c/9c9285e2-628a-40e6-a765-e1a609a27146.jpg?1797313577",
+    "link": "https://scryfall.com/card/hho/26/feldons-candy-cane",
+    "credito": "Scryfall · arte de Chuck Lukacs",
+    "citada": "Feldon's Candy Cane"
+   },
+   {
+    "nome": "Heroes of Bloomburrow",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/9/5/9538bf7c-f6d9-4fb1-bc52-baac6983ab73.jpg?1797317392",
+    "arte": "https://cards.scryfall.io/art_crop/front/9/5/9538bf7c-f6d9-4fb1-bc52-baac6983ab73.jpg?1797317392",
+    "link": "https://scryfall.com/card/hho/26p/heroes-of-bloomburrow",
+    "credito": "Scryfall · arte de Christina Kraus",
+    "citada": "Heroes of Bloomburrow"
+   }
+  ],
+  "imagem": {
+   "url": "https://draftsim.com/wp-content/uploads/2026/12/Heroes-of-Bloomburrow-Illustration-by-Christina-Kraus.png",
+   "credito": "Draftsim",
+   "link": "https://draftsim.com/mtg-heroes-of-bloomburrow-spoiler/"
+  },
+  "titulo_fonte": "WotC Reveals Totally Illegal 5-Color Bloomburrow Commander",
+  "conferida_por": 1,
+  "ia": "gemini"
+ },
+ {
+  "id": "diablo-immortal-lanca-atualizacao-dominio-em-chamas-e-encerra-a-saga-n-0f1d307c",
+  "editoria": "brasil",
+  "titulo": "Diablo Immortal lança atualização Domínio em Chamas e encerra a saga Nação em Agonia",
+  "linha_fina": "Novo capítulo leva os jogadores de volta a Lut Gholein para escolher um lado na guerra entre Duriel e Andariel.",
+  "corpo": [
+   "A Blizzard lançou nesta quinta-feira a atualização gratuita 5.2 de Diablo Immortal, intitulada Domínio em Chamas. O novo conteúdo encerra o arco narrativo Nação em Agonia e convida os jogadores a retornarem para Lut Gholein, onde precisarão tomar uma decisão importante: escolher um lado na disputa travada entre os vilões Duriel e Andariel, figuras consagradas da franquia desde Diablo II.",
+   "Para acessar a nova história, é necessário que o personagem tenha atingido o nível de Excelência 120 e concluído a missão principal City of Torment. Uma vez cumpridos os pré-requisitos, a trama se desdobra por duas regiões subterrâneas inéditas localizadas abaixo da cidade: os Esgotos e a Cidade Subterrânea. As escolhas feitas ao se aliar a um dos demônios alteram diretamente o andamento dos acontecimentos na narrativa.",
+   "A progressão na história não exige o combate imediato contra as versões de raide dos vilões no Infernicário. Esses desafios de alto nível funcionam separadamente: a batalha contra Duriel exige o nível Inferno 17 com Taxa de Combate recomendada de 68.900, enquanto a luta contra Andariel fica no Inferno 18, recomendando 70.300 de taxa e um grupo composto por oito participantes.",
+   "Além do capítulo inédito, o jogo conta com o evento de temporada Brumaltina, disponível até o dia 7 de janeiro com tarefas diárias e prêmios por acesso. Já no dia 24 de dezembro terá início a nova versão da Guerra das Sombras, formato de confronto 24 contra 24 em mapa reformulado centrado na disputa por pontos de captura e escolta de bandeira. Diablo Immortal está disponível para PC, Android e iOS."
+  ],
+  "tipo": "atualizacao",
+  "tags": [
+   "Diablo Immortal",
+   "Blizzard",
+   "PC",
+   "Android",
+   "iOS"
+  ],
+  "publicado_em": "2026-12-17T16:10:56+00:00",
+  "fontes": [
+   {
+    "nome": "Critical Hits",
+    "link": "https://criticalhits.com.br/games/diablo-immortal-recebe-dominio-em-chamas-com-nova-campanha/"
+   },
+   {
+    "nome": "GameHall",
+    "link": "https://gamehall.com.br/diablo-immortal-dominio-em-chamas-como-jogar/"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://criticalhits.com.br/wp-content/uploads/2026/12/diablo-immortal-recebe-dominio-em-chamas-com-nova-campanha-featured.webp",
+   "credito": "Critical Hits",
+   "link": "https://criticalhits.com.br/games/diablo-immortal-recebe-dominio-em-chamas-com-nova-campanha/"
+  },
+  "titulo_fonte": "Diablo Immortal recebe Domínio em Chamas com nova campanha",
+  "conferida_por": 2,
+  "ia": "gemini"
+ },
+ {
+  "id": "bloodstained-the-scarlet-engagement-detalha-historia-coop-e-suporte-a-e2910926",
+  "editoria": "brasil",
+  "titulo": "Bloodstained: The Scarlet Engagement detalha história, coop e suporte a PT-BR",
+  "linha_fina": "Prelúdio de Ritual of the Night terá o triplo de enredo, modo cooperativo e chega em 2027.",
+  "corpo": [
+   "A desenvolvedora ArtPlay e a distribuidora 505 Games divulgaram os primeiros detalhes sobre a trama e os personagens de Bloodstained: The Scarlet Engagement. No vídeo de estreia da série ArtPlay Presents, comandado pelo produtor Koji Igarashi, o estúdio revelou que o novo RPG de ação no estilo metroidvania promete entregar mais que o triplo do conteúdo narrativo visto no jogo anterior.",
+   "Funcionando como um prelúdio para Ritual of the Night, a jornada se passa na Inglaterra do século XVI, época em que um castelo flutuante surge nos céus sob o comando do Senhor dos Demônios, Elias. Para conter a invasão, a história acompanha a improvável união entre Leonard Brandon e Alexander Kyteler. Enquanto Leo demonstra certa abertura para dialogar com demônios, Alex guarda um profundo rancor por essas criaturas. A jornada traz a opção de alternar entre os dois heróis em combate ou jogar em cooperativo local no mesmo dispositivo.",
+   "O elenco de apoio também teve suas biografias detalhadas. Entre os aliados estão Theodore, capitão da facção Lobos Negros e pai adotivo de Leo; Simon, um experiente caçador de Nosferatu que serve de mentor; e Misty, uma excêntrica comerciante demoníaca que vende itens valiosos para a dupla.",
+   "Bloodstained: The Scarlet Engagement tem lançamento agendado para 2027 nas plataformas PlayStation 5, Xbox Series X|S e PC, com distribuição digital confirmada via Steam e Epic Games Store. Para a comunidade brasileira, a página do título na loja da Valve já garante interface e legendas em português do Brasil."
+  ],
+  "tipo": "anuncio",
+  "tags": [
+   "Bloodstained",
+   "ArtPlay",
+   "505 Games",
+   "PC",
+   "PS5"
+  ],
+  "publicado_em": "2026-12-17T16:17:47+00:00",
+  "fontes": [
+   {
+    "nome": "GameVicio",
+    "link": "https://www.gamevicio.com/noticias/2026/12/bloodstained-the-scarlet-engagement-historia-personagens/"
+   },
+   {
+    "nome": "Critical Hits",
+    "link": "https://criticalhits.com.br/games/bloodstained-the-scarlet-engagement-revela-historia-e-personagens/"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://criticalhits.com.br/wp-content/uploads/2026/12/bloodstained-the-scarlet-engagement-revela-historia-e-personagens-featured.jpg",
+   "credito": "Critical Hits",
+   "link": "https://criticalhits.com.br/games/bloodstained-the-scarlet-engagement-revela-historia-e-personagens/"
+  },
+  "titulo_fonte": "ArtPlay apresenta história e personagens de Bloodstained: The Scarlet Engagement",
+  "conferida_por": 2,
+  "ia": "gemini"
+ },
+ {
+  "id": "path-of-exile-2-primeira-grande-atualizacao-deixa-chefe-final-mais-dif-f96e4556",
+  "editoria": "mundo",
+  "titulo": "Path of Exile 2: Primeira grande atualização deixa chefe final mais difícil e ajusta co-op",
+  "linha_fina": "Grinding Gear Games lança pacote com ajustes no combate decisivo, correção no multiplayer local do PS5 e novas tropas.",
+  "corpo": [
+   "A Grinding Gear Games disponibilizou o primeiro grande patch para Path of Exile 2 após a estreia da versão 1.0. Em uma decisão pouco comum para atualizações do gênero, a desenvolvedora optou por aumentar a dificuldade do combate final do game. As fases dois e três do último chefe do sexto ato foram modificadas para oferecer um desafio maior aos jogadores.",
+   "Apesar do aumento na dificuldade geral da luta, o estúdio corrigiu falhas que tornavam a batalha injusta. Situações em que o jogador recebia dano invisível foram resolvidas, e um ataque específico do chefe que não possuía tempo de recarga foi ajustado. Além disso, as habilidades de canhão e feixe de Lumerius na segunda fase tiveram a precisão reduzida, facilitando a esquiva.",
+   "No aspecto técnico e de recursos, a atualização reativou o suporte para login em múltiplas contas no co-op local do PlayStation 5. O patch também adicionou dois tipos de tropas mais fortes com custo de recrutamento reduzido pela metade, trouxe de volta dez mapas de endgame ajustados e incluiu três novos esconderijos espalhados aleatoriamente pelo mapa."
+  ],
+  "tipo": "atualizacao",
+  "tags": [
+   "Path of Exile 2",
+   "Grinding Gear Games",
+   "PS5",
+   "PC",
+   "RPG"
+  ],
+  "publicado_em": "2026-12-17T16:19:58+00:00",
+  "fontes": [
+   {
+    "nome": "GamesRadar",
+    "link": "https://www.gamesradar.com/games/action-rpg/first-big-update-for-path-of-exile-2-1-0-makes-the-final-boss-even-harder-and-mercifully-fixes-co-op/"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://cdn.mos.cms.futurecdn.net/47eUjFs2QS7yY4LBQuUXqm-1920-80.jpg",
+   "credito": "GamesRadar",
+   "link": "https://www.gamesradar.com/games/action-rpg/first-big-update-for-path-of-exile-2-1-0-makes-the-final-boss-even-harder-and-mercifully-fixes-co-op/"
+  },
+  "titulo_fonte": "First big update for Path of Exile 2 1.0 makes the final boss even harder and mercifully fixes co-op",
+  "conferida_por": 1,
+  "ia": "gemini"
+ },
+ {
+  "id": "respawn-bane-mais-de-50-mil-contas-e-bloqueia-12-mil-pcs-em-apex-legen-a52f493e",
+  "editoria": "brasil",
+  "titulo": "Respawn bane mais de 50 mil contas e bloqueia 12 mil PCs em Apex Legends",
+  "linha_fina": "Ofensiva contra trapaceiros afetou até jogadores de consoles nos elos mais altos das partidas ranqueadas.",
+  "corpo": [
+   "A Respawn Entertainment intensificou o combate aos trapaceiros em Apex Legends ao aplicar 50.703 banimentos no PC em apenas 30 dias. Para conter a reincidência, a desenvolvedora aplicou restrições de hardware em 11.849 computadores, impedindo que os infratores voltem ao jogo apenas criando uma nova conta.",
+   "A fiscalização também alcançou os consoles, onde 504 jogadores de Xbox e PlayStation tiveram seus aparelhos bloqueados por utilizarem acessórios não autorizados para eliminar o recuo das armas, como Cronus, Strike Pack e XIM. As punições atingiram até competidores dos elos Mestre e Predador Apex, resultando na perda acumulada de 6.065.437 pontos de classificação (RP). Além disso, foram registrados 1.353 banimentos de hardware direcionados a usuários de PS4 modificados.",
+   "As ações mais recentes foram impulsionadas por novas ferramentas de detecção desenvolvidas pela Respawn e integradas ao Javelin, o sistema antitrapaça da EA, responsáveis por 7.539 banimentos no último mês. A empresa também revelou que está desenvolvendo um sistema para devolver pontos perdidos por jogadores que enfrentaram trapaceiros em partidas ranqueadas. A novidade está prevista para a Temporada 32, planejada para fevereiro de 2027, mas ainda passa por testes antes do lançamento."
+  ],
+  "tipo": "atualizacao",
+  "tags": [
+   "Apex Legends",
+   "Respawn",
+   "EA",
+   "PC",
+   "Consoles"
+  ],
+  "publicado_em": "2026-12-17T16:23:51+00:00",
+  "fontes": [
+   {
+    "nome": "Critical Hits",
+    "link": "https://criticalhits.com.br/games/respawn-aplica-mais-de-50-mil-banimentos-em-apex-legends-em-30-dias/"
+   },
+   {
+    "nome": "GameVicio",
+    "link": "https://www.gamevicio.com/noticias/2026/12/apex-legends-50-mil-banimentos/"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://criticalhits.com.br/wp-content/uploads/2026/12/respawn-aplica-mais-de-50-mil-banimentos-em-apex-legends-em-30-dias-featured.jpg",
+   "credito": "Critical Hits",
+   "link": "https://criticalhits.com.br/games/respawn-aplica-mais-de-50-mil-banimentos-em-apex-legends-em-30-dias/"
+  },
+  "titulo_fonte": "Respawn aplica mais de 50 mil banimentos em Apex Legends em 30 dias",
+  "conferida_por": 2,
+  "ia": "gemini"
+ },
+ {
+  "id": "until-dawn-2-conclui-desenvolvimento-e-esta-pronto-para-estrear-no-ps5-5e01b8fe",
+  "editoria": "mundo",
+  "titulo": "Until Dawn 2 conclui desenvolvimento e está pronto para estrear no PS5",
+  "linha_fina": "Sequência do aclamado jogo de horror narrativo da PlayStation já teve sua versão final enviada para produção.",
+  "corpo": [
+   "A desenvolvedora Firesprite confirmou oficialmente que Until Dawn 2 atingiu o estágio 'gold'. Isso significa que a versão principal do projeto está concluída e pronta para ser duplicada e distribuída, garantindo o cumprimento da data de lançamento agendada para 28 de janeiro de 2027 como exclusivo de PlayStation 5.",
+   "Diferente do título original lançado para PS4, a nova história apresenta um elenco inédito de personagens. A trama acompanha um grupo de jovens cineastas que viaja até uma ilha misteriosa para documentar seus segredos. O formato narrativo com escolhas de alto impacto e ramificações na sobrevivência dos integrantes permanece como o pilar central da experiência.",
+   "Apesar da conclusão do desenvolvimento principal, a equipe deve continuar trabalhando em otimizações pontuais para a estreia. Recentemente, também foi confirmado que o jogo rodará à taxa de 30 quadros por segundo no console, incluindo na versão PS5 Pro."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "Until Dawn 2",
+   "PS5",
+   "Firesprite",
+   "PlayStation"
+  ],
+  "publicado_em": "2026-12-17T16:25:36+00:00",
+  "fontes": [
+   {
+    "nome": "Push Square",
+    "link": "https://www.pushsquare.com/news/2026/12/until-dawn-2-has-gone-gold-meaning-its-ready-for-prime-time-on-ps5-next-month"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://images.pushsquare.com/7d4a617c62be7/large.jpg",
+   "credito": "Push Square",
+   "link": "https://www.pushsquare.com/news/2026/12/until-dawn-2-has-gone-gold-meaning-its-ready-for-prime-time-on-ps5-next-month"
+  },
+  "titulo_fonte": "Until Dawn 2 Has Gone Gold, Meaning It's Ready for Prime Time on PS5 Next Month",
+  "conferida_por": 1,
+  "ia": "gemini"
+ },
+ {
+  "id": "play-booster-vs-collector-booster-entenda-as-diferencas-nos-pacotes-de-0a3f5c61",
+  "editoria": "cards",
+  "titulo": "Play Booster vs. Collector Booster: Entenda as diferenças nos pacotes de Magic",
+  "linha_fina": "Saiba o que vem em cada tipo de booster e como a Wizards of the Coast organizou os produtos de Magic: The Gathering.",
+  "corpo": [
+   "A Wizards of the Coast reestruturou a linha de pacotes de Magic: The Gathering unificando os antigos Draft Boosters e Set Boosters nos chamados Play Boosters. A mudança busca ajudar as lojas locais a reduzirem estoques parados e, ao mesmo tempo, oferecer aos jogadores pacotes adequados para formatos de Limited (como o Draft) contendo mais chances de obter cartas raras. Com isso, a escolha para os fãs ficou dividida entre o modelo padrão de jogo e os Collector Boosters.",
+   "Cada Play Booster é composto por 13 cartas jogáveis e um item não jogável, que pode ser uma ficha (token), cartão de propaganda ou card de arte. A estrutura fixa garante seis cartas comuns, três incomuns, uma rara ou mítica (com 86% de chance de ser rara e 14% de mítica), um terreno e dois slots curingas, sendo um deles tradicionalmente foil. Existe também um slot para comum ou reimpressão especial, que oferece 12,5% de chance de vir uma carta da The List ou uma Special Guest com arte alternativa.",
+   "Por outro lado, os Collector Boosters são voltados estritamente para quem busca itens de coleção e raridades visuais, não sendo adequados para partidas no formato Draft. Esses pacotes premium garantem ao menos cinco cartas raras ou míticas por booster, trazendo uma frequência muito maior de acabamentos foil, tratamentos de exibição (showcase), além de artes temáticas exclusivas de cada coleção."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "Magic: The Gathering",
+   "Wizards of the Coast",
+   "Card Games",
+   "TCG"
+  ],
+  "publicado_em": "2026-12-17T16:27:09+00:00",
+  "fontes": [
+   {
+    "nome": "Draftsim",
+    "link": "https://draftsim.com/play-booster-vs-collector-booster-mtg/"
+   }
+  ],
+  "cartas": [
+   {
+    "nome": "Collector Ouphe",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/0/8/085107a2-c1ec-473c-81d8-23e5a7197776.jpg?1783933099",
+    "arte": "https://cards.scryfall.io/art_crop/front/0/8/085107a2-c1ec-473c-81d8-23e5a7197776.jpg?1783933099",
+    "link": "https://scryfall.com/card/mh1/158/collector-ouphe",
+    "credito": "Scryfall · arte de Filip Burburan",
+    "citada": "Collector Ouphe"
+   },
+   {
+    "nome": "Obsessive Collector",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/9/a/9a0237e9-8aa5-4516-a60c-67dc2bd34b4f.jpg?1783924555",
+    "arte": "https://cards.scryfall.io/art_crop/front/9/a/9a0237e9-8aa5-4516-a60c-67dc2bd34b4f.jpg?1783924555",
+    "link": "https://scryfall.com/card/ymid/19/obsessive-collector",
+    "credito": "Scryfall · arte de Reiko Murakami",
+    "citada": "Obsessive Collector"
+   }
+  ],
+  "imagem": {
+   "url": "https://draftsim.com/wp-content/uploads/2023/11/Obsessive-Collector-Illustration-by-Reiko-Murakami.jpg-1024x529.png",
+   "credito": "Draftsim",
+   "link": "https://draftsim.com/play-booster-vs-collector-booster-mtg/"
+  },
+  "titulo_fonte": "Play Boosters vs. Collector Boosters: Which Should You Get?",
+  "conferida_por": 1,
+  "ia": "gemini"
+ },
+ {
+  "id": "estudio-de-thief-vr-entra-em-liquidacao-apos-arrecadar-fracao-do-esper-fcb4b577",
+  "editoria": "mundo",
+  "titulo": "Estúdio de Thief VR entra em liquidação após arrecadar fração do esperado",
+  "linha_fina": "Maze Theory previu £ 2 milhões em receita, mas faturou apenas £ 100 mil com projeto recente.",
+  "corpo": [
+   "A Maze Theory, desenvolvedora responsável por Thief VR: Legacy of Shadow, enfrenta um período turbulento em suas finanças. A holding do estúdio, Maze Theory Games Group, entrou em liquidação voluntária após o desempenho comercial de um de seus títulos recentes ficar severamente abaixo das expectativas. A empresa contava com uma receita estimada em £ 2 milhões, mas arrecadou apenas £ 100 mil.",
+   "Para financiar o projeto, a produtora havia conseguido um empréstimo de £ 800 mil garantido pelas projeções de vendas. Com o fracasso de arrecadação reportado pela publicadora do jogo, a Maze Theory não conseguiu honrar o pagamento das parcelas previstas para o início do ano. A tentativa de captar recursos com acionistas também falhou, levando a empresa a emitir um aviso de inadimplência em março e entrar em recuperação judicial (conhecida como 'administration' no Reino Unido) em maio.",
+   "Apesar do colapso financeiro, o estúdio continua em operação. No mesmo dia em que entrou em recuperação judicial, os ativos e os negócios da empresa foram vendidos por £ 40 mil para uma nova entidade chamada Maze Theory Games Studio Ltd, formada por credores garantidos e mantendo diretores da gestão anterior. Essa nova estrutura assumiu os 16 funcionários e manteve os trabalhos, tendo lançado recentemente Project Hail Mary: Journey Among the Stars para plataformas VR.",
+   "Esta não é a primeira reestruturação do grupo: em dezembro de 2023, uma encarnação anterior da empresa já havia passado por processo semelhante. A versão atual da Maze Theory ainda acumula dívidas, incluindo mais de £ 100 mil em impostos devidos ao governo britânico, e credores não garantidos não devem receber dividendos do processo de liquidação."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "Maze Theory",
+   "Thief VR",
+   "VR",
+   "Indústria",
+   "Games"
+  ],
+  "publicado_em": "2026-12-17T16:29:05+00:00",
+  "fontes": [
+   {
+    "nome": "PC Gamer",
+    "link": "https://www.pcgamer.com/games/vr/thief-vr-developer-entered-administration-after-making-gbp100-000-instead-of-the-gbp2-million-it-expected/"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://cdn.mos.cms.futurecdn.net/DEtwXBC52NCfatbvHrc2RG-1920-80.jpg",
+   "credito": "PC Gamer",
+   "link": "https://www.pcgamer.com/games/vr/thief-vr-developer-entered-administration-after-making-gbp100-000-instead-of-the-gbp2-million-it-expected/"
+  },
+  "titulo_fonte": "Thief VR developer entered administration after making £100,000 instead of the £2 million it expected",
+  "conferida_por": 1,
+  "ia": "gemini"
+ },
+ {
+  "id": "como-vencer-usando-cartas-que-fazem-perder-o-jogo-em-magic-the-gatheri-0bef8873",
+  "editoria": "cards",
+  "titulo": "Como vencer usando cartas que fazem perder o jogo em Magic: The Gathering",
+  "linha_fina": "Deck explora Kobayashi Maru Scenario, Demonic Pact e Greed's Gambit para virar a partida contra o adversário.",
+  "corpo": [
+   "A MTGGoldfish publicou uma análise de um deck inusitado que busca a vitória ao empilhar cartas que, ao serem ativadas, podem fazer o seu controlador perder o jogo. A ideia central é usar essas cartas de forma que o oponente termine a partida em seu lugar, aproveitando efeitos de troca como Harmless Offering e Rules of Acquisition.",
+   "Os três encantamentos principais são Kobayashi Maru Scenario, Demonic Pact e Greed's Gambit. Cada um oferece quatro opções em sua fase de manutenção, sendo uma delas a perda instantânea do jogo. Enquanto Kobayashi Maru Scenario e Demonic Pact também geram criaturas, compra de cartas ou dano, Greed's Gambit concede vida e fichas ao entrar, mas impõe sacrifício, descarte e perda de vida a cada turno, tornando o caminho até a derrota mais lento, porém inevitável.",
+   "A estratégia consiste em jogar essas cartas, esgotar as opções favoráveis e, então, entregá‑las ao adversário usando Harmless Offering ou Rules of Acquisition. Harmless Offering cede um permanente por três mana, já Rules of Acquisition, por cinco mana, permite entregar ou roubar um permanente enquanto ambos os jogadores compram três cartas, oferecendo mais potencial de virar o jogo a seu favor."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "magic",
+   "mtg",
+   "deck",
+   "standard",
+   "cards"
+  ],
+  "publicado_em": "2026-12-17T16:29:16+00:00",
+  "fontes": [
+   {
+    "nome": "MTGGoldfish",
+    "link": "https://www.mtggoldfish.com/articles/against-the-odds-lose-the-game-tribal-standard"
+   }
+  ],
+  "cartas": [
+   {
+    "nome": "Kobayashi Maru Scenario",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/c/7/c7fb72cc-1bc6-4774-9798-44824de46c72.jpg?1792508172",
+    "arte": "https://cards.scryfall.io/art_crop/front/c/7/c7fb72cc-1bc6-4774-9798-44824de46c72.jpg?1792508172",
+    "link": "https://scryfall.com/card/trk/68/kobayashi-maru-scenario",
+    "credito": "Scryfall · arte de Kevin Glint",
+    "citada": "Kobayashi Maru Scenario"
+   },
+   {
+    "nome": "Demonic Pact",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/5/b/5b0b7242-df91-48cf-bf4e-b68306c9965f.jpg?1783908933",
+    "arte": "https://cards.scryfall.io/art_crop/front/5/b/5b0b7242-df91-48cf-bf4e-b68306c9965f.jpg?1783908933",
+    "link": "https://scryfall.com/card/fdn/602/demonic-pact",
+    "credito": "Scryfall · arte de Manuel Castañón",
+    "citada": "Demonic Pact"
+   },
+   {
+    "nome": "Greed's Gambit",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/5/b/5b60a1a6-b2ca-4dc2-a6d9-eff97092079a.jpg?1783912002",
+    "arte": "https://cards.scryfall.io/art_crop/front/5/b/5b60a1a6-b2ca-4dc2-a6d9-eff97092079a.jpg?1783912002",
+    "link": "https://scryfall.com/card/big/8/greeds-gambit",
+    "credito": "Scryfall · arte de Inkognit",
+    "citada": "Greed's Gambit"
+   },
+   {
+    "nome": "Harmless Offering",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/4/7/47082081-bf52-4914-bac2-ace398beff56.jpg?1783908922",
+    "arte": "https://cards.scryfall.io/art_crop/front/4/7/47082081-bf52-4914-bac2-ace398beff56.jpg?1783908922",
+    "link": "https://scryfall.com/card/fdn/625/harmless-offering",
+    "credito": "Scryfall · arte de Howard Lyon",
+    "citada": "Harmless Offering"
+   },
+   {
+    "nome": "Rules of Acquisition",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/3/0/307c36ec-6fa1-4d4b-afcd-c3c83b876ee8.jpg?1793013546",
+    "arte": "https://cards.scryfall.io/art_crop/front/3/0/307c36ec-6fa1-4d4b-afcd-c3c83b876ee8.jpg?1793013546",
+    "link": "https://scryfall.com/card/trk/78/rules-of-acquisition",
+    "credito": "Scryfall · arte de Racrufi",
+    "citada": "Rules of Acquisition"
+   }
+  ],
+  "imagem": {
+   "url": "https://images1.mtggoldfish.com/featured_images/11831/lose_the_game__1__featured.webp",
+   "credito": "MTGGoldfish",
+   "link": "https://www.mtggoldfish.com/articles/against-the-odds-lose-the-game-tribal-standard"
+  },
+  "titulo_fonte": "Against the Odds: Lose the Game Tribal (Standard)",
+  "conferida_por": 1,
+  "ia": "groq"
+ },
+ {
+  "id": "stage-tour-drum-kit-chega-ao-pc-preco-alto-mas-qualidade-que-impressio-815dc36b",
+  "editoria": "mundo",
+  "titulo": "Stage Tour Drum Kit chega ao PC: preço alto, mas qualidade que impressiona",
+  "linha_fina": "Revisão destaca o controlador de bateria da Stage Tour, seu preço e recursos para PC.",
+  "corpo": [
+   "O controlador de bateria Stage Tour, vendido por US$199,99 (ou £179,99), tem recebido avaliações mistas na Steam, mas seu kit de bateria surge como o ponto alto da experiência, segundo análise recente. O autor destaca que, apesar do preço elevado, o conjunto traz uma proposta sólida para quem busca reviver a era dos jogos de ritmo com hardware dedicado.",
+   "O design segue o layout de quatro tambores usado nos jogos Rock Band, com possibilidade de acrescentar até três pratos na parte traseira. O “drum brain” é uma versão modificada do controlador Neo S da CRKD, apresentando cinco botões grandes para os tambores e o pedal. O pacote inclui um pedal de kick robusto, dois bastões com a marca Stage Tour, um dongle USB e um cabo USB‑C. Por meio de um aplicativo companion, é possível ajustar sensibilidade, evitar registros múltiplos e controlar a luminosidade das luzes do controlador.",
+   "Para quem deseja expandir, há o Pro Cymbal Expansion Kit à US$59,99 (ou £54,99) e um pedal extra por US$29,99 (ou £27,99). O app, embora simples, cumpre sua função, e os componentes – bastões, tambores e pedais – demonstram durabilidade superior aos kits de gerações anteriores, como os incluídos no Rock Band 1."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "Stage Tour",
+   "drum kit",
+   "PC",
+   "CRKD",
+   "hardware"
+  ],
+  "publicado_em": "2026-12-17T16:29:55+00:00",
+  "fontes": [
+   {
+    "nome": "GamesRadar",
+    "link": "https://www.gamesradar.com/hardware/gaming-controllers/stage-tour-drum-kit-controller-review/"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://cdn.mos.cms.futurecdn.net/P8nnumAP3z7cMh5DUgMkEJ-1920-80.jpg",
+   "credito": "GamesRadar",
+   "link": "https://www.gamesradar.com/hardware/gaming-controllers/stage-tour-drum-kit-controller-review/"
+  },
+  "titulo_fonte": "Stage Tour is currently sitting at mixed reviews on Steam, but the Drum Kit Controller might be my favorite thing about the game",
+  "conferida_por": 1,
+  "ia": "groq"
+ },
+ {
+  "id": "mtggoldfish-destaca-deck-pioneer-e-a-vibracao-do-formato-2f90e008",
+  "editoria": "cards",
+  "titulo": "MTGGoldfish destaca deck Pioneer e a vibração do formato",
+  "linha_fina": "Artigo aponta que Pioneer continua forte e traz um deck que o autor adora pilotar",
+  "corpo": [
+   "A MTGGoldfish publicou hoje um artigo intitulado “Single Scoop: I Love Piloting Fair Decks in Pioneer”, no qual o autor celebra a saúde do formato Pioneer e apresenta um deck que ele tem usado com frequência.",
+   "O texto destaca que Pioneer tem “um pulso” e “é muito divertido”, e que o deck apresentado está sendo aprimorado para a temporada de 2027, indicando que a comunidade continua investindo no formato.",
+   "Além da análise do deck Pioneer, a página menciona brevemente outros formatos de Magic, como Pauper – onde apenas cartas comuns são permitidas – e batalhas de Commander para quatro jogadores, reforçando o foco abrangente da MTGGoldfish sobre o jogo.",
+   "O artigo contém os avisos padrão de que o conteúdo é original da MTGGoldfish, que a empresa não tem afiliação oficial com a Wizards of the Coast e que alguns links podem gerar comissões de afiliados."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "magic",
+   "pioneer",
+   "mtggoldfish",
+   "wizards"
+  ],
+  "publicado_em": "2026-12-17T16:30:35+00:00",
+  "fontes": [
+   {
+    "nome": "MTGGoldfish",
+    "link": "https://www.mtggoldfish.com/articles/single-scoop-i-love-piloting-fair-decks-in-pioneer"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://images1.mtggoldfish.com/featured_images/11841/fair_magic_featured.webp",
+   "credito": "MTGGoldfish",
+   "link": "https://www.mtggoldfish.com/articles/single-scoop-i-love-piloting-fair-decks-in-pioneer"
+  },
+  "titulo_fonte": "Single Scoop: I Love Piloting Fair Decks in Pioneer",
+  "conferida_por": 1,
+  "ia": "groq"
+ },
+ {
+  "id": "ghost-town-games-e-hello-games-revelam-stage-fright-novo-co-op-de-fuga-f5a08314",
+  "editoria": "mundo",
+  "titulo": "Ghost Town Games e Hello Games revelam Stage Fright, novo co‑op de fuga",
+  "linha_fina": "Stage Fright chega como aventura de escape room para dois jogadores, misturando dimensões paralelas.",
+  "corpo": [
+   "Em um encontro em Los Angeles, Phil e Oli, criadores de Overcooked, apresentaram seu próximo projeto: Stage Fright, um jogo cooperativo desenvolvido em parceria com a Hello Games, conhecida por No Man’s Sky.",
+   "O título se propõe como uma aventura de escape room para dois jogadores, ambientada em uma cidade litorânea assombrada onde duas dimensões coexistem. Em tela dividida, cada participante pode transitar entre o mundo cotidiano e um reino fantasmagórico, usando as diferenças entre eles para resolver puzzles.",
+   "A direção de arte recebeu elogios por seu charme, e a dublagem britânica dá identidade ao cenário. A jogabilidade parece extremamente intuitiva; durante o teste, os dois jogadores entraram em um ritmo quase telepático, antecipando movimentos e soluções com facilidade.",
+   "Segundo o diretor criativo Phil Duncan, a ideia nasce da resposta dos jogadores ao Overcooked, que mostrou que pares que normalmente não jogam juntos podem se divertir. “Depois de Overcooked, recebemos muitas mensagens de gente que jogou com parceiros, filhos ou quem normalmente não joga”, comentou Duncan."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "Ghost Town Games",
+   "Hello Games",
+   "Stage Fright",
+   "co-op",
+   "indie"
+  ],
+  "publicado_em": "2026-12-17T16:31:15+00:00",
+  "fontes": [
+   {
+    "nome": "VGC",
+    "link": "https://www.videogameschronicle.com/features/overcooked-creators-next-delightful-co-op-game-stage-fright-feels-like-their-next-surprise-hit/"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://www.videogameschronicle.com/files/2026/12/Stage-Fright-Hands-On-Screenshot-3.jpg",
+   "credito": "VGC",
+   "link": "https://www.videogameschronicle.com/features/overcooked-creators-next-delightful-co-op-game-stage-fright-feels-like-their-next-surprise-hit/"
+  },
+  "titulo_fonte": "Overcooked creators’ next delightful co-op game, Stage Fright, feels like their next surprise hit",
+  "conferida_por": 1,
+  "ia": "groq"
+ },
+ {
   "id": "cloud-domina-presenca-e-titulos-no-metagame-do-duel-commander-500-c8f71c36",
   "editoria": "dc500",
   "titulo": "Cloud domina presença e títulos no metagame do Duel Commander 500",
