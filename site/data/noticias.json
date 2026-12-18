@@ -400,13 +400,14 @@
   ],
   "cartas": [],
   "imagem": {
-   "url": "https://images.pushsquare.com/9a56e636e033f/large.jpg",
+   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRh5mljREcMN1H8S7Mem2_HD3NQru9dc0a1WgpBKyWALNPjy6KjX6kAe8l3&s=10",
    "credito": "Push Square",
    "link": "https://www.pushsquare.com/news/2026/12/cd-projekt-red-has-an-entire-team-dedicated-to-witcher-4-side-content"
   },
   "titulo_fonte": "CD Projekt Red Has an Entire Team Dedicated to Witcher 4 Side Content",
   "conferida_por": 2,
-  "ia": "gemini"
+  "ia": "gemini",
+  "editado_em": "2026-12-18T19:08:37+00:00"
  },
  {
   "id": "ace-combat-8-wings-of-theve-ganha-demo-gratuita-no-pc-ps5-e-xbox-serie-7b18fc60",
