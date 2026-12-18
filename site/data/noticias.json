@@ -739,7 +739,9 @@
   },
   "titulo_fonte": "Huge Update to Commander!",
   "conferida_por": 1,
-  "ia": "groq"
+  "ia": "groq",
+  "oculta": true,
+  "editado_em": "2026-12-18T19:07:33+00:00"
  },
  {
   "id": "epic-games-store-oferece-my-time-at-sandrock-gratis-por-24-horas-a41458ea",
