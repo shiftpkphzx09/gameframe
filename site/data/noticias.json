@@ -1,5 +1,495 @@
 [
  {
+  "id": "geforce-now-recebera-suporte-a-hdr10-gaming-e-adaptive-em-2027-3094d702",
+  "editoria": "brasil",
+  "titulo": "GeForce NOW receberá suporte a HDR10+ Gaming e Adaptive em 2027",
+  "linha_fina": "Parceria entre NVIDIA e Samsung trará recursos visuais avançados ao serviço de nuvem.",
+  "corpo": [
+   "A NVIDIA e a Samsung anunciaram que o GeForce NOW será o primeiro serviço de jogos em nuvem a suportar as tecnologias HDR10+ GAMING e HDR10+ ADAPTIVE. A novidade está prevista para chegar à plataforma no primeiro semestre de 2027.",
+   "O recurso HDR10+ GAMING realiza o processamento dinâmico das imagens para ajustar o brilho e o contraste de acordo com o painel utilizado. Para aproveitar a melhoria visual, será necessário ter um dispositivo e um jogo compatíveis com o padrão.",
+   "Já a tecnologia HDR10+ ADAPTIVE utiliza sensores de iluminação ambiente do próprio televisor ou monitor para calibrar a imagem automaticamente conforme a luz do recinto. Até então, este recurso era exclusivo para a reprodução de vídeos.",
+   "Apesar da confirmação, a Samsung ainda não divulgou quais modelos de TV serão compatíveis nem informou se os recursos serão restritos a planos específicos do GeForce NOW."
+  ],
+  "tipo": "anuncio",
+  "tags": [
+   "GeForce NOW",
+   "NVIDIA",
+   "Samsung",
+   "Cloud Gaming",
+   "HDR10+"
+  ],
+  "publicado_em": "2026-12-19T22:35:02+00:00",
+  "fontes": [
+   {
+    "nome": "Hardware.com.br",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOUh6QzBxT0ZwOEdEeUlGSm8tZkkwMmlzdjV5RTg1eXdHT1QxVzM2R3Nob25xaW1HV1VwUklaMnNmdGsteWdVdjNYRUNIdEFpX2FOcmZlMDZRbzF0a3Q5OERTZ1RFMVYyZ2FrVmpvRGxZT3U5cjBSMTVWZmM0MHVEbXc4Q2tQUkdqRFRVOVA2dnhNWkk?oc=5"
+   },
+   {
+    "nome": "Adrenaline",
+    "link": "https://www.adrenaline.com.br/nvidia/samsung-leva-hdr10-gaming-ao-nvidia-geforce-now-no-primeiro-semestre-de-2027/"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/samsung-leva-hdr10-gaming-ao-nvidia-geforce-now-no-primeiro-semestre-de-2027-cover.jpg",
+   "credito": "Adrenaline",
+   "link": "https://www.adrenaline.com.br/nvidia/samsung-leva-hdr10-gaming-ao-nvidia-geforce-now-no-primeiro-semestre-de-2027/"
+  },
+  "titulo_fonte": "GeForce NOW será o primeiro serviço de cloud gaming a ter suporte ao HDR10+",
+  "conferida_por": 2,
+  "ia": "gemini"
+ },
+ {
+  "id": "cycling-em-magic-como-funciona-e-por-que-ainda-importa-5d59e015",
+  "editoria": "cards",
+  "titulo": "Cycling em Magic: como funciona e por que ainda importa",
+  "linha_fina": "Entenda a habilidade que permite trocar cartas e ampliar opções nos formatos.",
+  "corpo": [
+   "A mecânica \"cycling\" permite que o jogador pague o custo indicado, descarte a carta e compre outra, transformando um recurso em outro. Essa flexibilidade abre espaço para decisões estratégicas tanto em jogos limitados quanto em decks construídos, já que é possível substituir uma carta pouco útil por algo mais adequado ao momento.",
+   "O cycling estreou em Urza’s Saga e, desde então, tem sido recorrente em diversos blocos, como Onslaught, Time Spiral, Alara, Modern Horizons, Ikoria: Lair of Behemoths e Amonkhet. Urza’s Saga trouxe 34 cartas com a habilidade, Onslaught adicionou 31, e Ikoria chegou a 60, mostrando que sua presença costuma crescer quando destacada como mecânica central.",
+   "Nos últimos anos, cartas de \"basic land‑cycling\" ganharam destaque, como Lórien Revealed, que permite trocar por um terreno básico por apenas 1 mana, sendo valiosa em formatos como Pauper. Reimpressões também mantêm a relevância do cycling: Angel of the Ruins voltou em Edge of Eternities Commander, e Shark Typhoon apareceu em Duskmourn: House of Horror Commander. Recentes comandantes focados em cycling, como Hashaton, Scarab's Fist, ampliam ainda mais seu papel nas construções de decks.",
+   "Além de oferecer opções, o cycling ajuda a encontrar quedas de terrenos, essencial em decks de controle ou em estratégias que exigem consistência de mana. Cartas como Hieroglyphic Illumination funcionam como draw‑2 no meio‑jogo e ainda podem ser cicloadas por 1 mana para acelerar a busca de terrenos nas fases iniciais. Essa versatilidade garante que o cycling continue sendo uma ferramenta estratégica em formatos como Limited, Commander, Cube, Modern, Pioneer e Standard."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "magic",
+   "mtg",
+   "cycling",
+   "limited",
+   "commander"
+  ],
+  "publicado_em": "2026-12-19T22:36:46+00:00",
+  "fontes": [
+   {
+    "nome": "Draftsim",
+    "link": "https://draftsim.com/mtg-cycling/"
+   }
+  ],
+  "cartas": [
+   {
+    "nome": "Topiary Panther",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/0/3/03d0365e-6dee-4236-a997-6761e3cde90d.jpg?1783912860",
+    "arte": "https://cards.scryfall.io/art_crop/front/0/3/03d0365e-6dee-4236-a997-6761e3cde90d.jpg?1783912860",
+    "link": "https://scryfall.com/card/mkm/179/topiary-panther",
+    "credito": "Scryfall · arte de Xabi Gaztelua",
+    "citada": "Topiary Panther"
+   },
+   {
+    "nome": "Giant Koi",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/3/9/3938ec1f-979c-48e5-bb13-bebace006a8f.jpg?1783904988",
+    "arte": "https://cards.scryfall.io/art_crop/front/3/9/3938ec1f-979c-48e5-bb13-bebace006a8f.jpg?1783904988",
+    "link": "https://scryfall.com/card/tla/53/giant-koi",
+    "credito": "Scryfall · arte de Nathaniel Himawan",
+    "citada": "Giant Koi"
+   },
+   {
+    "nome": "Mongoose Lizard",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/7/d/7d40b9cb-82ef-44c5-8d3c-c8bb4ce9891c.jpg?1783904954",
+    "arte": "https://cards.scryfall.io/art_crop/front/7/d/7d40b9cb-82ef-44c5-8d3c-c8bb4ce9891c.jpg?1783904954",
+    "link": "https://scryfall.com/card/tla/148/mongoose-lizard",
+    "credito": "Scryfall · arte de Joseph Weston",
+    "citada": "Mongoose Lizard"
+   },
+   {
+    "nome": "Lórien Revealed",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/2/0/209204c7-aae5-4768-91b8-89c8c4d4a97f.jpg?1785497454",
+    "arte": "https://cards.scryfall.io/art_crop/front/2/0/209204c7-aae5-4768-91b8-89c8c4d4a97f.jpg?1785497454",
+    "link": "https://scryfall.com/card/hoc/179/l%C3%B3rien-revealed",
+    "credito": "Scryfall · arte de Randy Gallegos",
+    "citada": "Lórien Revealed"
+   },
+   {
+    "nome": "Angel of the Ruins",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/4/a/4ad8d899-5901-4fc8-b4f0-adcc0d97fc6e.jpg?1783906047",
+    "arte": "https://cards.scryfall.io/art_crop/front/4/a/4ad8d899-5901-4fc8-b4f0-adcc0d97fc6e.jpg?1783906047",
+    "link": "https://scryfall.com/card/eoc/63/angel-of-the-ruins",
+    "credito": "Scryfall · arte de Viko Menezes",
+    "citada": "Angel of the Ruins"
+   },
+   {
+    "nome": "Shark Typhoon",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/6/0/605ca3c0-7c9a-4bc1-9795-82aeb6f552ee.jpg?1789599836",
+    "arte": "https://cards.scryfall.io/art_crop/front/6/0/605ca3c0-7c9a-4bc1-9795-82aeb6f552ee.jpg?1789599836",
+    "link": "https://scryfall.com/card/frc/44/shark-typhoon",
+    "credito": "Scryfall · arte de Caio Monteiro",
+    "citada": "Shark Typhoon"
+   },
+   {
+    "nome": "Hashaton, Scarab's Fist",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/0/2/02645651-cd55-4bd0-8a4d-fa257270a0e0.jpg?1783907754",
+    "arte": "https://cards.scryfall.io/art_crop/front/0/2/02645651-cd55-4bd0-8a4d-fa257270a0e0.jpg?1783907754",
+    "link": "https://scryfall.com/card/drc/1/hashaton-scarabs-fist",
+    "credito": "Scryfall · arte de Wisnu Tan",
+    "citada": "Hashaton, Scarab's Fist"
+   },
+   {
+    "nome": "Hieroglyphic Illumination",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/0/b/0bd05638-d621-4967-b7e3-63121c88f18b.jpg?1783931188",
+    "arte": "https://cards.scryfall.io/art_crop/front/0/b/0bd05638-d621-4967-b7e3-63121c88f18b.jpg?1783931188",
+    "link": "https://scryfall.com/card/c20/112/hieroglyphic-illumination",
+    "credito": "Scryfall · arte de Raoul Vitale",
+    "citada": "Hieroglyphic Illumination"
+   }
+  ],
+  "imagem": {
+   "url": "https://draftsim.com/wp-content/uploads/2024/09/Astral-Drift-Illustration-by-Svetlin-Velinov-1024x512.png",
+   "credito": "Draftsim",
+   "link": "https://draftsim.com/mtg-cycling/"
+  },
+  "titulo_fonte": "Cycling in MTG: Rules, History, and Best Cards",
+  "conferida_por": 1,
+  "ia": "groq"
+ },
+ {
+  "id": "mod-mgsm2fix-4-0-traz-metal-gear-solid-a-60-fps-no-pc-5af7579e",
+  "editoria": "brasil",
+  "titulo": "Mod MGSM2Fix 4.0 traz Metal Gear Solid a 60 FPS no PC",
+  "linha_fina": "Versão gratuita no GitHub permite jogabilidade fluida sem acelerar o clássico.",
+  "corpo": [
+   "Três anos depois da chegada da Master Collection Vol. 1, a comunidade de PC recebeu um upgrade inesperado: o mod MGSM2Fix 4.0, desenvolvido por nuggslet, eleva o primeiro Metal Gear Solid de 30 fps (ou 25 fps na versão PAL) para 60 fps usando interpolação de quadros, tudo sem alterar a velocidade original do jogo.",
+   "A atualização funciona tanto na campanha quanto nas missões de realidade virtual, mantendo a taxa de quadros constante enquanto a lógica do jogo permanece intacta. A técnica de interpolação suaviza a imagem, tornando a experiência muito mais fluida sem acelerar a ação do clássico de 1998.",
+   "Além da taxa de quadros, o mod traz opções de movimentação em primeira pessoa – basta pressionar duas vezes o botão de visão (triângulo no controle PlayStation) – e corrige distorções em monitores widescreen, como radar, barras de vida e menus. Na versão PAL, o modo 60 Hz eleva os 25 fps originais para 30 fps, e a interpolação pode então alcançar os 60 fps desejados.",
+   "O MGSM2Fix está disponível gratuitamente no repositório GitHub do projeto, onde também é possível baixar a versão mais recente, a 4.0.5, e conferir a lista completa de melhorias. Recomenda‑se verificar o repositório antes de instalar, já que novas atualizações podem surgir."
+  ],
+  "tipo": "atualizacao",
+  "tags": [
+   "metal gear solid",
+   "pc",
+   "mod",
+   "konami",
+   "master collection"
+  ],
+  "publicado_em": "2026-12-19T22:37:05+00:00",
+  "fontes": [
+   {
+    "nome": "GameVicio",
+    "link": "https://www.gamevicio.com/noticias/2026/12/metal-gear-solid-60-fps-pc-mod/"
+   },
+   {
+    "nome": "Critical Hits",
+    "link": "https://criticalhits.com.br/mods/metal-gear-solid-recebe-mod-de-60-fps-na-master-collection/"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://criticalhits.com.br/wp-content/uploads/2026/12/metal-gear-solid-recebe-mod-de-60-fps-na-master-collection-featured.jpg",
+   "credito": "Critical Hits",
+   "link": "https://criticalhits.com.br/mods/metal-gear-solid-recebe-mod-de-60-fps-na-master-collection/"
+  },
+  "titulo_fonte": "Mod MGSM2Fix 4.0 permite jogar Metal Gear Solid a 60 FPS no PC",
+  "conferida_por": 2,
+  "ia": "groq"
+ },
+ {
+  "id": "quackshot-completa-35-anos-no-mega-drive-1dcab9a4",
+  "editoria": "brasil",
+  "titulo": "QuackShot completa 35 anos no Mega Drive",
+  "linha_fina": "Jogo lançado no Japão em 1991 celebra data, edição brasileira traz manual em português",
+  "corpo": [
+   "O clássico de plataforma QuackShot comemora 35 anos de lançamento no Mega Drive neste dezembro. O jogo chegou ao Japão em 20 de dezembro de 1991, segundo o arquivo oficial da Sega, marcando a primeira aventura do Pato Donald no console.",
+   "A aventura coloca Donald em uma caça ao tesouro que o leva a locais como México, Egito e Transilvânia, com a ajuda de Huguinho, Zezinho e Luisinho. O título se destaca por armas inusitadas – pistola que dispara pipoca e chiclete – e pelo uso de um desentupidor como munição, cujas cores (amarelo, vermelho, verde) têm funções distintas de atordoar, escalar ou prender criaturas voadoras.",
+   "No Brasil, a Tec Toy lançou uma edição que incluiu manual em português, mas o próprio jogo nunca foi localizado com legenda ou dublagem em português. A data exata de estreia nacional não foi confirmada pelos arquivos disponíveis.",
+   "Três décadas e meia depois, a combinação de humor cartunesco, mecânicas de exploração e a necessidade de revisitar áreas com novas munições ainda destaca QuackShot como um dos exemplos mais criativos de plataforma da era do Mega Drive."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "QuackShot",
+   "Mega Drive",
+   "Sega",
+   "Tec Toy"
+  ],
+  "publicado_em": "2026-12-19T22:38:05+00:00",
+  "fontes": [
+   {
+    "nome": "Critical Hits",
+    "link": "https://criticalhits.com.br/games/quackshot-completa-35-anos-no-mega-drive/"
+   },
+   {
+    "nome": "GameHall",
+    "link": "https://gamehall.com.br/quackshot-35-anos-pato-donald-mega-drive/"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://criticalhits.com.br/wp-content/uploads/2026/12/quackshot-completa-35-anos-no-mega-drive-featured.webp",
+   "credito": "Critical Hits",
+   "link": "https://criticalhits.com.br/games/quackshot-completa-35-anos-no-mega-drive/"
+  },
+  "titulo_fonte": "QuackShot completa 35 anos no Mega Drive",
+  "conferida_por": 2,
+  "ia": "groq"
+ },
+ {
+  "id": "capcom-quer-acelerar-novos-titulos-de-onimusha-e-evitar-nova-espera-de-2f00758b",
+  "editoria": "mundo",
+  "titulo": "Capcom quer acelerar novos títulos de Onimusha e evitar nova espera de 20 anos",
+  "linha_fina": "Diretor e produtor da franquia pedem lançamentos mais frequentes, mas ainda sem projetos confirmados.",
+  "corpo": [
+   "A Capcom revelou que pretende dar mais ritmo à série Onimusha, que voltou em 2026 com Onimusha: Way of the Sword após duas décadas de hiato. Em entrevista à GamesRadar+, o diretor Satoru Nihei e o produtor Akihito Kadowaki falaram sobre a vontade de evitar outra espera de 20 anos para o próximo título.",
+   "Kadowaki admitiu que o ciclo de seis anos de desenvolvimento de Way of the Sword foi longo demais e que, idealmente, a franquia deveria ter lançamentos regulares – seja em jogos, filmes ou animações – para manter a marca em evidência. Embora a empresa ainda não tenha anunciado um novo projeto, a equipe espera que futuros lançamentos não demorem tanto quanto o último.",
+   "Nihei acrescentou que, se houver um novo jogo, a equipe pretende preservar os elementos centrais da IP, como a gauntlet e mecânicas características, ao mesmo tempo que busca criar experiências inéditas. No entanto, ele reconheceu que não há nada concreto em desenvolvimento no momento, e que a produção de jogos ainda demanda tempo.",
+   "Em resumo, a Capcom está sinalizando que deseja transformar Onimusha em um “pilar” mais ativo do seu portfólio, mas até o momento não há confirmação oficial de um próximo título. Os fãs da série terão que aguardar anúncios futuros para saber se a promessa de lançamentos mais frequentes será cumprida."
+  ],
+  "tipo": "rumor",
+  "tags": [
+   "Capcom",
+   "Onimusha",
+   "games",
+   "rumor",
+   "indústria"
+  ],
+  "publicado_em": "2026-12-19T22:38:13+00:00",
+  "fontes": [
+   {
+    "nome": "MP1st",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5lN2ROU2FDT2NvaHBRellxZnJNWTh6UVEyU2FUQjNXQXNoV1RuM3V0VmJ6LUNRcVVtVjkybDV6b28tY25JZmFsZXRPb1MyeGw3RGM4RExmT0ZsUVQzbHFWVVVVM2Zkdw?oc=5"
+   },
+   {
+    "nome": "GamesRadar",
+    "link": "https://www.gamesradar.com/games/action/capcom-doesnt-want-you-to-wait-so-long-for-the-next-onimusha-hopefully-it-wont-take-another-20-years/"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://cdn.mos.cms.futurecdn.net/w5pgQTBQE4F4CrSPzqk8pV-1920-80.jpg",
+   "credito": "GamesRadar",
+   "link": "https://www.gamesradar.com/games/action/capcom-doesnt-want-you-to-wait-so-long-for-the-next-onimusha-hopefully-it-wont-take-another-20-years/"
+  },
+  "titulo_fonte": "Capcom Wants More Onimusha Games and Hopes Fans Won’t Wait “Another 20 Years”",
+  "conferida_por": 2,
+  "ia": "groq"
+ },
+ {
+  "id": "brasil-conquista-o-mundial-feminino-de-cs2-ao-derrotar-a-polonia-c1fd2bc8",
+  "editoria": "brasil",
+  "titulo": "Brasil conquista o Mundial feminino de CS2 ao derrotar a Polônia",
+  "linha_fina": "Seleção feminina supera a Polônia e levanta o troféu da IESF.",
+  "corpo": [
+   "Em 19 de dezembro de 2026, a seleção brasileira feminina de Counter-Strike 2 venceu a equipe da Polônia, garantindo o título do campeonato mundial da IESF. A partida selou a conquista do primeiro mundial feminino de CS2 para o Brasil.",
+   "O triunfo reforça a presença crescente das mulheres no cenário competitivo brasileiro e abre caminho para maior visibilidade e investimento no e‑sports feminino no país."
+  ],
+  "tipo": "esports",
+  "tags": [
+   "cs2",
+   "counter-strike",
+   "esports",
+   "iesf",
+   "brasil"
+  ],
+  "publicado_em": "2026-12-19T22:38:41+00:00",
+  "fontes": [
+   {
+    "nome": "Metrópoles",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONU9ldFpxYlNydUJKNGEzUW1KdWR1cEFkbEtaQVlZTHF1R0NEejA5ckFRVFVIdXNmbUtnaXA2WDY5c2xrWWN3UFU5S0lndkZRR1dNalEtejRObnFUUFZ4SzZQR1VvVUIxUktsQ2ZNb0ZJRHd1MWxPbloxMXhOcWY0TWFBVENHM0JMT2tzRnZkaEdZVHhyU1N5bUJFQ1hOX2NMVEtOcGxJMmNMUTNa?oc=5"
+   },
+   {
+    "nome": "DRAFT5",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeFc4TzN5cWg4d1d2UnJWSmxCWmY1SUo5VGxGUWlQYVpLNE81M2pTUUFyWXA1YjUzOVRIbE8wb2Foa2h1WGUtWHY4VkZTTnFESkFGU29BT2NTaUtqTjFYNGs4ZXJ1RHNRMzkyb1luRW40UlZhYVBOYmJNNXBldGpVNlpnZnBvNk03RHNxYnl3NFVzUQ?oc=5"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0/ss_9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0.1920x1080.jpg",
+   "credito": "Divulgação via Steam",
+   "link": "https://store.steampowered.com/app/730/",
+   "jogo": "Counter-Strike 2"
+  },
+  "titulo_fonte": "Brasil vence Polônia e conquista Mundial feminino de CS2",
+  "conferida_por": 2,
+  "ia": "groq"
+ },
+ {
+  "id": "deck-de-controle-sem-cores-domina-standard-em-novo-experimento-da-mtgg-b915a839",
+  "editoria": "cards",
+  "titulo": "Deck de controle sem cores domina Standard em novo experimento da MTGGoldfish",
+  "linha_fina": "Um deck totalmente colorless busca vencer o Standard usando ramp e finalizadores poderosos.",
+  "corpo": [
+   "A MTGGoldfish divulgou um novo experimento no quadro “Much Abrew About Nothing”, onde o apresentador testa um deck de controle totalmente incolor no formato Standard. A proposta é simples: abandonar todas as cores de mana e depender apenas de cartas que produzem mana incolor para montar a estratégia.",
+   "O plano de ramp começa com um two‑drop como The Irencrag ou Isolinear Processor no segundo turno, seguido por um four‑drop que duplica o ramp no terceiro turno. Cartas como The Echoverse Fulcrum, Anticausal Vestige, Hedron Archive e Ring of the Lucii ajudam a acelerar o maná incolor, permitindo que o deck atinja um grande finalizador já no quarto turno.",
+   "Como finalizadores, o deck traz Crystalline Entity, uma criatura voadora que funciona como wrath e ameaça de fim de jogo, e Ugin, Eye of the Storms, que oferece remoção, compra de cartas e um ultimate capaz de jogar todo o baralho. Embora a falta de remoções coloridas seja um ponto fraco tradicional, o autor demonstra que o ramp agressivo pode compensar, levantando a questão de quão essencial o mana colorido ainda é no Standard."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "Magic",
+   "MTG",
+   "Standard",
+   "Deck",
+   "Colorless"
+  ],
+  "publicado_em": "2026-12-19T22:39:34+00:00",
+  "fontes": [
+   {
+    "nome": "MTGGoldfish",
+    "link": "https://www.mtggoldfish.com/articles/much-abrew-standard-but-colors-are-banned"
+   }
+  ],
+  "cartas": [
+   {
+    "nome": "The Echoverse Fulcrum",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/d/7/d71d250f-c0e0-44b2-877c-76f3bcab4f34.jpg?1789385887",
+    "arte": "https://cards.scryfall.io/art_crop/front/d/7/d71d250f-c0e0-44b2-877c-76f3bcab4f34.jpg?1789385887",
+    "link": "https://scryfall.com/card/fra/169/the-echoverse-fulcrum",
+    "credito": "Scryfall · arte de Adam Paquette",
+    "citada": "The Echoverse Fulcrum"
+   },
+   {
+    "nome": "Crystalline Entity",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/c/b/cbc4ac70-0a4c-4973-a366-dd67d8901e21.jpg?1784036804",
+    "arte": "https://cards.scryfall.io/art_crop/front/c/b/cbc4ac70-0a4c-4973-a366-dd67d8901e21.jpg?1784036804",
+    "link": "https://scryfall.com/card/trk/261/crystalline-entity",
+    "credito": "Scryfall · arte de David Álvarez",
+    "citada": "Crystalline Entity"
+   },
+   {
+    "nome": "The Irencrag",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/8/0/8051c5ec-54a6-45a8-8945-fb93c5feaa39.jpg?1783915058",
+    "arte": "https://cards.scryfall.io/art_crop/front/8/0/8051c5ec-54a6-45a8-8945-fb93c5feaa39.jpg?1783915058",
+    "link": "https://scryfall.com/card/woe/248/the-irencrag",
+    "credito": "Scryfall · arte de Adam Paquette",
+    "citada": "The Irencrag"
+   },
+   {
+    "nome": "Isolinear Processor",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/8/c/8c1a2c13-5e36-4707-9d90-18c2e58a2b26.jpg?1793273907",
+    "arte": "https://cards.scryfall.io/art_crop/front/8/c/8c1a2c13-5e36-4707-9d90-18c2e58a2b26.jpg?1793273907",
+    "link": "https://scryfall.com/card/trk/266/isolinear-processor",
+    "credito": "Scryfall · arte de David Álvarez",
+    "citada": "Isolinear Processor"
+   },
+   {
+    "nome": "Anticausal Vestige",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/3/5/35372b69-6086-44e0-9f7c-681e362e5142.jpg?1783906002",
+    "arte": "https://cards.scryfall.io/art_crop/front/3/5/35372b69-6086-44e0-9f7c-681e362e5142.jpg?1783906002",
+    "link": "https://scryfall.com/card/eoe/1/anticausal-vestige",
+    "credito": "Scryfall · arte de Chase Stone",
+    "citada": "Anticausal Vestige"
+   },
+   {
+    "nome": "Hedron Archive",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/5/3/535b9ac6-dba2-4162-86ed-df3e9fad0306.jpg?1783908888",
+    "arte": "https://cards.scryfall.io/art_crop/front/5/3/535b9ac6-dba2-4162-86ed-df3e9fad0306.jpg?1783908888",
+    "link": "https://scryfall.com/card/fdn/726/hedron-archive",
+    "credito": "Scryfall · arte de Craig J Spearing",
+    "citada": "Hedron Archive"
+   },
+   {
+    "nome": "Ring of the Lucii",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/7/5/75761f1e-9449-4c58-8265-8abac71dafc1.jpg?1783906553",
+    "arte": "https://cards.scryfall.io/art_crop/front/7/5/75761f1e-9449-4c58-8265-8abac71dafc1.jpg?1783906553",
+    "link": "https://scryfall.com/card/fin/269/ring-of-the-lucii",
+    "credito": "Scryfall · arte de Lorenzo Mastroianni",
+    "citada": "Ring of the Lucii"
+   },
+   {
+    "nome": "Ugin, Eye of the Storms",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/6/4/64a5d494-efa1-446b-bebe-2ad36e154376.jpg?1783907421",
+    "arte": "https://cards.scryfall.io/art_crop/front/6/4/64a5d494-efa1-446b-bebe-2ad36e154376.jpg?1783907421",
+    "link": "https://scryfall.com/card/tdm/1/ugin-eye-of-the-storms",
+    "credito": "Scryfall · arte de Joshua Raphael",
+    "citada": "Ugin, Eye of the Storms"
+   }
+  ],
+  "imagem": {
+   "url": "https://images1.mtggoldfish.com/featured_images/11829/all_colorless_featured.webp",
+   "credito": "MTGGoldfish",
+   "link": "https://www.mtggoldfish.com/articles/much-abrew-standard-but-colors-are-banned"
+  },
+  "titulo_fonte": "Much Abrew: Standard but Colors Are Banned",
+  "conferida_por": 1,
+  "ia": "groq"
+ },
+ {
+  "id": "trava-de-regiao-como-funciona-nos-consoles-retro-c90d7184",
+  "editoria": "brasil",
+  "titulo": "Trava de região: como funciona nos consoles retrô",
+  "linha_fina": "Entenda o bloqueio regional que separou mercados de jogos nas décadas passadas.",
+  "corpo": [
+   "A trava de região, ou region lock, era um mecanismo de segurança usado por fabricantes para limitar a compatibilidade entre consoles e jogos de diferentes territórios. O objetivo principal era proteger interesses comerciais, controlando datas de lançamento, preços, distribuição e licenças, além de permitir adaptações de conteúdo e evitar importações paralelas que prejudicariam os distribuidores oficiais.",
+   "Nos primeiros consoles baseados em cartuchos, a restrição podia ser física ou eletrônica. O NES, por exemplo, empregava o chip 10NES para validar a região, enquanto os cartuchos japoneses do Famicom tinham pinos diferentes dos usados no NES americano. No Super Nintendo, a Nintendo utilizou o chip CIC e diferenças no formato dos cartuchos. Já com a popularização de CDs e DVDs, a verificação passou a ocorrer via software e firmware, lendo códigos regionais incorporados à mídia antes de autorizar a execução.",
+   "As regiões comerciais mais comuns eram Japão, América do Norte e Europa, cada uma com padrões de vídeo associados: NTSC, NTSC‑J e PAL. Embora essas siglas representem padrões técnicos, elas também indicavam as versões de consoles destinadas a cada mercado. O Brasil, por exemplo, recebeu consoles NTSC, o que influenciou a compatibilidade de títulos importados durante a era dos televisores analógicos."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "retro",
+   "region lock",
+   "consoles",
+   "Nintendo",
+   "hardware"
+  ],
+  "publicado_em": "2026-12-19T22:39:49+00:00",
+  "fontes": [
+   {
+    "nome": "TecMundo",
+    "link": "https://www.estadao.com.br/tecmundo/voxel/trava-de-regiao-o-que-e-e-quais-consoles-retro-usavam/"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://www.estadao.com.br/resizer/v2/WYRJQB4YMNDIFGH4BGKY5B2ONU.jpg?quality=80&auth=85f2e522b4baa0d3d5cc208063b1a78f97d5389906f27b7707fd3b4019bcd02c&width=710",
+   "credito": "TecMundo",
+   "link": "https://www.estadao.com.br/tecmundo/voxel/trava-de-regiao-o-que-e-e-quais-consoles-retro-usavam/"
+  },
+  "titulo_fonte": "Trava de região: entenda como ela funciona em consoles retrô",
+  "conferida_por": 1,
+  "ia": "groq"
+ },
+ {
+  "id": "warframe-registra-ano-financeiro-recorde-em-2026-mas-diretora-admite-i-a3c6e94f",
+  "editoria": "mundo",
+  "titulo": "Warframe registra ano financeiro recorde em 2026, mas diretora admite imperfeições",
+  "linha_fina": "Rebecca Ford reconhece sucessos e falhas ao recapitular 2026 no Reddit.",
+  "corpo": [
+   "Warframe, jogo online de tiro cooperativo lançado em 2013, acabou de anunciar que 2026 foi seu melhor ano financeiro desde o início dos Founder Packs em 2012, conforme post de Rebecca Ford no Reddit. Ela destacou que o título quebrou recordes de receita, ainda que não tenha especificado se se trata de vendas ou lucro total.",
+   "O ápice veio com a expansão Tau, lançada em 9 de dezembro, que trouxe novos frames, missões e conteúdo para seis jogadores. Desde o lançamento, a Digital Extremes já aplicou várias hot‑fixes para corrigir bugs reportados, demonstrando a rapidez da equipe em responder ao feedback da comunidade.",
+   "Nem tudo foi positivo. Ford apontou que modos como Follie's Hunt receberam críticas negativas, comparáveis ao Veilbreaker Kahl. Também foram citadas a curta duração de Jade Shadows: Constellations e a falta de clareza dos objetivos da atividade Icebind, além dos problemas técnicos ainda presentes em Tau.",
+   "Apesar das falhas, a diretora elogiou inovações como o frame combinado Sirius & Orion e a viabilidade de conteúdo para seis jogadores. Ela encerrou afirmando que a equipe pretende aprender com 2026 para tornar 2027 ainda melhor, mantendo Warframe ativo mesmo em hardware antigo."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "Warframe",
+   "Digital Extremes",
+   "Steam",
+   "online shooter",
+   "PC"
+  ],
+  "publicado_em": "2026-12-19T22:40:16+00:00",
+  "fontes": [
+   {
+    "nome": "Destructoid",
+    "link": "https://www.destructoid.com/2026-warframe-biggest-financial-year-rebecca-ford/"
+   },
+   {
+    "nome": "GamesRadar",
+    "link": "https://www.gamesradar.com/games/third-person-shooter/warframe-had-its-best-financial-year-of-all-time-says-creative-director-rebecca-ford-who-acknowledges-valid-critiques-going-into-2027/"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://www.destructoid.com/wp-content/uploads/2026/12/Warframe-Tau-Promo-Art-Brysko-Entrati-Larynde-1920.jpg?quality=89&w=840&resize=1024%2C576",
+   "credito": "Destructoid",
+   "link": "https://www.destructoid.com/2026-warframe-biggest-financial-year-rebecca-ford/"
+  },
+  "titulo_fonte": "Warframe had ‘its best financial year of all time,’ but creative director Rebecca Ford also acknowledges its imperfections",
+  "conferida_por": 2,
+  "ia": "groq"
+ },
+ {
   "id": "xbox-e-skydance-anunciam-filme-de-halo-e-serie-de-tv-de-warcraft-851e6895",
   "editoria": "brasil",
   "titulo": "Xbox e Skydance anunciam filme de Halo e série de TV de Warcraft",
