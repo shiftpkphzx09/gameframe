@@ -1,5 +1,513 @@
 [
  {
+  "id": "post-malone-anuncia-sundown-novo-card-game-digital-com-tematica-robo-c-baf6bde6",
+  "editoria": "cards",
+  "titulo": "Post Malone anuncia Sundown, novo card game digital com temática robo-cowboy",
+  "linha_fina": "Desenvolvido em parceria com a Gylee Games, título aposta em turnos simultâneos e chega ao Steam em 2027.",
+  "corpo": [
+   "Famoso tanto pela carreira musical quanto pela paixão declarada por Magic: The Gathering — incluindo a compra da lendária cópia única de The One Ring —, o cantor Post Malone decidiu criar seu próprio card game. Trata-se de Sundown, projeto que ele vem desenhando nos últimos anos em parceria com Chris Bergman, da desenvolvedora Gylee Games.",
+   "Com visual centrado em uma estética de 'robo-cowboys', o jogo coloca os participantes no papel de pistoleiros em um duelo direto. A disputa acontece em uma arena no formato de grade, com cada jogador iniciando com 10 pontos de vida, e a vitória vai para quem zerar o total do rival primeiro. Por enquanto, o título é planejado exclusivamente para o formato digital, com lançamento previsto no Steam para 2027.",
+   "Apesar da inspiração em grandes referências do gênero, Sundown aposta em dinâmicas próprias: os movimentos dos duelistas acontecem de forma simultânea, exigindo antecipação em vez de apenas reações. Além disso, não há invocações de criaturas tradicionais como em Magic, já que os próprios jogadores são as únicas peças no tabuleiro, utilizando cartas de ataques e contra-ataques.",
+   "Para a estreia, o jogo contará com três classes distintas — The Tinkerer, The Gunslinger e The Wanderer —, cada uma com seu conjunto de cartas e estilo de jogo específico. No lugar do tradicional sistema de mana, o gerenciamento de recursos será feito por meio do 'Heat' (calor), mecânica projetada para liberar efeitos mais fortes conforme o jogador assume riscos maiores."
+  ],
+  "tipo": "anuncio",
+  "tags": [
+   "Sundown",
+   "Steam",
+   "PC",
+   "Gylee Games",
+   "Card Games"
+  ],
+  "publicado_em": "2026-12-20T22:50:08+00:00",
+  "fontes": [
+   {
+    "nome": "Draftsim",
+    "link": "https://draftsim.com/mtg-post-malone-sundown/"
+   }
+  ],
+  "cartas": [
+   {
+    "nome": "The One Ring",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/d/5/d5806e68-1054-458e-866d-1f2470f682b2.jpg?1790212038",
+    "arte": "https://cards.scryfall.io/art_crop/front/d/5/d5806e68-1054-458e-866d-1f2470f682b2.jpg?1790212038",
+    "link": "https://scryfall.com/card/ltr/246/the-one-ring",
+    "credito": "Scryfall · arte de Veli Nyström",
+    "citada": "The One Ring"
+   }
+  ],
+  "imagem": {
+   "url": "https://draftsim.com/wp-content/uploads/2026/12/BolassCitadel-IllustrationbyLorenzoMastroianni-1200x675.jpg",
+   "credito": "Draftsim",
+   "link": "https://draftsim.com/mtg-post-malone-sundown/"
+  },
+  "titulo_fonte": "Post Malone Is Making A New Card Game",
+  "conferida_por": 1,
+  "ia": "gemini"
+ },
+ {
+  "id": "epic-games-vai-proibir-uso-de-seus-jogos-para-treinamento-de-ias-d40e3946",
+  "editoria": "mundo",
+  "titulo": "Epic Games vai proibir uso de seus jogos para treinamento de IAs",
+  "linha_fina": "Mudança nos Termos de Serviço entra em vigor em janeiro de 2027 e também reforça responsabilidade de pais por compras de menores.",
+  "corpo": [
+   "A Epic Games começou a notificar seus usuários sobre uma atualização importante em seus Termos de Serviço, com mudanças agendadas para entrar em vigor no dia 21 de janeiro de 2027. As novas regras se aplicam a todo o catálogo de jogos da empresa, o que inclui títulos populares como Fortnite, Rocket League e Fall Guys.",
+   "A principal novidade que chamou a atenção da comunidade é a proibição explícita do uso de qualquer código ou conteúdo extraído dos jogos da Epic como entrada para treinar programas de Inteligência Artificial Generativa. A medida gerou reações e debates entre os jogadores, principalmente pelo fato de executivos da própria desenvolvedora defenderem publicamente o uso de ferramentas de IA na criação e desenvolvimento de seus produtos.",
+   "Além das restrições voltadas para inteligência artificial, o novo termo de uso também altera as políticas para contas utilizadas por menores de idade. A partir da data estipulada, os pais ou responsáveis legais serão considerados inteiramente responsáveis por todas as atividades realizadas na conta da Epic Games, incluindo compras no jogo e resgates de itens."
+  ],
+  "tipo": "atualizacao",
+  "tags": [
+   "Epic Games",
+   "Fortnite",
+   "Rocket League",
+   "Fall Guys",
+   "IA"
+  ],
+  "publicado_em": "2026-12-20T22:51:07+00:00",
+  "fontes": [
+   {
+    "nome": "Polygon",
+    "link": "https://www.polygon.com/epic-games-terms-of-service-update-ai-training/"
+   },
+   {
+    "nome": "Polygon.com",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xcnRONEpROUwzZ1RpeFZKRTk4MmdjX29JSGRuNW9heVBaZ0pkWnFuRmJRUm10Y0pZUGFSYmRKa2kwSFowcloyRGsyWVdmWkF2d1V1U3U2clBfTjFwbEdhdXd3czlrb0dMNkRnc2FGUGR3Mko4cE9CUVg5TQ?oc=5"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/02/2026-02-24-12_38_50-4-fortnite-chapter-2-the-end-event-cinematic-cutscene-with-_the-rock_-youtub.png",
+   "credito": "Polygon",
+   "link": "https://www.polygon.com/epic-games-terms-of-service-update-ai-training/"
+  },
+  "titulo_fonte": "Epic Games Set to Ban AI Training on Its Products in Ironic Twist",
+  "conferida_por": 2,
+  "ia": "gemini"
+ },
+ {
+  "id": "magic-the-gathering-reuniu-63-cartas-em-estilo-japones-no-mystical-arc-edde99e7",
+  "editoria": "cards",
+  "titulo": "Magic: The Gathering reuniu 63 cartas em estilo japonês no Mystical Archive de Strixhaven",
+  "linha_fina": "Coleção especial trouxe feitiços e mágicas instantâneas com ilustrações inspiradas na arte tradicional japonesa.",
+  "corpo": [
+   "A Wizards of the Coast introduziu no conjunto Strixhaven a Mystical Archive, uma coleção especial composta por 63 cartas de feitiços e mágicas instantâneas clássicas de Magic: The Gathering. Disponíveis em boosters de draft para integrar o formato Limitado, essas estampas trouxeram tanto edições regulares quanto variantes exclusivas com arte em estilo tradicional japonês.",
+   "O tratamento visual das cartas japonesas foi elaborado em parceria com uma agência de arte centenária do Japão, apresentando escrita disposta na vertical e estética clássica. O conjunto totaliza 11 cartas brancas, 12 azuis, 12 pretas, 12 vermelhas, 11 verdes e 5 multicoloridas, abrangendo repetições históricas do card game.",
+   "Entre as estampas que receberam esse acabamento japonês estão nomes conhecidos dos jogadores, como Demonic Tutor, Brainstorm, Counterspell, Dark Ritual, Swords to Plowshares, Teferi's Protection, Revitalize e Tendrils of Agony. Apesar de presentes nos boosters de Strixhaven, a inclusão na Mystical Archive não modificou a legalidade original das cartas nos formatos Padrão, Pioneiro ou Moderno."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "Magic: The Gathering",
+   "Wizards of the Coast",
+   "Strixhaven",
+   "TCG"
+  ],
+  "publicado_em": "2026-12-20T22:52:06+00:00",
+  "fontes": [
+   {
+    "nome": "Draftsim",
+    "link": "https://draftsim.com/strixhaven-japanese-cards-mtg/"
+   }
+  ],
+  "cartas": [
+   {
+    "nome": "Demonic Tutor",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/a/2/a24b4cb6-cebb-428b-8654-74347a6a8d63.jpg?1783915679",
+    "arte": "https://cards.scryfall.io/art_crop/front/a/2/a24b4cb6-cebb-428b-8654-74347a6a8d63.jpg?1783915679",
+    "link": "https://scryfall.com/card/cmm/150/demonic-tutor",
+    "credito": "Scryfall · arte de Zack Stella",
+    "citada": "Demonic Tutor"
+   },
+   {
+    "nome": "Brainstorm",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/e/c/ec7d6864-7b6b-4f74-8474-9b9ec96b1d33.jpg?1789599806",
+    "arte": "https://cards.scryfall.io/art_crop/front/e/c/ec7d6864-7b6b-4f74-8474-9b9ec96b1d33.jpg?1789599806",
+    "link": "https://scryfall.com/card/frc/39/brainstorm",
+    "credito": "Scryfall · arte de Daarken",
+    "citada": "Brainstorm"
+   },
+   {
+    "nome": "Counterspell",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/4/f/4f616706-ec97-4923-bb1e-11a69fbaa1f8.jpg?1783909630",
+    "arte": "https://cards.scryfall.io/art_crop/front/4/f/4f616706-ec97-4923-bb1e-11a69fbaa1f8.jpg?1783909630",
+    "link": "https://scryfall.com/card/dsc/114/counterspell",
+    "credito": "Scryfall · arte de Zack Stella",
+    "citada": "Counterspell"
+   },
+   {
+    "nome": "Dark Ritual",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/1/1/11e12a84-e7be-4afc-a230-c2e644743fa8.jpg?1783903013",
+    "arte": "https://cards.scryfall.io/art_crop/front/1/1/11e12a84-e7be-4afc-a230-c2e644743fa8.jpg?1783903013",
+    "link": "https://scryfall.com/card/msc/793/dark-ritual",
+    "credito": "Scryfall · arte de Nino Is",
+    "citada": "Dark Ritual"
+   },
+   {
+    "nome": "Swords to Plowshares",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/f/7/f7e12477-d59f-442b-a678-1be746d0b7be.jpg?1789599810",
+    "arte": "https://cards.scryfall.io/art_crop/front/f/7/f7e12477-d59f-442b-a678-1be746d0b7be.jpg?1789599810",
+    "link": "https://scryfall.com/card/frc/37/swords-to-plowshares",
+    "credito": "Scryfall · arte de Jesper Ejsing",
+    "citada": "Swords to Plowshares"
+   },
+   {
+    "nome": "Teferi's Protection",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/4/8/483fa1cb-1e35-44f2-a143-98c0f107f5ca.jpg?1783921926",
+    "arte": "https://cards.scryfall.io/art_crop/front/4/8/483fa1cb-1e35-44f2-a143-98c0f107f5ca.jpg?1783921926",
+    "link": "https://scryfall.com/card/2x2/32/teferis-protection",
+    "credito": "Scryfall · arte de Chase Stone",
+    "citada": "Teferi's Protection"
+   },
+   {
+    "nome": "Revitalize",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/a/5/a5ae9732-9332-4f53-8608-52ecea32c5d2.jpg?1783908793",
+    "arte": "https://cards.scryfall.io/art_crop/front/a/5/a5ae9732-9332-4f53-8608-52ecea32c5d2.jpg?1783908793",
+    "link": "https://scryfall.com/card/j25/244/revitalize",
+    "credito": "Scryfall · arte de Mathias Kollros",
+    "citada": "Revitalize"
+   },
+   {
+    "nome": "Tendrils of Agony",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/6/f/6f26faca-f338-4ce5-a218-6a61d40fc50a.jpg?1783939281",
+    "arte": "https://cards.scryfall.io/art_crop/front/6/f/6f26faca-f338-4ce5-a218-6a61d40fc50a.jpg?1783939281",
+    "link": "https://scryfall.com/card/vma/142/tendrils-of-agony",
+    "credito": "Scryfall · arte de Volkan Baǵa",
+    "citada": "Tendrils of Agony"
+   }
+  ],
+  "imagem": {
+   "url": "https://draftsim.com/wp-content/uploads/2022/08/Tendrils-of-Agony-Illustration-by-Rovina-Cai1-1024x529.png",
+   "credito": "Draftsim",
+   "link": "https://draftsim.com/strixhaven-japanese-cards-mtg/"
+  },
+  "titulo_fonte": "Everything You Need to Know About the 63 Japanese Strixhaven and Mystical Archive Cards",
+  "conferida_por": 1,
+  "ia": "gemini"
+ },
+ {
+  "id": "doki-doki-literature-club-plus-chega-ao-catalogo-do-xbox-game-pass-4ee19e9d",
+  "editoria": "mundo",
+  "titulo": "Doki Doki Literature Club Plus chega ao catálogo do Xbox Game Pass",
+  "linha_fina": "Versão aprimorada do simulador de romance com terror psicológico já pode ser jogada no serviço da Microsoft.",
+  "corpo": [
+   "Os assinantes do Xbox Game Pass receberam uma adição de peso voltada para quem aprecia narrativas surpreendentes e suspense psicológico. Doki Doki Literature Club Plus! entrou oficialmente no catálogo do serviço da Microsoft, com disponibilidade para os planos Xbox Game Pass Ultimate, Premium e PC desde o dia 15 de dezembro.",
+   "À primeira vista, o título parece apenas um simulador de romance inspirado em animes tradicionais, no qual o jogador ingressa em um clube escolar de literatura e escreve poemas para se aproximar de quatro garotas: a amiga de infância Sayori, a atrevida Natsuki, a introspectiva Yuri e a presidente do clube, Monika. Contudo, a experiência subverte o formato ao questionar convenções de relacionamentos em jogos virtuais e flertar abertamente com o horror psicológico."
+  ],
+  "tipo": "lancamento",
+  "tags": [
+   "Xbox Game Pass",
+   "Doki Doki Literature Club",
+   "PC",
+   "Terror",
+   "Xbox"
+  ],
+  "publicado_em": "2026-12-20T22:52:26+00:00",
+  "fontes": [
+   {
+    "nome": "Polygon",
+    "link": "https://www.polygon.com/xbox-game-pass-doki-doki-literature-club/"
+   },
+   {
+    "nome": "Polygon.com",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE10VHFkTExWbnVKV29Tbmd4VDJoR2htV01JOHdmcUFNeGljSW4wQktDZnNvYUJteWJKSVRSdnZRRVpxQjBKaWNKRjRiUDYyTDZzUVd4dkRfa2NiM24yY21tZzh1cDNNVktULXhhOWlqa1R6aEk?oc=5"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/assets_2024_08_1724246842_xbox-series-x_1tb-digital-edition_16x9_02_notext-2.jpg",
+   "credito": "Polygon",
+   "link": "https://www.polygon.com/xbox-game-pass-doki-doki-literature-club/"
+  },
+  "titulo_fonte": "Xbox Game Pass Officially Gets the Most Terrifying Dating Sim Ever Made",
+  "conferida_por": 2,
+  "ia": "gemini"
+ },
+ {
+  "id": "persona-4-revival-revela-requisitos-no-pc-e-vai-exigir-maquinas-bem-ma-e7c25019",
+  "editoria": "brasil",
+  "titulo": "Persona 4 Revival revela requisitos no PC e vai exigir máquinas bem mais fortes",
+  "linha_fina": "Atlus divulga configurações mínimas e recomendadas com salto significativo em relação aos títulos anteriores.",
+  "corpo": [
+   "A Atlus divulgou as especificações técnicas necessárias para rodar Persona 4 Revival no PC, e quem acompanhou os lançamentos recentes da série pode precisar rever o hardware. Em comparação direta com Persona 3 Reload, o novo remake pede peças consideravelmente mais potentes para entregar uma boa experiência.",
+   "Para alcançar o patamar recomendado, que mira em 1080p a 60 quadros por segundo no modo de qualidade visual, a desenvolvedora lista um processador Intel Core i7-12700K ou AMD Ryzen 7 7700X, 16 GB de RAM e placas de vídeo GeForce RTX 3070 Ti ou Radeon RX 6750 XT. Já nas configurações mínimas, os jogadores precisarão ao menos de uma CPU Intel Core i7-10700K ou Ryzen 5 3600, acompanhada por uma GeForce GTX 1070 ou Radeon RX 590, além de 16 GB de memória.",
+   "O salto nos requisitos chama a atenção justamente pelo histórico da franquia nos computadores, cujos projetos costumam se destacar mais pelo estilo artístico do que pelo peso gráfico bruto. Independentemente da configuração escolhida, o título vai ocupar 65 GB de espaço em disco na máquina."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "Persona 4 Revival",
+   "Atlus",
+   "PC",
+   "RPG",
+   "Hardware"
+  ],
+  "publicado_em": "2026-12-20T22:52:56+00:00",
+  "fontes": [
+   {
+    "nome": "Adrenaline",
+    "link": "https://www.adrenaline.com.br/games/persona-4-revival-vai-exigir-bem-mais-do-que-seus-antecessores-no-pc/"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/Persona-4-Revival-Requisitos-PC.jpg",
+   "credito": "Adrenaline",
+   "link": "https://www.adrenaline.com.br/games/persona-4-revival-vai-exigir-bem-mais-do-que-seus-antecessores-no-pc/"
+  },
+  "titulo_fonte": "Persona 4 Revival vai exigir bem mais do que seus antecessores no PC",
+  "conferida_por": 1,
+  "ia": "gemini"
+ },
+ {
+  "id": "league-of-legends-tera-24-patches-em-2027-confira-o-cronograma-8f3d3a00",
+  "editoria": "brasil",
+  "titulo": "League of Legends terá 24 patches em 2027; confira o cronograma",
+  "linha_fina": "Ciclo de atualizações vai da versão 27.01 até a 27.24 e envolve atenção ao fuso horário brasileiro.",
+  "corpo": [
+   "A Riot Games já tem o planejamento definido para o ciclo de atualizações do League of Legends em 2027. O MOBA contará com um total de 24 patches ao longo do ano, iniciando os trabalhos na versão 27.01 e encerrando a temporada no patch 27.24.",
+   "Para a comunidade brasileira, o calendário requer atenção aos fusos horários adotados pela desenvolvedora, que podem ditar a virada exata em que os arquivos e mudanças de balanceamento entram em vigor nos servidores locais."
+  ],
+  "tipo": "atualizacao",
+  "tags": [
+   "League of Legends",
+   "Riot Games",
+   "PC",
+   "Atualização"
+  ],
+  "publicado_em": "2026-12-20T22:56:59+00:00",
+  "fontes": [
+   {
+    "nome": "Mais Esports",
+    "link": "https://maisesports.com.br/lol-datas-de-todos-os-patches-do-league-of-legends-em-2027"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://media.maisesports.com.br/patches_lol_2027_a85c513b14.webp",
+   "credito": "Mais Esports",
+   "link": "https://maisesports.com.br/lol-datas-de-todos-os-patches-do-league-of-legends-em-2027"
+  },
+  "titulo_fonte": "LoL: Datas de todos os patches do League of Legends em 2027",
+  "conferida_por": 1,
+  "ia": "gemini"
+ },
+ {
+  "id": "para-a-hooded-horse-concorrencia-em-jogos-de-estrategia-fortalece-todo-fb91cfb6",
+  "editoria": "mundo",
+  "titulo": "Para a Hooded Horse, concorrência em jogos de estratégia fortalece todo o mercado",
+  "linha_fina": "Executivos da publisher explicam por que sucessos de outras empresas atraem novos jogadores para seus próprios títulos.",
+  "corpo": [
+   "Em um segmento focado como o de estratégia, o sucesso de uma concorrente pode ser uma excelente notícia. Em conversa com a Automaton Media na Tokyo Game Show 2026, executivos da distribuidora Hooded Horse — responsável por títulos como Manor Lords, Against the Storm e Corsair Cove — revelaram que não encaram outras publishers do gênero como rivais diretas.",
+   "Segundo o diretor de marketing Abhishek Chaudhry, o crescimento do gênero beneficia a todos indiretamente. O raciocínio é que lançamentos bem-sucedidos de outras companhias atraem novos públicos, que mais tarde acabam procurando mais títulos com essa temática. Para Chaudhry, trata-se do clássico cenário onde a maré alta eleva todos os barcos.",
+   "O diretor de conteúdo James Gardiner reforçou essa visão apontando como os próprios algoritmos de lojas virtuais atuam a favor da cooperação. De acordo com ele, quando um usuário experimenta um 4X concorrente, a probabilidade de o Steam indicar jogos do catálogo da Hooded Horse, como Terra Invicta ou Endless Legend 2, aumenta consideravelmente.",
+   "Além disso, Chaudhry defendeu a política de preços da empresa, que costuma lançar seus games na faixa de US$ 30 a US$ 40. O executivo explicou que produções focadas em estratégia oferecem sistemas densos e centenas de horas de conteúdo, fazendo com que a comunidade enxergue valor pelo que paga e mantenha a confiança na publicadora."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "Hooded Horse",
+   "Steam",
+   "PC",
+   "Estratégia",
+   "Indie"
+  ],
+  "publicado_em": "2026-12-20T23:01:09+00:00",
+  "fontes": [
+   {
+    "nome": "PC Gamer",
+    "link": "https://www.pcgamer.com/games/strategy/hooded-horse-execs-say-any-success-for-a-niche-genre-helps-everyone-we-dont-really-see-other-companies-as-rivals/"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://cdn.mos.cms.futurecdn.net/39RV38Swd4km7KFgto3EUE-1920-80.jpg",
+   "credito": "PC Gamer",
+   "link": "https://www.pcgamer.com/games/strategy/hooded-horse-execs-say-any-success-for-a-niche-genre-helps-everyone-we-dont-really-see-other-companies-as-rivals/"
+  },
+  "titulo_fonte": "Hooded Horse execs say any success for a niche genre helps everyone: 'We don't really see other companies as rivals'",
+  "conferida_por": 1,
+  "ia": "gemini"
+ },
+ {
+  "id": "ex-desenvolvedores-de-metroid-prime-alertam-sobre-excesso-de-mundo-abe-926b985c",
+  "editoria": "brasil",
+  "titulo": "Ex-desenvolvedores de Metroid Prime alertam sobre excesso de mundo aberto da Nintendo",
+  "linha_fina": "Eles temem que a liberdade extrema esteja sacrificando o design clássico de masmorras.",
+  "corpo": [
+   "Em entrevista recente, antigos membros da equipe de Metroid Prime apontaram que a Nintendo tem repetido a fórmula de mundo aberto que popularizou com The Legend of Zelda: Breath of the Wild, aplicando‑a a outras franquias, inclusive a sua própria série Metroid.",
+   "Segundo os desenvolvedores, o foco exagerado na liberdade do jogador pode estar diluindo o minimalismo e a estrutura de masmorras que caracterizavam os títulos clássicos, reduzindo a sensação de descoberta contida que marcou a experiência original de Metroid Prime.",
+   "A crítica não se trata de rejeitar a inovação, mas de chamar a atenção para a necessidade de equilibrar exploração ampla com desafios bem delineados, algo que, segundo eles, ainda falta nas últimas iterações da Nintendo.",
+   "O alerta chega num momento em que a empresa ainda não confirmou planos concretos para novos jogos da série Metroid, deixando a comunidade de fãs atenta às próximas indicações de design."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "Nintendo",
+   "Metroid",
+   "Zelda"
+  ],
+  "publicado_em": "2026-12-20T23:02:37+00:00",
+  "fontes": [
+   {
+    "nome": "Nintendo Blast",
+    "link": "https://www.nintendoblast.com.br/2026/12/ex-desenvolvedores-de-metroid-prime-expressam-preocupacao-com-formula-de-mundo-aberto-da-nintendo.html"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhXKIifiOwwyaU9my-evZAT1aIyNm6NctB2Sogt4mdy7Kmr8dFJ3YRRKFWwl3jpss1LLIh0Dy6HpTHaYgAnNGLR9h0Rls3hFjqqXY1klHcbNMTIbKHlu71pDV3Eph-GU77oiaKezkRcuhr5isCdytaQuAyz56W-FqMtjBVEmHQfhG7_L9BGs7Y1oAJ4hyphenhyphenUP/s1600/ex-desenvolvedores-de-metroid-prime-expressam-preocupacao-com-formula-de-mundo-aberto-da-nintendo.jpg",
+   "credito": "Nintendo Blast",
+   "link": "https://www.nintendoblast.com.br/2026/12/ex-desenvolvedores-de-metroid-prime-expressam-preocupacao-com-formula-de-mundo-aberto-da-nintendo.html"
+  },
+  "titulo_fonte": "Ex-desenvolvedores de Metroid Prime expressam preocupação com fórmula de mundo aberto da Nintendo",
+  "conferida_por": 1,
+  "ia": "groq"
+ },
+ {
+  "id": "team-ninja-explica-como-nioh-3-eleva-a-tensao-com-estilo-ninja-e-campo-7a05b8bc",
+  "editoria": "mundo",
+  "titulo": "Team Ninja explica como Nioh 3 eleva a tensão com estilo Ninja e campo aberto",
+  "linha_fina": "Produtor Kohei Shibata detalha as novidades e a filosofia masocore do novo action RPG",
+  "corpo": [
+   "Um ano após o lançamento de Nioh 3, a Team Ninja já entregou duas DLCs — Hell Rising e Blood Insurrection — que ampliam ainda mais a experiência da série, que comemora quase uma década desde o primeiro título em 2017. O produtor Kohei Shibata, que gerenciou o projeto original, ressalta que, apesar de não prever uma franquia de 10 anos, a equipe manteve o foco em tornar cada iteração mais divertida e desafiadora.",
+   "Entre as novidades de Nioh 3, destaca‑se a adição do estilo de combate Ninja, que pode ser trocado para Samurai a qualquer momento, inclusive durante combos. O jogo também traz ambientes de campo mais amplos, resultado da experiência adquirida com o desenvolvimento de Rise of the Ronin, título open‑world da própria equipe. Shibata menciona a influência de Elden Ring no design de mundo, mas enfatiza que a mecânica masocore — onde “game over” tem significado e impacta a jogabilidade — permanece central.",
+   "A direção de Atsushi Takahashi reforça a intenção de preservar a tensão típica da série, equilibrando o desafio intenso das missões com a exploração mais relaxada dos campos abertos. Segundo Shibata, “o ‘game over’ tem significado” e serve como elemento que aumenta a emoção, consolidando Nioh 3 como uma “evolução triunfante” dentro da filosofia masocore da Team Ninja."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "Nioh",
+   "Team Ninja",
+   "Koei Tecmo",
+   "action RPG",
+   "masocore"
+  ],
+  "publicado_em": "2026-12-20T23:02:46+00:00",
+  "fontes": [
+   {
+    "nome": "GamesRadar",
+    "link": "https://www.gamesradar.com/games/action-rpg/for-nioh-3-team-ninja-set-out-to-heighten-the-tension-of-its-bloody-action-by-ensuring-game-over-has-meaning/"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://cdn.mos.cms.futurecdn.net/2vFL5GU2NYU38k3WL94B85-1920-80.jpg",
+   "credito": "GamesRadar",
+   "link": "https://www.gamesradar.com/games/action-rpg/for-nioh-3-team-ninja-set-out-to-heighten-the-tension-of-its-bloody-action-by-ensuring-game-over-has-meaning/"
+  },
+  "titulo_fonte": "For Nioh 3, Team Ninja set out to \"heighten the tension\" of its bloody action by ensuring \"game over has meaning\"",
+  "conferida_por": 1,
+  "ia": "groq"
+ },
+ {
+  "id": "jackie-chan-adventures-o-titulo-ps2-que-ficou-escondido-na-europa-8bb49c3e",
+  "editoria": "brasil",
+  "titulo": "Jackie Chan Adventures: O título PS2 que ficou escondido na Europa",
+  "linha_fina": "Jogo inspirado na série animada dos anos 2000 chegou ao PS2 só na Europa, apesar de planos frustrados nos EUA.",
+  "corpo": [
+   "Desenvolvido pela Atomic Planet e distribuído pela própria Sony, \"Jackie Chan Adventures\" chegou ao PlayStation 2 exclusivamente ao mercado europeu. O projeto original pretendia alcançar também os Estados Unidos, com a Hip Games como publicadora, porém a falência da empresa impediu esse lançamento, deixando o game restrito à Europa.",
+   "O título oferece uma aventura 3D baseada nas duas primeiras temporadas da série animada, com um sistema de combate simplificado de dois botões que permite combos e a utilização dos doze talismãs para habilidades como velocidade extra, pulo duplo ou projeção astral. Além disso, o jogo inclui vários minigames – de exercícios de Muk Yan Jong compatíveis com o EyeToy a pescaria e leilões – que ampliam o tempo de jogo apesar da campanha principal ser curta.",
+   "Curiosidade: os dubladores dos personagens principais – Jackie, Jade, Tio, Valmont e Shendu – foram os mesmos que trabalharam na versão inglesa do desenho, reforçando a conexão entre a série e o game. A narrativa combina elementos das duas primeiras temporadas, gerando algumas incoerências, como a fusão de Valmont com Shendu, detalhe que o jogo não explica. A câmera, típica do início dos anos 2000, e a impossibilidade de mudar de direção durante os combos são as principais críticas técnicas do título."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "Jackie Chan Adventures",
+   "PlayStation 2",
+   "Atomic Planet",
+   "Sony",
+   "Europa"
+  ],
+  "publicado_em": "2026-12-20T23:02:53+00:00",
+  "fontes": [
+   {
+    "nome": "GameBlast",
+    "link": "https://www.gameblast.com.br/2026/12/bftp-jackie-chan-adventures-ps2.html"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjOrQsBi0KiTro2-odMQgDpUfJIU3mwXZYab52QObB6uHAwHC7rq6e9DKhSCQRH8x_y1Mt6nzFOn1dTRuN4P10OBSsEbX8zyDCL8Xw-B8SzsHJHJte9ucLtzUfeCLN6I4Ufd76q1wULezdiWG9jXNfeBBhKFUiO0EDAvnUsLmrQw5aCVUfKMpjqEiEi9fs/s1600/JackieChanPS2-cover.jpg",
+   "credito": "GameBlast",
+   "link": "https://www.gameblast.com.br/2026/12/bftp-jackie-chan-adventures-ps2.html"
+  },
+  "titulo_fonte": "Jackie Chan Adventures: uma pérola escondida para PlayStation 2, inspirada no desenho dos anos 2000",
+  "conferida_por": 1,
+  "ia": "groq"
+ },
+ {
+  "id": "graveyard-keeper-sai-de-graca-na-epic-games-store-ate-21-12-11c4f446",
+  "editoria": "brasil",
+  "titulo": "Graveyard Keeper sai de graça na Epic Games Store até 21/12",
+  "linha_fina": "Jogo de gerenciamento de cemitérios está disponível para resgate gratuito por tempo limitado.",
+  "corpo": [
+   "A Epic Games Store disponibilizou gratuitamente o título Graveyard Keeper para PC. O jogo pode ser resgatado sem custos até amanhã, 21 de dezembro, quando a loja voltará a oferecer novos títulos gratuitos.",
+   "Desenvolvido pela Lazy Bear Games e distribuído pela tinyBuild, Graveyard Keeper chegou ao mercado em 15 de agosto de 2018. Trata‑se de um simulador de gerenciamento de cemitérios medievais, onde o jogador lida com questões de capitalismo, missões, exploração de masmorras e até uma trama romântica.",
+   "Para garantir o jogo basta acessar a Epic Games Store, localizar Graveyard Keeper na seção de promoções e clicar em “Obter”. O título ficará na biblioteca do usuário permanentemente após o resgate, mas a oferta expira à meia‑noite (horário de Brasília) de 21/12."
+  ],
+  "tipo": "anuncio",
+  "tags": [
+   "Graveyard Keeper",
+   "Epic Games Store",
+   "PC",
+   "Lazy Bear Games",
+   "tinyBuild"
+  ],
+  "publicado_em": "2026-12-20T23:03:43+00:00",
+  "fontes": [
+   {
+    "nome": "Adrenaline",
+    "link": "https://www.adrenaline.com.br/games/pc-games/jogo-de-gerenciamento-de-cemiterios-para-pc-de-graca-hoje-resgate-agora/"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://www.adrenaline.com.br/wp-content/uploads/2026/04/Graveyard-Keeper-Gratuito-Tinybuild-Receitas-DLCs.jpeg",
+   "credito": "Adrenaline",
+   "link": "https://www.adrenaline.com.br/games/pc-games/jogo-de-gerenciamento-de-cemiterios-para-pc-de-graca-hoje-resgate-agora/"
+  },
+  "titulo_fonte": "Jogo de gerenciamento de cemitérios para PC de graça hoje – resgate agora!",
+  "conferida_por": 1,
+  "ia": "groq"
+ },
+ {
+  "id": "diretor-de-the-witcher-4-aponta-pistas-sobre-a-nova-escola-do-lince-no-6de6f7de",
+  "editoria": "mundo",
+  "titulo": "Diretor de The Witcher 4 aponta pistas sobre a nova Escola do Lince no trailer",
+  "linha_fina": "Ciri aparece com um medalhão incomum que pode revelar mais sobre a misteriosa ordem.",
+  "corpo": [
+   "Em visita ao CD Projekt Red em Varsóvia, o diretor Sebastian Kalemba concedeu entrevista ao PC Gamer e revelou que o trailer de The Witcher 4, exibido no Game Awards 2026, contém indícios sutis sobre a recém‑apresentada Escola do Lince. Segundo Kalemba, basta observar o vídeo várias vezes para captar todos os detalhes, que incluem a presença de um medalhão preso à cintura de Ciri já a 16 segundos de início.",
+   "O vídeo mostra, entre 1:06 e 1:25, Ciri segurando um amuleto no mesmo ponto onde antes aparecia na sua roupa, além de uma cena em que ela observa um ritual de adoração. No final do trailer, a câmera foca um medalhão de lince na neve, seguido de um flash que a coloca ao lado de Geralt entregando-lhe o mesmo objeto, sugerindo uma ligação histórica entre a ordem e a família dos bruxos. Kalemba ainda comentou que a referência ao cavalo “Kelpie” – nome presente nos livros – pode ser apenas uma alusão literária.",
+   "Ao ser questionado se Geralt assumiria um papel semelhante ao de Vesemir, Kalemba respondeu apenas “Kind of”, deixando espaço para interpretações sobre a dinâmica entre os personagens. O diretor não revelou mais detalhes, mas garantiu que os fãs descobrirão o significado completo do medalhão e da Escola do Lince ao longo do jogo."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "The Witcher 4",
+   "CD Projekt Red",
+   "trailer",
+   "PC",
+   "Witcher"
+  ],
+  "publicado_em": "2026-12-20T23:04:06+00:00",
+  "fontes": [
+   {
+    "nome": "PC Gamer",
+    "link": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-director-says-there-are-clues-about-the-new-lynx-school-in-its-latest-trailer-youd-have-to-watch-20-times-to-even-notice/"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://cdn.mos.cms.futurecdn.net/tptPhk6DiijKG5ipJThGM8-1920-80.jpg",
+   "credito": "PC Gamer",
+   "link": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-director-says-there-are-clues-about-the-new-lynx-school-in-its-latest-trailer-youd-have-to-watch-20-times-to-even-notice/"
+  },
+  "titulo_fonte": "The Witcher 4's director says there are clues about the new Lynx School in its latest trailer you'd have to watch '20 times' to even notice",
+  "conferida_por": 1,
+  "ia": "groq"
+ },
+ {
   "id": "pain-gaming-revela-elenco-e-comissao-tecnica-para-a-copa-cblol-2027-054d4426",
   "editoria": "brasil",
   "titulo": "paiN Gaming revela elenco e comissão técnica para a Copa CBLOL 2027",
