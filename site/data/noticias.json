@@ -1,5 +1,435 @@
 [
  {
+  "id": "pain-gaming-revela-elenco-e-comissao-tecnica-para-a-copa-cblol-2027-054d4426",
+  "editoria": "brasil",
+  "titulo": "paiN Gaming revela elenco e comissão técnica para a Copa CBLOL 2027",
+  "linha_fina": "Organização confirmou contratações de novos jogadores e treinador durante o Drake Talk.",
+  "corpo": [
+   "A paiN Gaming revelou oficialmente sua nova escalação de League of Legends e comissão técnica para a disputa da Copa CBLOL 2027. O anúncio das novidades foi realizado durante o programa Drake Talk, apresentado por Dynquedo.",
+   "Entre as novidades no time de jogadores, a organização confirmou a chegada de STEPZ, Rabelo e Trymbi para defender a equipe. Já o comando da comissão técnica ficará sob a responsabilidade de Smiley, anunciado como o novo treinador."
+  ],
+  "tipo": "esports",
+  "tags": [
+   "League of Legends",
+   "paiN Gaming",
+   "CBLOL",
+   "eSports"
+  ],
+  "publicado_em": "2026-12-20T15:16:00+00:00",
+  "fontes": [
+   {
+    "nome": "Esporte News Mundo",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONlVEenJPSkxFSGtFeGNNcjV0cEVJcW9mTGV2c2dBWC15NUN6dTlYOWRkTUZPWFItY25ZdllJZGUwdnB5YXY4WlhIcENEOTB5SGNabVZ0QmVMeFZyQWppcUc4NGw1OHVyNEl1Y29WV3NoY1J1TE0zVHNKNUxhcjR4N1ZBWmhNcXhDbjFrNmdTak5PRVp5NEhHLTRxSmp6UWg3Q1pR0gGoAUFVX3lxTE5vYzhadE9ra0dEbzcyclZLMDVpNEhQbGxIZ3RFeVhYb0lxX3NvNElUYjg2NUVhTi1sUXp2cHBOZlZJSWdYTGltMEU1amFKSkkxN25Jd244UXVrLUlsU3dMLXlWcTdsUXdnYmptbHR3dmJFakc1T2w4MWlJSFVzS1dEMWVhbnBBdEpYV0dLcmllZm42S0VVZlJVb091ck9YQV80bUMyYzBkcw?oc=5"
+   },
+   {
+    "nome": "Mais Esports",
+    "link": "https://maisesports.com.br/copa-cblol-2027-pain-anuncia-elenco-e-comissao-tecnica"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://media.maisesports.com.br/trymbi_pain_anuncio_5c6c3372f3.png",
+   "credito": "Mais Esports",
+   "link": "https://maisesports.com.br/copa-cblol-2027-pain-anuncia-elenco-e-comissao-tecnica"
+  },
+  "titulo_fonte": "paiN Gaming anuncia elenco e comissão técnica para a Copa CBLOL 2027",
+  "conferida_por": 2,
+  "ia": "gemini"
+ },
+ {
+  "id": "ira-proibe-venda-e-distribuicao-de-grand-theft-auto-vi-20e9f99f",
+  "editoria": "mundo",
+  "titulo": "Irã proíbe venda e distribuição de Grand Theft Auto VI",
+  "linha_fina": "País alegou a presença de violência, nudez, sexo e drogas para proibir o novo jogo da Rockstar.",
+  "corpo": [
+   "O governo do Irã determinou a proibição da venda e distribuição de Grand Theft Auto VI em todo o território nacional. A decisão restringe a comercialização do novo título da Rockstar Games antes mesmo do seu alcance total no mercado local.",
+   "A justificativa oficial para o banimento envolve a representação explícita de violência, nudez, conteúdo sexual e uso de drogas no jogo. Com a medida, o país proíbe formalmente qualquer tipo de circulação da obra em seu território."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "Grand Theft Auto VI",
+   "GTA 6",
+   "Rockstar Games",
+   "Irã",
+   "Polêmica"
+  ],
+  "publicado_em": "2026-12-20T15:17:04+00:00",
+  "fontes": [
+   {
+    "nome": "Israel Hayom",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBsc1N5VW1qajRhM0hWNzBNTUJMQVJhNzZqRlNaN0tKU2ptWXo3bnAwNnlyWmF4UUhtZU9scXg3Zmc1aEdxUV9lZWRQZ0JyNFpHNkQzb1dGcFJhQm8zeU00QW96MUJmQjBIV0VlZzFOSXlMazNYRFZGdw?oc=5"
+   },
+   {
+    "nome": "BBC",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pNGZvRjZyYjA3T0k4Sk14VE41T2RzNVdhdENmckk5YmJoUF9zWjZ6bHVtakNSZklRV1Q1STRkQVZYbng4RHU4MzJDaHFUX2NRRnZSOFQxODlqREk?oc=5"
+   },
+   {
+    "nome": "The Times of Israel",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxON1BfMnNNRzhvV1lBTTRYc1NVOGNjV0lPQ2IxU21qRmxwQTZWZzF2elVoSjlVMmRWVEZsM0ZVTHFUWFgwSXYtLVo4NE5rRlZfbndIQ3JVZThUTVFtMkY3U1V5TXpFY3pDek90VWZzcEJyWGpwRjJkUmRBYWNNc1ppWEdYSkUzeXJIV2YwUTVhbjUwNWJpdUNxS0d1SmzSAaIBQVVfeXFMTnN1QTJKUVhzcFlDMnhKUTczcEZNTDRwMHZ3anFmc2RxM3lGLUIzclYwUDNCQ2FRNTV5QWxDbWttT1dZN0hlSEZQUEJZY0dwQ0FIVmpaOVdLYnUyQk1XODllMTE3SmpCNzNwN2dWQVhTMl9QSjhpSHh3M3kwRDBOUzVHOWRLT0RxVmF4Q2tuQnQ4akd3YjA4YmdjMGVZVGI5Qlp3?oc=5"
+   },
+   {
+    "nome": "The Jerusalem Post",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1vZ1g0cW5DOEFLVVE0NmI1bmhPZENFZmJTVXN0ZkI5RUJ2Q2lxck03T0stMGVHazNWdnAyX051cmhZTGM3bFJKWU9iRVBpU1oyclVsRDBYWVlmRkZTdF9LT2otaTdVZ2NKMXc?oc=5"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://assets-prd.ignimgs.com/2023/04/10/gta-games-in-order-2-1681167460085.jpg",
+   "credito": "IGN",
+   "link": "https://www.ign.com/articles/gta-games-in-order"
+  },
+  "titulo_fonte": "Iran bans GTA 6 sale and distribution over violence, nudity",
+  "conferida_por": 4,
+  "ia": "gemini"
+ },
+ {
+  "id": "magic-decks-de-commander-de-nauctis-the-sunken-realm-tem-detalhes-vaza-7642cb02",
+  "editoria": "cards",
+  "titulo": "Magic: Decks de Commander de Nauctis: The Sunken Realm têm detalhes vazados",
+  "linha_fina": "Coleção temática aquática contará com quatro baralhos pré-construídos para o formato.",
+  "corpo": [
+   "As informações sobre os decks pré-construídos de Commander da coleção Nauctis: The Sunken Realm vazaram antes da hora. A linha suplementar do novo conjunto de Magic: The Gathering trará quatro opções de baralhos de 100 cartas focados no plano temático submerso: Blood in the Water, Merfolk Regiment, Terrors of the Abyss e Seal the Deal.",
+   "Cada produto padrão acompanha duas cartas de comandante em versão foil tradicional, 10 novas cartas inéditas no Magic, 10 fichas com dupla face, caixa para o baralho, guia de estratégia e carta de referência. O formato também terá edições Premium inteiramente em foil com comandantes sem borda, enquanto os decks base deixam de incluir artes sem borda para as criaturas lendárias principais.",
+   "Embora a ambientação seja aquática, a lista de cartas inclui reimpressões conhecidas da comunidade que não possuem ligação direta com o tema marinho, como Zetalpa, Primal Dawn e Hellkite Tyrant. Cada baralho traz 12 cartas inéditas no total para expandir as opções de jogo no formato Commander."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "Magic: The Gathering",
+   "Commander",
+   "TCG",
+   "Wizards of the Coast"
+  ],
+  "publicado_em": "2026-12-20T15:17:30+00:00",
+  "fontes": [
+   {
+    "nome": "Draftsim",
+    "link": "https://draftsim.com/mtg-nauctis-commander-decks/"
+   }
+  ],
+  "cartas": [
+   {
+    "nome": "Zetalpa, Primal Dawn",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/7/8/78c71a23-8e73-406e-bbd0-4474c17c1d04.jpg?1783907112",
+    "arte": "https://cards.scryfall.io/art_crop/front/7/8/78c71a23-8e73-406e-bbd0-4474c17c1d04.jpg?1783907112",
+    "link": "https://scryfall.com/card/tdc/142/zetalpa-primal-dawn",
+    "credito": "Scryfall · arte de Chris Rallis",
+    "citada": "Zetalpa, Primal Dawn"
+   },
+   {
+    "nome": "Hellkite Tyrant",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/a/7/a7cb4100-1696-4393-8f1f-634018e0b78f.jpg?1783908487",
+    "arte": "https://cards.scryfall.io/art_crop/front/a/7/a7cb4100-1696-4393-8f1f-634018e0b78f.jpg?1783908487",
+    "link": "https://scryfall.com/card/plst/RVR-111/hellkite-tyrant",
+    "credito": "Scryfall · arte de Aleksi Briclot",
+    "citada": "Hellkite Tyrant"
+   }
+  ],
+  "imagem": {
+   "url": "https://draftsim.com/wp-content/uploads/2026/11/Nauctis-Art-Illustration-by-Oliver-Brenard.png",
+   "credito": "Draftsim",
+   "link": "https://draftsim.com/mtg-nauctis-commander-decks/"
+  },
+  "titulo_fonte": "Nauctis: The Sunken Realm Commander Decks: Are They Worth It?",
+  "conferida_por": 1,
+  "ia": "gemini"
+ },
+ {
+  "id": "evo-brasil-2027-tera-jersey-exclusiva-e-numerada-para-celebrar-estreia-d19893a6",
+  "editoria": "brasil",
+  "titulo": "Evo Brasil 2027 terá jersey exclusiva e numerada para celebrar estreia do evento",
+  "linha_fina": "Edição limitada a 2 mil unidades já está à venda online com desconto para quem possui ingressos.",
+  "corpo": [
+   "A organização da Evo anunciou uma novidade especial para os fãs de jogos de luta no país: uma jersey comemorativa para marcar a chegada da primeira edição da Evo Brasil, agendada para acontecer entre 26 e 28 de março de 2027, no Expo Center Norte, em São Paulo. O item foi pensado como uma peça de colecionador, trazendo uma numeração única para cada unidade comercializada.",
+   "A venda da camisa é limitada a apenas 2 mil peças e já pode ser feita online por meio do site EvoBrazil.gg, gerido pela plataforma Pixta. As compras ficam disponíveis até o dia 19 de janeiro de 2027 — ou até o encerramento do estoque. De acordo com a organização, a peça é totalmente exclusiva e não será colocada à venda novamente no futuro, nem mesmo presencialmente nos dias de evento.",
+   "Não é obrigatório ter um ingresso do festival ou estar inscrito nas competições para adquirir a jersey. Contudo, quem já garantiu ou vai adquirir entradas tem desconto: detentores do passe de três dias pagam R$ 160,00, enquanto portadores do ingresso diário pagam R$ 239,90. Para quem não possui entrada para o evento, o valor integral é de R$ 299,99. Os compradores poderão retirar o produto no Expo Center Norte ou optar pelo envio a partir de 26 de março de 2027, com o frete pago pelo comprador."
+  ],
+  "tipo": "evento",
+  "tags": [
+   "Evo Brazil",
+   "eSports",
+   "Jogos de Luta",
+   "São Paulo",
+   "Eventos"
+  ],
+  "publicado_em": "2026-12-20T15:18:14+00:00",
+  "fontes": [
+   {
+    "nome": "Gamers & Games",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZmlablNMUHBCaUNOTnI4c0gwZGwzbG9xd0VtU2ZLUXZWakxYTVE3cElFclp0WVZiazYxamx6YlhCNUVLdnIwVUREQ3JqRE9FazQ1YkM2cms1X2pJd29GU0ctOGdqaFF3Qko4bFo4ZG90ckgxYm1oWXI3Ml9UcW0wXzZSaUlHcVIzTEgyc0RLa0tRVWQzeVRXcjdLN3ktUUFteDBYN0tJN2xhd0Nx0gGyAUFVX3lxTFB6eFQ1TDBxbHhFRzk2M2duaDdJNFFYb0h6ZE1oZ2N1b1FGZ2trN1hnME5yOG5nVWpFWGpyN2VETU13TEozaDRJS29PV2N5SklDT2xPejdOYm1vR1YtYkZXdlU0WWFCZWJad01tZEpOakw1bkFQQ3ZVb2xra0JzMHl1SlVTdy05eXNtSHBLZVJta2hKVDc0cWpNNEFxVGVZenZPUjVFY1dsSWlsQVlUa29zVnc?oc=5"
+   },
+   {
+    "nome": "GameBlast",
+    "link": "https://www.gameblast.com.br/2026/12/evo-brazil-2027-anuncia-jersey-exclusiva-numerada-para-celebrar-estreia-no-pais.html"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjReXxJXCGl3Z_p7NxF8Dfr_pN-ZOrcTa65nWpq8NXjHN9A0BougUenD-fQEw34K4ZaehGBaWdF6SceB4HvFsIZYdTgETfEVnoG7sYSnut3FQGwGx1hnGzUpU233oZskKGsnT-vTFFDzChr_rXiJ1wwHgny-dJ0g9xAzeDNha62M-0WOldTUKF45stIQMZE/s1600/evo-brasil-jersey-capa.png",
+   "credito": "GameBlast",
+   "link": "https://www.gameblast.com.br/2026/12/evo-brazil-2027-anuncia-jersey-exclusiva-numerada-para-celebrar-estreia-no-pais.html"
+  },
+  "titulo_fonte": "Evo Brazil 2027 anuncia jersey comemorativa exclusiva e numerada",
+  "conferida_por": 2,
+  "ia": "gemini"
+ },
+ {
+  "id": "jigokuraku-battle-in-hell-s-paradise-recebe-o-modo-competitivo-celesti-60324d31",
+  "editoria": "brasil",
+  "titulo": "Jigokuraku: Battle in Hell’s Paradise recebe o modo competitivo Celestial Clash",
+  "linha_fina": "Nova modalidade exige montar três equipes e chega neste domingo com ranking sazonal e recompensas.",
+  "corpo": [
+   "O RPG gratuito Jigokuraku: Battle in Hell’s Paradise recebe uma novidade de peso para o seu cenário competitivo neste domingo (20). A partir das 21h (horário de Brasília), os jogadores poderão disputar o Celestial Clash, um novo modo estratégico que exige a montagem de três formações distintas para uma mesma partida.",
+   "No Celestial Clash, os confrontos acontecem em uma sequência de três batalhas consecutivas, com uma equipe entrando em campo de cada vez. Para garantir a vitória no confronto geral, é necessário vencer ao menos duas das três partidas. Elementos como a ordem de entrada dos aliados e as vantagens elementais serão decisivos para o sucesso.",
+   "Para manter as disputas equilibradas, o modo impõe limites ao nível dos personagens e aos bônus de atributos. O progresso nas partidas alimenta um ranking por temporada, no qual enfrentar adversários mais fortes concede mais pontos. Além de subir de patente e alterar o emblema do perfil, os jogadores poderão cumprir missões por tempo limitado a partir das 21h para obter recompensas que incluem Orbs.",
+   "Baseado no mangá de Yuji Kaku e distribuído pela Good Smile Company, o jogo está disponível para PC via Steam e segue expandindo seu acesso nos celulares (iOS e Android), passando de 26 para mais de 70 países e regiões."
+  ],
+  "tipo": "atualizacao",
+  "tags": [
+   "Jigokuraku",
+   "PC",
+   "Mobile",
+   "Good Smile Company",
+   "RPG"
+  ],
+  "publicado_em": "2026-12-20T15:19:45+00:00",
+  "fontes": [
+   {
+    "nome": "Critical Hits",
+    "link": "https://criticalhits.com.br/games/jigokuraku-battle-in-hells-paradise-recebe-modo-celestial-clash-neste-domingo-20/"
+   },
+   {
+    "nome": "GameHall",
+    "link": "https://gamehall.com.br/jigokuraku-battle-hells-paradise-celestial-clash/"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://criticalhits.com.br/wp-content/uploads/2026/12/jigokuraku-battle-in-hells-paradise-recebe-modo-celestial-clash-neste-domingo-20-featured.webp",
+   "credito": "Critical Hits",
+   "link": "https://criticalhits.com.br/games/jigokuraku-battle-in-hells-paradise-recebe-modo-celestial-clash-neste-domingo-20/"
+  },
+  "titulo_fonte": "Jigokuraku: Battle in Hell’s Paradise recebe modo Celestial Clash neste domingo (20)",
+  "conferida_por": 2,
+  "ia": "gemini"
+ },
+ {
+  "id": "queen-s-domain-atinge-500-mil-copias-vendidas-em-menos-de-dois-meses-fbed2b0d",
+  "editoria": "mundo",
+  "titulo": "Queen's Domain atinge 500 mil cópias vendidas em menos de dois meses",
+  "linha_fina": "Desenvolvido por apenas duas pessoas, o RPG de ação retro-fantasia se destaca no PC e consoles.",
+  "corpo": [
+   "O estúdio independente Freshly Baked Games, composto por apenas dois desenvolvedores chamados Eric e Bradley, alcançou a marca de 500 mil cópias vendidas de Queen's Domain. O resultado foi atingido em menos de dois meses após o lançamento do título, com o anúncio oficial feito pelos criadores em uma publicação na plataforma Steam no dia 17 de dezembro.",
+   "Lançado em 30 de outubro para PC, PlayStation 5, Xbox Series X/S e Nintendo Switch 2, o RPG de ação com temática retro-fantasia teve uma trajetória rápida de vendas. O jogo superou 100 mil unidades comercializadas em menos de cinco dias e ultrapassou a marca de 300 mil cópias durante o mês de novembro. A distribuidora Future Friends Games confirmou que o título figurou entre as listas de mais vendidos tanto no Steam quanto no Switch 2.",
+   "Inspirado na série King's Field, da FromSoftware, Queen's Domain coloca os jogadores em uma jornada na misteriosa Isle of Neasied para encontrar o pai do protagonista. A jogabilidade foca em combates brutais e exploração voltada para a movimentação em um ambiente repleto de segredos. Este é o segundo projeto da dupla, que lançou anteriormente o jogo de exploração The New Flesh no meio de 2025."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "Queen's Domain",
+   "Freshly Baked Games",
+   "Indie",
+   "PC",
+   "Switch 2"
+  ],
+  "publicado_em": "2026-12-20T15:21:23+00:00",
+  "fontes": [
+   {
+    "nome": "Eurogamer",
+    "link": "https://www.eurogamer.net/queens-domain-500000-copies-sold"
+   },
+   {
+    "nome": "virus.hr",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5CcFRRcUQ4RGp6NnlZMVBPa3dHS0hOMFU1UE9rNlhuWkZaTzFxRVh4d2hDM0xOaktUQWhRVnRWcmNYc1NLS2dPOHhRenNTaDNPaUFPb0RtVXZDSjQ3b2otSExYck15d0hMa1pBTTh3?oc=5"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://assetsio.gnwcdn.com/queens-domain-header.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "credito": "Eurogamer",
+   "link": "https://www.eurogamer.net/queens-domain-500000-copies-sold"
+  },
+  "titulo_fonte": "Two-person indie hit Queen's Domain sells 500,000 copies in less than two months",
+  "conferida_por": 2,
+  "ia": "gemini"
+ },
+ {
+  "id": "peter-molyneux-elogia-gta-6-e-diz-que-o-jogo-surge-apenas-uma-vez-por-5082a90f",
+  "editoria": "brasil",
+  "titulo": "Peter Molyneux elogia GTA 6 e diz que o jogo surge apenas 'uma vez por geração'",
+  "linha_fina": "Criador de Fable destacou a harmonia dos sistemas e a construção do mundo aberto no novo título da Rockstar.",
+  "corpo": [
+   "Peter Molyneux, conhecido criador da franquia Fable, usou a rede social X para expressar sua admiração por GTA 6. Em publicação feita em 16 de dezembro, o veterano da indústria afirmou que o próximo lançamento da Rockstar Games impressiona pela capacidade de fazer múltiplos sistemas funcionarem em perfeita harmonia dentro de um mundo aberto detalhado.",
+   "Molyneux destacou que o título tem qualidade para se tornar uma experiência rara, daquelas que surgem apenas uma vez por geração. Ele também mencionou ter vivenciado vários momentos no jogo que o fizeram parar para refletir sobre como a equipe de desenvolvimento conseguiu alcançar tal nível de execução técnica.",
+   "A observação de Molyneux reforça declarações anteriores vindas da própria Rockstar North. Em setembro, o codiretor Rob Nelson já havia apontado a integração dessas mecânicas de simulação como o ponto mais alto do projeto, ressaltando que o funcionamento conjunto dos sistemas é capaz de fazer o jogador esquecer que está diante de um videogame."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "GTA 6",
+   "Rockstar Games",
+   "Peter Molyneux",
+   "Fable",
+   "Games"
+  ],
+  "publicado_em": "2026-12-20T15:23:49+00:00",
+  "fontes": [
+   {
+    "nome": "Critical Hits",
+    "link": "https://criticalhits.com.br/games/peter-molyneux-diz-que-gta-6-surge-uma-vez-por-geracao/"
+   },
+   {
+    "nome": "GameVicio",
+    "link": "https://www.gamevicio.com/noticias/2026/12/peter-molyneux-elogio-gta-vi/"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://criticalhits.com.br/wp-content/uploads/2026/12/peter-molyneux-diz-que-gta-6-surge-uma-vez-por-geracao-featured.jpg",
+   "credito": "Critical Hits",
+   "link": "https://criticalhits.com.br/games/peter-molyneux-diz-que-gta-6-surge-uma-vez-por-geracao/"
+  },
+  "titulo_fonte": "Peter Molyneux diz que GTA 6 surge uma vez por geração",
+  "conferida_por": 2,
+  "ia": "gemini"
+ },
+ {
+  "id": "devs-de-control-resonant-comentam-interpretacoes-dos-fas-sobre-a-ident-52eab6d4",
+  "editoria": "mundo",
+  "titulo": "Devs de Control Resonant comentam interpretações dos fãs sobre a identidade de Dylan",
+  "linha_fina": "Diretor criativo e ator do personagem destacam a busca por identidade e a liberdade para cada jogador se identificar.",
+  "corpo": [
+   "Lançado em setembro, Control Resonant segue gerando discussões profundas entre os jogadores sobre os dilemas de seus personagens. Um dos focos recentes da comunidade foi a trajetória de Dylan Faden, com parte dos fãs estabelecendo paralelos entre a busca do personagem por sua identidade, a relação com sua irmã Jesse e a experiência de pessoas transgênero ou sobreviventes de traumas.",
+   "Durante o The Game Awards 2026, o diretor criativo Mikael Kasurinen e o ator Sean Durrie, que interpreta Dylan, comentaram sobre o impacto dessas teorias. Durrie revelou ter recebido feedbacks positivos de diversas comunidades, incluindo pessoas trans e indivíduos com estresse pós-traumático, afirmando que muitos se sentiram representados na forma sensível como o jogo aborda o tema.",
+   "Kasurinen explicou que a busca por autoaceitação e por entender a si mesmo é um dos pilares centrais da narrativa da Remedy. Segundo o diretor, o objetivo da equipe sempre foi levantar questões universais sobre a existência humana e o amadurecimento, deixando espaço aberto para que o público conecte suas próprias vivências à história do jogo sem a necessidade de respostas definitivas."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "Control Resonant",
+   "Remedy Entertainment",
+   "Games",
+   "Entrevista"
+  ],
+  "publicado_em": "2026-12-20T15:26:27+00:00",
+  "fontes": [
+   {
+    "nome": "Polygon",
+    "link": "https://www.polygon.com/control-resonant-dylan-trans-theories/"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/control-resonant-dylan-and-jesse-cutscene.jpeg",
+   "credito": "Polygon",
+   "link": "https://www.polygon.com/control-resonant-dylan-trans-theories/"
+  },
+  "titulo_fonte": "Control Resonant’s Creators on Why Trans Fans See Themselves in Dylan",
+  "conferida_por": 1,
+  "ia": "gemini"
+ },
+ {
+  "id": "vasco-encerra-o-primeiro-dia-da-final-da-liga-ascensao-de-free-fire-na-9e6fb4e1",
+  "editoria": "brasil",
+  "titulo": "Vasco encerra o primeiro dia da final da Liga Ascensão de Free Fire na 12ª posição",
+  "linha_fina": "Equipe de eSports do clube carioca disputou as primeiras quedas na decisão do torneio.",
+  "corpo": [
+   "A equipe de eSports do Vasco encerrou o primeiro dia de disputas da final da Liga Ascensão de Free Fire (LAFF) ocupando a 12ª colocação na tabela geral. O desempenho marca a estreia do clube na fase decisiva da competição.",
+   "Apesar do início mais tímido na decisão, a equipe segue na disputa do torneio focado no cenário de Free Fire. Os resultados das próximas quedas definirão a posição final do Cruzmaltino na tabela do campeonato."
+  ],
+  "tipo": "esports",
+  "tags": [
+   "Free Fire",
+   "Vasco",
+   "eSports",
+   "LAFF",
+   "Brasil"
+  ],
+  "publicado_em": "2026-12-20T15:27:34+00:00",
+  "fontes": [
+   {
+    "nome": "SuperVasco",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNY293VnFHOFpZOW11T1pReF91SVNiY3Q3SDJiXzhqZUZNc0ZTQXMzb05ocWtELXlBNzZ4RDdWTEFCYTVIeGo1cjRTT3I1a0ZONDNUeFVJdUh3c1dUY1pxeXl1Tkl5cDR0TzItN0ZkeUxwQ09UQ1habEQzWjNmaWpHZlFSZEIwOWJvRlliaTM3b2hrSFZfQjlhdWFOMmNybmp6LUpjZ1ZR0gGoAUFVX3lxTE8yRTRqUllWa1RrX3h3enZqNWlFYlZVSmJ3b2JtaTZoUUwzN3J6dXNTbmJLZVZfV3N2VF95U3BDNUhDcFFWSjlPazJ0Smh3emk0b1FuNDdxZVJYWERNR0NWdWd3Z1JWOHNPWVBaRkVKSzRwckxPTnJ6NlhZRjZhbnY0aUFxb2pYNUZDdUVjS3pGcVNPRzBBX0J4bENaTGNvV1luNDRCcFA1Tw?oc=5"
+   },
+   {
+    "nome": "NETVASCO",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOHM1VHJUSEZzRHdIbFphenpDS2R0bTFXTEdHaE82VUJnM016S0FRcnBNaVE0bi1WVzlwenF3ZXVxQm4yazN5QlEwMW8wY01RN2gxaENVX3Q0LXp1VnRsaE9xNEl4bWFYNmFVOGtOeWR3OUV5ME9Ia0szbloxSHVCWGJpVnpCdUxKZXM0UWVLMDkzTGNCWUhwQ0VSZnRla1lEU0NwZnFtUkdGeG5FWnhzcG1FcE5zUDZzRVFvdA?oc=5"
+   }
+  ],
+  "cartas": [],
+  "imagem": null,
+  "titulo_fonte": "eSports: Vasco termina o 1° dia na LAFF na 12ª posição",
+  "conferida_por": 2,
+  "ia": "gemini"
+ },
+ {
+  "id": "aram-mayhem-foi-o-modo-mais-jogado-do-league-of-legends-no-ano-apontam-ae38cc3a",
+  "editoria": "mundo",
+  "titulo": "ARAM Mayhem foi o modo mais jogado do League of Legends no ano, apontam dados",
+  "linha_fina": "Estatísticas mostram a preferência massacrante dos jogadores pelo modo caótico em relação ao ARAM tradicional e ao Summoner's Rift.",
+  "corpo": [
+   "O League of Legends teve estatísticas impressionantes compiladas pela plataforma YearIn.LoL, revelando a grande preferência da comunidade por modos mais dinâmicos. O destaque absoluto foi o ARAM Mayhem, que registrou incríveis 496.576.047 de partidas jogadas globalmente ao longo do ano.",
+   "A diferença para os outros modos é gigantesca. Para fins de comparação, o Summoner's Rift teve 84.326.988 partidas disputadas no mesmo período, enquanto o ARAM tradicional não passou de 48.546.913 jogos — menos de 10% do volume alcançado pela versão Mayhem. O modo mostrou grande força em regiões como Japão, Coreia e América do Norte. Já na Europa Ocidental, o cenário foi mais equilibrado, com as partidas Ranqueadas Solo/Duo superando o ARAM Mayhem por uma margem apertada (71,2 milhões contra 68,6 milhões).",
+   "Além da preferência por modos de jogo, o levantamento indicou que os jogadores acumularam o equivalente a 484.378,9 anos jogados na soma total de tempo. Entre os campeões, Caitlyn figurou como a campeã mais jogada do ano, enquanto Rek'Sai ficou na última posição. As interações também bateram números astronômicos: foram registrados mais de 138 bilhões de pings, liderados pelas sinalizações de \"A caminho\", \"Alvo\" e o famoso sinal de interrogação de \"Inimigo desaparecido\"."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "League of Legends",
+   "Riot Games",
+   "PC",
+   "MOBA"
+  ],
+  "publicado_em": "2026-12-20T15:28:02+00:00",
+  "fontes": [
+   {
+    "nome": "PC Gamer",
+    "link": "https://www.pcgamer.com/games/moba/dang-league-of-legends-players-sure-do-love-aram-mayehm/"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://cdn.mos.cms.futurecdn.net/ygEMii2HYzPDsGsg4s4tG6-1920-80.jpg",
+   "credito": "PC Gamer",
+   "link": "https://www.pcgamer.com/games/moba/dang-league-of-legends-players-sure-do-love-aram-mayehm/"
+  },
+  "titulo_fonte": "Dang, League of Legends players sure do love ARAM Mayehm",
+  "conferida_por": 1,
+  "ia": "gemini"
+ },
+ {
+  "id": "firestorm-criadores-de-renegade-x-lancam-novo-jogo-gratuito-de-command-be3d674d",
+  "editoria": "mundo",
+  "titulo": "Firestorm: criadores de Renegade X lançam novo jogo gratuito de Command & Conquer",
+  "linha_fina": "Projeto feito por fãs mistura tiro em primeira pessoa e estratégia em batalhas para até 48 jogadores.",
+  "corpo": [
+   "A equipe da Totem Arts, conhecida pelo longo desenvolvimento de Command & Conquer: Renegade X, lançou nesta sexta-feira um novo projeto gratuito: Firestorm. Inspirado no clássico Tiberian Sun, lançado nos anos 2000, o título combina elementos de tiro em primeira pessoa com estratégia em tempo real em confrontos que suportam até 48 participantes.",
+   "A proposta coloca as facções GDI e NOD frente a frente em combates de armas combinadas. Além do tiroteio convencional, os jogadores precisam cooperar para coletar tiberium, construir instalações e gerenciar recursos, mantendo a dinâmica clássica da franquia sob a perspectiva em primeira pessoa. O arsenal inclui veículos como motos e buggies até mechs quadrúpedes gigantes, combates aéreos e superarmas, a exemplo do canhão de íons orbital.",
+   "De acordo com a Totem Arts, Firestorm não é apenas uma recriação direta como seu projeto anterior, trazendo mecânicas de tiro mais modernas, classes personalizáveis, sistema de níveis, renascimento por cápsulas orbitais e mudanças na economia. Como utiliza elementos da propriedade intelectual da franquia e não conta com o aval da Electronic Arts, o jogo é totalmente gratuito e não pode ser disponibilizado no Steam, exigindo o download de um inicializador próprio no site oficial dos desenvolvedores."
+  ],
+  "tipo": "lancamento",
+  "tags": [
+   "Firestorm",
+   "Command & Conquer",
+   "Totem Arts",
+   "PC",
+   "Gratuito"
+  ],
+  "publicado_em": "2026-12-20T15:29:17+00:00",
+  "fontes": [
+   {
+    "nome": "PC Gamer",
+    "link": "https://www.pcgamer.com/games/fps/the-creators-of-command-and-conquer-renegade-x-just-released-a-free-follow-up-inspired-by-tiberian-sun-and-it-looks-spectacularly-ambitious/"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://cdn.mos.cms.futurecdn.net/UDvzxaYfosU5XZWqWJs2cR-1920-80.png",
+   "credito": "PC Gamer",
+   "link": "https://www.pcgamer.com/games/fps/the-creators-of-command-and-conquer-renegade-x-just-released-a-free-follow-up-inspired-by-tiberian-sun-and-it-looks-spectacularly-ambitious/"
+  },
+  "titulo_fonte": "The creators of Command & Conquer: Renegade X just released a free follow up inspired by Tiberian Sun, and it looks spectacularly ambitious",
+  "conferida_por": 1,
+  "ia": "gemini"
+ },
+ {
   "id": "geforce-now-recebera-suporte-a-hdr10-gaming-e-adaptive-em-2027-3094d702",
   "editoria": "brasil",
   "titulo": "GeForce NOW receberá suporte a HDR10+ Gaming e Adaptive em 2027",
