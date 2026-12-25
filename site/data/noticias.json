@@ -1,5 +1,415 @@
 [
  {
+  "id": "jbc-anuncia-relancamento-do-manga-yu-gi-oh-em-22-volumes-para-2027-e73dea02",
+  "editoria": "cards",
+  "titulo": "JBC anuncia relançamento do mangá Yu‑Gi‑Oh! em 22 volumes para 2027",
+  "linha_fina": "A editora JBC publicará a série completa em português a partir de 2027.",
+  "corpo": [
+   "A Editora JBC confirmou que vai relançar o mangá de Yu‑Gi‑Oh! no Brasil, com edição revisada em 22 volumes, prevista para 2027.",
+   "A nova coleção traz um formato atualizado – detalhes ainda não divulgados – e será publicada em português pela JBC, que já tem histórico de lançar obras de anime no país.",
+   "O anúncio foi divulgado simultaneamente em veículos como ANMTV, Papelaria Iguapel, Diário da Mídia, Critical Hits e O Vício, reforçando o compromisso da editora com o público brasileiro.",
+   "A iniciativa chega em um momento de crescente interesse pela franquia no Brasil, tanto no anime quanto no jogo de cartas, mas a JBC ainda não revelou datas de lançamento específicas nem preços."
+  ],
+  "tipo": "anuncio",
+  "tags": [
+   "Yu-Gi-Oh!",
+   "JBC",
+   "mangá",
+   "brasil",
+   "anime"
+  ],
+  "publicado_em": "2026-12-25T16:36:00+00:00",
+  "fontes": [
+   {
+    "nome": "ANMTV – Anime, Mangá e TV",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPY2VZSkJYaHVnVUUxUGRQUjJuQmdvMnR4ZFJ4dGlSYUp1TjZTS3dsdlNiLWs3a2dBa2szUWN6enRIUTFmR2tCU3I5UnozWG1EV3Q0c3BsUFpRY09BampvY2ZkRTZSMnhWazJmTXZrV0RmQXlQS2xWc25iUTlmRzVGNUpqSnBoV1JVYW9BVnNNSE9IdXhSMmdpdmx2WEJGZw?oc=5"
+   },
+   {
+    "nome": "Papelaria Iguapel",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNlpVeGt6YzFoYngzX3dybm8ya2FNUDNKa1FnNFRRRWp1SXpqMGNCTVZEZ3dyV1AyLVU0SlB6RXdVZm5xYWd0dFR1V0VWa05kcDdrYmNDTXVORkJPbzBVUlVjMUtnRHRCeHNZVFprTUhBNUFwUXh1ZGw3UE5PTHMwVllJcVRvWlZx?oc=5"
+   },
+   {
+    "nome": "diariodamidia.com.br",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTVJlSzZLZEVERWJJOVBZZFJPeE5jekZ4R1ZkWndaeWpDSHVEcTNTTnY1N054SXJ5T1liQkNvU3FnSmV0QnZQVnZNS0R6OEd4cEhLOW9IdUJrbEVyOVRaaEw4dXJwNDN5cU1TeE5BRWo2azJnZGllVFVIUkdOOXZUMTFhRDZqRXpYUnlzTHJ4ZDFsUGtVSjhKMQ?oc=5"
+   },
+   {
+    "nome": "Critical Hits",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT1p6NFlmUUViY19MOFRSV2tXNlRKdjM1amZGX2thclNFd24zNGpaZWRMNWNKaUdLX2Zlc0lCcnpMSmJsWHhqNmVIc2UtbHNPS1J6bXFOV09ISS1BTkF3TEVkYTg4UXBnU0NqeVYyVXcwdzJPZy1ZcGQ2TlVzemJIbS1rS21BeEU1aTMxQ01LSjJQVUw5LWNWeEhaZEc?oc=5"
+   },
+   {
+    "nome": "O Vício",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUHFITXpoMDJJdnp6SkxrY2lOV3lUTVRKa3hGTmVOWlhReTM2dXhkWEpNOXZUZGo1NFI0cHBvTl9WNDlKbE1oUnpaWm5HMWp3TlY4dEktcWx6TldNMFBWcDh1d0x5RWk5T1NKaW5GN1BtOHpWc25YQy1RUFZGVXcxU0lEWWxWVWRxZnA1Rkk0T0llRE1XYzhOaNIBngFBVV95cUxOMVlNS2lUYjJYbDBDRURiMHNhVmsyOVVud1RWMlhZN3BSZWxwaXRmSE9IUTlrZ29tcEIyOXBhc1ZjVWtHZXJIZk53Y3p2TGJidzVwbHBZTVRRLXgxX3M2S3VaZ0RmQmthVzRsc0xtSjNwNmdFYlNPam5nSXMteEUzWlBRNmRwNFJ6ZWpoNVRJQ0dYMzh0QXBNZkt0eFVDUQ?oc=5"
+   },
+   {
+    "nome": "Biblioteca Brasileira de Mangás",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Qa1QxLUdDZmJYQXF0Y0d5WTYyaWdqRzl2Y2piZVZpZURaSnF4RHFCelI1MkxnQnR6amw3VDZqOGVHWEpYS0luNVRDbm96TW1HOWd3OGxlalRrOFE5X0pPVlNkVnVUZVll0gFuQVVfeXFMTXJZaE83MHd1eUhmSlRxMU1yb0U2anFkUy0xTzVHVEZkTVpZMjNnbXdOR2ozdWw5UEZYbjJrNm1BblhHbnNVcXliM2VsSlVSQUNydEI3aWd0Z05mbkF0MFZtQTVJM2M3V2hRNEJlRHc?oc=5"
+   }
+  ],
+  "cartas": [],
+  "imagem": null,
+  "titulo_fonte": "Yu-Gi-Oh!: Editora JBC anuncia republicação do mangá no Brasil em nova edição",
+  "conferida_por": 6,
+  "ia": "groq"
+ },
+ {
+  "id": "lyric-video-de-snowflakes-revival-chega-junto-ao-anuncio-de-persona-4-63864cba",
+  "editoria": "brasil",
+  "titulo": "Lyric video de \"Snowflakes -Revival-\" chega junto ao anúncio de Persona 4 Revival",
+  "linha_fina": "ATLUS divulga novo arranjo da música de Persona 4 Revival e confirma datas de lançamento.",
+  "corpo": [
+   "A Atlus acabou de publicar um lyric video da faixa \"Snowflakes -Revival-\", versão revisitada da música que acompanhava os passeios de inverno em Persona 4 Golden. A nova gravação traz arranjos diferentes e a voz de Shiori Sasaki, trazendo um frescor ao clássico.",
+   "O vídeo já está disponível nas principais plataformas de streaming, permitindo que fãs curtam a letra sincronizada com a animação. A Atlus também aproveitou o anúncio para reforçar o calendário de lançamento de Persona 4 Revival: o título chega ao PC, PlayStation 5 e Xbox Series X|S em 18 de fevereiro de 2027, com a versão para o Switch 2 prevista para 20 de maio do mesmo ano.",
+   "Com a divulgação do lyric video, a expectativa em torno do remake aumenta, já que a trilha sonora sempre foi um ponto alto da série. A Atlus ainda não revelou detalhes de preço ou conteúdo adicional, mas a data de lançamento já está confirmada nos canais oficiais."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "Persona",
+   "Atlus",
+   "PC",
+   "PlayStation5",
+   "XboxSeries"
+  ],
+  "publicado_em": "2026-12-25T16:38:14+00:00",
+  "fontes": [
+   {
+    "nome": "GameBlast",
+    "link": "https://www.gameblast.com.br/2026/12/persona-4-revival-recebe-lyric-video-para-a-faixa-snowflakes-revival.html"
+   },
+   {
+    "nome": "Nintendo Blast",
+    "link": "https://www.nintendoblast.com.br/2026/12/persona-4-revival-recebe-lyric-video-para-a-musica-snowflakes-revival.html"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhMAnhyuu5noRrnLZeuKJgt6iXhlpW1iKPblXh89G_nwyIP6Qlf_G8vII1WJ_EHxtAwMjixuqoAVWcl-AA8Sa4r2iJEV_Q-waD4e9IJeVz_KYf7VzT_Aj0l9rFiP2XckBia5Pbk1S6107PBGS5qK82Awy7Zsx3nwdzM7rgcmZ4IJV4A-Dah32q9Q8BY_UmC/s1600/persona-4-revival-snowflakes.jpg",
+   "credito": "GameBlast",
+   "link": "https://www.gameblast.com.br/2026/12/persona-4-revival-recebe-lyric-video-para-a-faixa-snowflakes-revival.html"
+  },
+  "titulo_fonte": "Persona 4 Revival recebe lyric video para a faixa Snowflakes -Revival-",
+  "conferida_por": 2,
+  "ia": "groq"
+ },
+ {
+  "id": "epic-games-oferece-deathloop-gratis-como-presente-de-natal-97e07989",
+  "editoria": "brasil",
+  "titulo": "Epic Games oferece Deathloop grátis como presente de Natal",
+  "linha_fina": "O clássico de Arkane chega sem custo na Epic Games Store durante o feriado",
+  "corpo": [
+   "A Epic Games anunciou que o título DEATHLOOP, da Arkane Studios, será disponibilizado gratuitamente na Epic Games Store como parte da celebração de Natal. A oferta foi confirmada por duas fontes de imprensa brasileiras, a Hardware.com.br e a MeUGamer, ambas publicando a notícia em 25 de dezembro de 2026.",
+   "A ação permite que jogadores baixem e joguem DEATHLOOP sem custo algum, aproveitando a temática natalina da empresa. Não foram divulgados detalhes adicionais sobre a duração da promoção ou requisitos específicos de plataforma, apenas que a oferta está vinculada ao período de festas."
+  ],
+  "tipo": "anuncio",
+  "tags": [
+   "deathloop",
+   "epic games",
+   "pc",
+   "store"
+  ],
+  "publicado_em": "2026-12-25T16:46:26+00:00",
+  "fontes": [
+   {
+    "nome": "Hardware.com.br",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWG1QN1phcTVuem5jRWhRMzBmY0VQdkgtMElmdWtueE5saVItMnE1VUlfSU1HRXJxRWhqZzRYZnN6SnRNNWFVOUhpd0YwcUtybWM5dnJ4clBEd3lJMHJ2WjJ6aDFNLXNoa19YS2xPaTBtODcxWUVhYXFQVmRZaDhSNnEtR1pkdEJyWDBaWTlNOHhWMmVrNXc?oc=5"
+   },
+   {
+    "nome": "MeUGamer",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9xc1FvN3lqNGdPSUVTZkZKZGQ4cDRSYkxremFhcndTSHVJUG1SSG8yM25wZDlwT0JJMDZkdWtITmVzakFRTDdkcGVwdjFHdzNablQySkZ1Y2pHT21OdnV5NnhFQU92bkN4dHVqY0p6LWJ2Q1NW?oc=5"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://criticalhits.com.br/wp-content/uploads/2026/12/epic-libera-deathloop-para-pc-de-graca-ate-26-de-dezembro-featured.webp",
+   "credito": "Critical Hits",
+   "link": "https://criticalhits.com.br/games/epic-libera-deathloop-para-pc-de-graca-ate-26-de-dezembro/"
+  },
+  "titulo_fonte": "Epic Games oferece DEATHLOOP de graça como jogo de Natal",
+  "conferida_por": 2,
+  "ia": "groq"
+ },
+ {
+  "id": "backrooms-savior-ganha-janela-de-lancamento-para-marco-de-2027-44930a28",
+  "editoria": "mundo",
+  "titulo": "Backrooms: Savior ganha janela de lançamento para março de 2027",
+  "linha_fina": "Novo jogo baseado na popular lenda urbana da internet está previsto para chegar no início de 2027.",
+  "corpo": [
+   "O jogo Backrooms: Savior teve sua janela de lançamento confirmada para março de 2027. O título expande o universo da famosa lenda urbana da internet sobre labirintos infinitos e ambientes liminares.",
+   "Mais detalhes sobre as plataformas suportadas ou mecânicas específicas do projeto devem ser divulgados conforme a data de lançamento se aproximar."
+  ],
+  "tipo": "anuncio",
+  "tags": [
+   "Backrooms: Savior",
+   "PC",
+   "Games"
+  ],
+  "publicado_em": "2026-12-25T17:02:54+00:00",
+  "fontes": [
+   {
+    "nome": "IMDb",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE04aVViWWNkcUxqaU1NOEFnQ0JCQVZ2Y3pQY1dFZDE2Mk5DT3FhSV9ONjBwbTVObTBMVGYyRDctRXpocjh6NFJrOXF0NGh0V1A3MlBmZGpWeE4xLWxzazN6bQ?oc=5"
+   },
+   {
+    "nome": "ScreenRant",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1SLTc0d0N1eVk3bS1uQWV1WFVNTnF5R29qZTBjN21sX01wSGN1d3pMOS12UEFITERwWVk0RjM4UXJfWjYzeWI5VWEtSE10TFRucFRhQUdmTEZNWWxFUncwYTlIOUdyOHFLVXltdWM4RWJKeTJRdDVINg?oc=5"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4667450/24a09fc546f3785f92b6df50c74ca1c896d0a99a/ss_24a09fc546f3785f92b6df50c74ca1c896d0a99a.1920x1080.jpg",
+   "credito": "Divulgação via Steam",
+   "link": "https://store.steampowered.com/app/4667450/",
+   "jogo": "Backrooms: Savior"
+  },
+  "titulo_fonte": "Backrooms: Savior Game Releases March 2027",
+  "conferida_por": 2,
+  "ia": "gemini"
+ },
+ {
+  "id": "gmktec-revela-novos-mini-pcs-com-cpus-amd-de-nova-geracao-e-ate-192-gb-5b3bc701",
+  "editoria": "brasil",
+  "titulo": "GMKtec revela novos mini PCs com CPUs AMD de nova geração e até 192 GB de RAM",
+  "linha_fina": "Fabricante trará o NEO-X6 em março de 2027 e novos modelos da linha EVO ao mercado.",
+  "corpo": [
+   "A GMKtec atualizou seu site oficial para a CES 2027 trazendo detalhes da sua nova linha de mini PCs. O grande destaque é o modelo NEO-X6, voltado para jogos de próxima geração e com lançamento programado para março de 2027. A fabricante ainda não confirmou se a novidade virá com placa de vídeo dedicada ou integrada, nem qual será a arquitetura exata do processador, o que abre margem para o uso dos chips Ryzen baseados na arquitetura Zen 6 da AMD.",
+   "Para comparar, o modelo atual da marca no mercado, o NEO-X1 Pro, conta com processador Ryzen 9 9955HX3D e placa de vídeo GeForce RTX 5070 por R$ 6.999,00. Já a linha de entrada também receberá reforços com o NEO-X3, que vem equipado com o processador Ryzen AI Max+ 388 de 8 núcleos Zen 5 e chip gráfico integrado Radeon 8060S com 40 unidades de computação.",
+   "Além dos modelos menores, a GMKtec confirmou o lançamento das máquinas EVO-X2 Plus e EVO-X3 Plus com 128 GB de memória RAM, além do robusto EVO-X5, que suportará até 192 GB de RAM. A empresa não divulgou as datas e preços do NEO-X3 nem das variações da linha EVO, que se posicionam ao lado de lançamentos topo de linha como o EVO-X5 Pro, atualmente cotado a R$ 99.470,84."
+  ],
+  "tipo": "anuncio",
+  "tags": [
+   "GMKtec",
+   "AMD",
+   "Hardware",
+   "Mini PC",
+   "PC"
+  ],
+  "publicado_em": "2026-12-25T17:03:41+00:00",
+  "fontes": [
+   {
+    "nome": "Adrenaline",
+    "link": "https://www.adrenaline.com.br/hardware/gmktec-prepara-mini-pcs-com-amd-ryzen-de-nova-geracao-e-ate-192-gb-de-ram/"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/60-gmktec-novos-mini-pcs.jpg",
+   "credito": "Adrenaline",
+   "link": "https://www.adrenaline.com.br/hardware/gmktec-prepara-mini-pcs-com-amd-ryzen-de-nova-geracao-e-ate-192-gb-de-ram/"
+  },
+  "titulo_fonte": "GMKtec prepara mini PCs com AMD Ryzen de nova geração e até 192 GB de RAM",
+  "conferida_por": 1,
+  "ia": "gemini"
+ },
+ {
+  "id": "the-witcher-3-vence-melhor-jogo-em-evolucao-no-tga-2026-e-cd-projekt-r-1f761625",
+  "editoria": "mundo",
+  "titulo": "The Witcher 3 vence Melhor Jogo em Evolução no TGA 2026 e CD Projekt Red explica visão",
+  "linha_fina": "Desenvolvedores comentam sobre a natureza contínua de seus RPGs após superarem títulos como Fortnite no The Game Awards.",
+  "corpo": [
+   "No The Game Awards 2026, o clássico The Witcher 3: Wild Hunt levou o troféu de Melhor Jogo em Evolução (Best Ongoing Game), desbancando concorrentes estruturados totalmente em modelo de serviço como Fortnite, Final Fantasy XIV, Arc Raiders e No Man's Sky. A vitória chamou a atenção por se tratar de um RPG focado em experiência um jogador lançado originalmente em 2015.",
+   "A conquista ocorre após o lançamento de The Witcher 3: Wild Hunt — Remastered, versão que chegou em setembro deste ano para PlayStation 5 e Xbox Series X. O pacote incluiu as duas expansões da aventura e diversas melhorias, tornando-se temporariamente um dos jogos com as melhores avaliações de 2026.",
+   "Em entrevista sobre o reconhecimento da premiação, o diretor de narrativa de The Witcher 4, Phillip Weber, ressaltou que a estrutura do jogo contribui para sua longevidade. Segundo o desenvolvedor, o foco em escolhas, consequências e não linearidade garante um alto fator de rejogabilidade, fazendo com que cada partida ofereça uma experiência diferente ao jogador."
+  ],
+  "tipo": "evento",
+  "tags": [
+   "The Witcher 3",
+   "CD Projekt Red",
+   "The Game Awards",
+   "PS5",
+   "Xbox Series X"
+  ],
+  "publicado_em": "2026-12-25T17:04:27+00:00",
+  "fontes": [
+   {
+    "nome": "Polygon",
+    "link": "https://www.polygon.com/witcher-3-ongoing-game-interview-cdpr/"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/tw3re_launch_character_close_up_geralt_pc_16x9_clean.png",
+   "credito": "Polygon",
+   "link": "https://www.polygon.com/witcher-3-ongoing-game-interview-cdpr/"
+  },
+  "titulo_fonte": "The Witcher 3 Creators Reveal Why Their Biggest Games Won't Ever Be Truly Finished",
+  "conferida_por": 1,
+  "ia": "gemini"
+ },
+ {
+  "id": "pokemon-masters-ex-tera-grande-reformulacao-na-atualizacao-3-0-0-em-ja-59cf7a7f",
+  "editoria": "brasil",
+  "titulo": "Pokémon Masters EX terá grande reformulação na atualização 3.0.0 em janeiro",
+  "linha_fina": "DeNA promete mudanças na história principal, interface e sistemas de progressão do jogo.",
+  "corpo": [
+   "A desenvolvedora DeNA confirmou que Pokémon Masters EX receberá a sua atualização 3.0.0 em janeiro de 2027. O pacote está sendo tratado como uma das maiores reformulações do título mobile desde a sua estreia original, trazendo melhorias de peso para o público.",
+   "Entre as novidades programadas para o update estão alterações na história principal, reformulação nos sistemas de progressão dos personagens e melhorias na interface de usuário. Apesar de confirmar o lançamento para janeiro, a DeNA ainda não revelou o dia exato em que a atualização estará disponível para download."
+  ],
+  "tipo": "atualizacao",
+  "tags": [
+   "Pokémon Masters EX",
+   "DeNA",
+   "Mobile",
+   "iOS",
+   "Android"
+  ],
+  "publicado_em": "2026-12-25T17:05:34+00:00",
+  "fontes": [
+   {
+    "nome": "Nintendo Blast",
+    "link": "https://www.nintendoblast.com.br/2026/12/pokemon-master-ex-recebera-atualizacao-3-0-0-com-grandes-mudancas-em-janeiro.html"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgWYS6_RWe94uuM28QgRZH9KGMjzw6Bra98LFy09IKyrEkKz8IC5Csi3ys4ssmHWRu48EdieRB7M0PGu8_annK7wH04tBj3drVadhxqu9UaO1OFU1BRSERRxqv_IH1TgjTDsyPwJfJDiOGjr7_PgOvm4BvS2iw-kkwUMiqESPZWyysr95JPb5Q1CTdOro_/s1600/pokemon%20master%20ex.png",
+   "credito": "Nintendo Blast",
+   "link": "https://www.nintendoblast.com.br/2026/12/pokemon-master-ex-recebera-atualizacao-3-0-0-com-grandes-mudancas-em-janeiro.html"
+  },
+  "titulo_fonte": "Pokémon Master EX receberá atualização 3.0.0 com grandes mudanças em janeiro",
+  "conferida_por": 1,
+  "ia": "gemini"
+ },
+ {
+  "id": "uso-de-inteligencia-artificial-em-desenvolvimento-de-jogos-gera-polemi-255d8b6c",
+  "editoria": "mundo",
+  "titulo": "Uso de inteligência artificial em desenvolvimento de jogos gera polêmicas e avisos tardios",
+  "linha_fina": "Estúdios como Paradox Interactive e Pearl Abyss revelaram a presença de IA em etapas de criação de seus títulos.",
+  "corpo": [
+   "O avanço e a proliferação das ferramentas de inteligência artificial generativa tornaram-se um tema frequente e controverso no desenvolvimento de jogos. Diversos estúdios têm enfrentado reações da comunidade após o uso dessas tecnologias ser identificado em seus projetos, resultando na inclusão de avisos formais de transparência em lojas digitais como o Steam apenas após a repercussão entre os jogadores.",
+   "Um dos casos envolve a Paradox Interactive, que teve a extensão do uso de IA revelada em áreas como caça a bugs, programação, arte e escrita. A polêmica tomou proporções maiores após o diretor de jogo de Crusader Kings 3 utilizar a IA Claude para redigir textos de eventos do título. Com o ocorrido, jogos da produtora, a exemplo de Age of Wonders 4 e Crusader Kings 3, passaram a exibir avisos formais no Steam sobre o uso da tecnologia.",
+   "A desenvolvedora sul-coreana Pearl Abyss passou por situação semelhante durante a produção de Crimson Desert, no qual elementos visuais em 2D gerados por IA integraram a versão do jogo antes de o aviso ser incluído na plataforma. Em relatório financeiro recente, a empresa declarou que expandiu a implementação de IA para todo o seu fluxo de produção, utilizando a tecnologia para automação de tarefas repetitivas, suporte na criação de conteúdo e otimização de testes.",
+   "Até mesmo produções independentes registraram a aplicação de ferramentas do tipo. A produtora House House, responsável por Untitled Goose Game e Big Walk, publicou um comunicado posterior confirmando o uso pontual de modelos de linguagem (LLMs) no encerramento do desenvolvimento de Big Walk. De acordo com o estúdio, a tecnologia foi acionada para auxiliar na solução de falhas técnicas e bugs que a equipe não havia conseguido resolver previamente junto aos engenheiros da Unity."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "IA",
+   "Paradox Interactive",
+   "Pearl Abyss",
+   "House House",
+   "Desenvolvimento de jogos"
+  ],
+  "publicado_em": "2026-12-25T17:05:59+00:00",
+  "fontes": [
+   {
+    "nome": "PC Gamer",
+    "link": "https://www.pcgamer.com/gaming-industry/in-2026-ai-reached-its-no-ethical-consumption-under-capitalism-moment/"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://cdn.mos.cms.futurecdn.net/9dodV2e5ccUenR7vaGRtN5-1920-80.jpg",
+   "credito": "PC Gamer",
+   "link": "https://www.pcgamer.com/gaming-industry/in-2026-ai-reached-its-no-ethical-consumption-under-capitalism-moment/"
+  },
+  "titulo_fonte": "In 2026 AI reached its no ethical consumption under capitalism moment",
+  "conferida_por": 1,
+  "ia": "gemini"
+ },
+ {
+  "id": "dumbriel-magnificent-adventure-in-hell-e-confirmado-para-nintendo-swit-4fb2afc8",
+  "editoria": "brasil",
+  "titulo": "Dumbriel: Magnificent Adventure in Hell é confirmado para Nintendo Switch",
+  "linha_fina": "Desenvolvido pela MadMoa, o título recebeu financiamento no Kickstarter para garantir o port.",
+  "corpo": [
+   "O estúdio MadMoa anunciou oficialmente que seu novo projeto, Dumbriel: Magnificent Adventure in Hell, será lançado para o Nintendo Switch. O desenvolvimento da versão para PC já se encontra na reta final, mantendo uma previsão de estreia para janeiro de 2027 na plataforma original.",
+   "Apesar da confirmação para o console da Nintendo, a equipe ainda não estipulou uma data específica para a chegada do game ao Switch. Para viabilizar a adaptação e o processo de portabilidade para o portátil, a desenvolvedora recorreu a uma campanha de arrecadação na plataforma Kickstarter."
+  ],
+  "tipo": "anuncio",
+  "tags": [
+   "Dumbriel",
+   "Nintendo Switch",
+   "MadMoa",
+   "PC",
+   "Indie"
+  ],
+  "publicado_em": "2026-12-25T17:07:53+00:00",
+  "fontes": [
+   {
+    "nome": "Nintendo Blast",
+    "link": "https://www.nintendoblast.com.br/2026/12/dumbriel-magnificent-adventure-in-hell-e-anunciado-para-nintendo-switch.html"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2500690/7e5061910bb165e86a701b9ec26dcca9273b10fb/ss_7e5061910bb165e86a701b9ec26dcca9273b10fb.1920x1080.jpg",
+   "credito": "Divulgação via Steam",
+   "link": "https://store.steampowered.com/app/2500690/",
+   "jogo": "Dumbriel: Magnificent Adventure in Hell"
+  },
+  "titulo_fonte": "Dumbriel: Magnificent Adventure in Hell é anunciado para Nintendo Switch",
+  "conferida_por": 1,
+  "ia": "gemini"
+ },
+ {
+  "id": "criadores-de-classicos-revelam-memorias-natalinas-no-pc-d75646c6",
+  "editoria": "mundo",
+  "titulo": "Criadores de clássicos revelam memórias natalinas no PC",
+  "linha_fina": "De ZX Spectrum a monitores Samsung, lembranças que marcaram a infância gamer",
+  "corpo": [
+   "Em uma edição especial da coluna \"Disk Cleanup\" da PC Gamer, desenvolvedores e personalidades da cena de jogos para PC compartilharam suas lembranças de Natal mais marcantes. O formato traz entrevistas curtas que exploram a relação afetiva dos entrevistados com o computador, o desktop e os jogos que definiram suas jornadas.",
+   "Ashens, youtuber e colecionador de retro, recorda o momento em que, aos 10 anos, recebeu um ZX Spectrum 128K+2. O jovem descreve a frustração de tentar carregar um jogo via \"LOAD \\\"\\\"\" sem apertar Enter, culminando na surpresa de ver o infame \"Punchy\" aparecer na tela – uma experiência que ele descreve como \"magia negra\" da tecnologia da época. Já Christoffer Bodegård, criador de \"Esoteric Ebb\", relembra duas memórias distintas: a surpresa ao descobrir um computador ainda em montagem na sala de estar, sinalizando o presente de Natal, e a alegria de receber monitores Samsung SyncMaster 940MW em 2005, que transformaram a experiência de jogar \"The Sims 2\", \"World of Warcraft\" e inúmeros jogos de estratégia por quase uma década.",
+   "A matéria da PC Gamer, publicada em 25 de dezembro de 2026, reforça como o Natal costuma ser ponto de virada para muitos apaixonados por games, marcando momentos de descoberta tecnológica e de conexão familiar em torno de telas e controles. O conteúdo integra a série \"Disk Cleanup\", que traz semanalmente histórias de criadores sobre seus setups, jogos favoritos e a importância simbólica de manter o desktop organizado – ou não."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "pcgaming",
+   "entrevista",
+   "retro",
+   "creadores",
+   "PC Gamer"
+  ],
+  "publicado_em": "2026-12-25T17:16:23+00:00",
+  "fontes": [
+   {
+    "nome": "PC Gamer",
+    "link": "https://www.pcgamer.com/gaming-industry/the-creators-of-doom-duke-nukem-esoteric-ebb-and-more-share-their-fondest-pc-gaming-christmas-memories-i-think-thats-when-i-realized-games-could-be-more-than-just-games/"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://cdn.mos.cms.futurecdn.net/mX77PBprmyUcN9KnXyHeUo-1920-80.jpg",
+   "credito": "PC Gamer",
+   "link": "https://www.pcgamer.com/gaming-industry/the-creators-of-doom-duke-nukem-esoteric-ebb-and-more-share-their-fondest-pc-gaming-christmas-memories-i-think-thats-when-i-realized-games-could-be-more-than-just-games/"
+  },
+  "titulo_fonte": "The creators of Doom, Duke Nukem, Esoteric Ebb and more share their fondest PC gaming Christmas memories: 'I think that's when I realized games could be more than just games'",
+  "conferida_por": 1,
+  "ia": "groq"
+ },
+ {
+  "id": "35-acessorios-para-nintendo-switch-2-recebem-4-estrelas-ou-mais-352b2e79",
+  "editoria": "mundo",
+  "titulo": "35 acessórios para Nintendo Switch 2 recebem 4 estrelas ou mais",
+  "linha_fina": "GamesRadar destaca os melhores periféricos no primeiro aniversário do console",
+  "corpo": [
+   "O Nintendo Switch 2 completou seu primeiro ano em 2026 e, para comemorar, a GamesRadar compilou uma lista com os 35 acessórios que obtiveram nota mínima de quatro estrelas em seus testes ao longo desse período. A curadoria inclui tanto produtos oficiais quanto opções de terceiros, todos avaliados quanto a utilidade, qualidade de construção e relação custo‑benefício.",
+   "A publicação explica que a classificação de quatro estrelas indica um dispositivo que cumpre bem seu propósito, apresentando apenas pequenos pontos fracos que não comprometem a experiência geral. Cinco estrelas são reservadas para itens que superam a concorrência em preço e desempenho. Dentre os 35 itens, a maioria recebeu quatro estrelas, enquanto poucos alcançaram a pontuação máxima.",
+   "Entre os destaques estão o Genki Covert Dock 3, elogiado pela versatilidade plug‑and‑play e design compacto; o Orzly Carrying Case, que oferece amplo espaço para até 21 cartuchos físicos e bolso interno para acessórios; e o JSAUX Switch 2 Charging Grip, mais barato que a versão oficial e capaz de carregar os Joy‑Cons enquanto joga. Outros itens citados são o Belkin Nintendo Switch 2 Charging Case, com bateria integrada e compartimento para AirTag, o 8Bitdo 64 Bluetooth Controller, que reproduz o layout clássico do N64 com qualidade de construção robusta, e o PNY MicroSD Express 1TB, destacado pela velocidade de transferência.",
+   "A lista ainda inclui o Nintendo Switch 2 Pro Controller, que traz acabamento matte, conexão sem fio e feedback háptico; o Jsaux EnergyFlow Joy‑Con Charging Dock, que carrega dois pares simultaneamente e funciona como suporte; e o SteelSeries Arctis Nova 3x Wireless, oferecendo áudio de alta qualidade via Bluetooth e 2.4 GHz. A GamesRadar recomenda esses produtos para quem busca melhorar a experiência portátil, desde quem acabou de adquirir o console até quem já possui uma coleção de acessórios."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "Nintendo",
+   "Switch 2",
+   "acessórios",
+   "hardware"
+  ],
+  "publicado_em": "2026-12-25T17:16:31+00:00",
+  "fontes": [
+   {
+    "nome": "GamesRadar",
+    "link": "https://www.gamesradar.com/hardware/weve-been-testing-switch-2-accessories-since-the-handhelds-launch-these-are-the-35-gadgets-we-awarded-4-5-stars-or-more/"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://cdn.mos.cms.futurecdn.net/tc5YmEScA6Rj3GeCsWHdmc-1920-80.jpg",
+   "credito": "GamesRadar",
+   "link": "https://www.gamesradar.com/hardware/weve-been-testing-switch-2-accessories-since-the-handhelds-launch-these-are-the-35-gadgets-we-awarded-4-5-stars-or-more/"
+  },
+  "titulo_fonte": "We've been testing Switch 2 accessories since the handheld's launch, these are the 35 gadgets awarded 4/5 stars or more",
+  "conferida_por": 1,
+  "ia": "groq"
+ },
+ {
   "id": "cartas-de-natal-que-estao-valendo-ouro-em-2026-93dcdf80",
   "editoria": "cards",
   "titulo": "Cartas de Natal que estão valendo ouro em 2026",
