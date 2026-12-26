@@ -1,5 +1,366 @@
 [
  {
+  "id": "crack-de-crimson-desert-enhanced-edition-chega-no-natal-derruba-denuvo-1fe17d62",
+  "editoria": "brasil",
+  "titulo": "Crack de Crimson Desert Enhanced Edition chega no Natal, derruba Denuvo do DLC",
+  "linha_fina": "O cracker voices38 liberou a versão com DLC Charting the Unknown no feriado de Natal.",
+  "corpo": [
+   "No dia de Natal, o conhecido cracker voices38 divulgou um novo crack para Crimson Desert, agora na Enhanced Edition. O programa remove a proteção Denuvo tanto do jogo principal quanto do conteúdo adicional pago Charting the Unknown, oferecendo a versão completa sem restrições de DRM.",
+   "A liberação inclui todas as atualizações e melhorias reunidas na Enhanced Edition, além do DLC Charting the Unknown, que havia sido lançado como conteúdo pago. O mesmo dia, voices38 também derrubou o Denuvo de Avatar: Frontiers of Pandora, outro título da Ubisoft, mostrando a amplitude da ação no feriado.",
+   "A Pearl Abyss não comentou o crack e reforça que a versão distribuída não tem autorização oficial. Enquanto a comunidade pirata recebe a atualização, a desenvolvedora continua trabalhando em novos projetos, como um port de Crimson Desert para o Nintendo Switch 2, um MMO ainda sem nome e o retorno de DokeV previsto para 2028."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "Crimson Desert",
+   "Pearl Abyss",
+   "voices38",
+   "Denuvo",
+   "crack"
+  ],
+  "publicado_em": "2026-12-26T15:49:58+00:00",
+  "fontes": [
+   {
+    "nome": "Critical Hits",
+    "link": "https://criticalhits.com.br/games/crack-de-crimson-desert-enhanced-edition-chega-no-natal-com-dlc/"
+   },
+   {
+    "nome": "Adrenaline",
+    "link": "https://www.adrenaline.com.br/games/pc-games/crimson-desert-enhanced-com-dlc-charting-the-unknown-foi-crackeado-bem-no-natal/"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/crimson-desert-enhanced-dlc-crackeado.jpg",
+   "credito": "Adrenaline",
+   "link": "https://www.adrenaline.com.br/games/pc-games/crimson-desert-enhanced-com-dlc-charting-the-unknown-foi-crackeado-bem-no-natal/"
+  },
+  "titulo_fonte": "Crack de Crimson Desert Enhanced Edition chega no Natal com DLC",
+  "conferida_por": 2,
+  "ia": "groq"
+ },
+ {
+  "id": "novo-livro-de-arquitetura-analisa-o-design-de-mundo-aberto-de-elden-ri-bbb81ce3",
+  "editoria": "mundo",
+  "titulo": "Novo livro de arquitetura analisa o design de mundo aberto de Elden Ring",
+  "linha_fina": "Obra escrita por designers de arquitetura utiliza ilustrações e plantas para explicar a construção de mapas em jogos.",
+  "corpo": [
+   "O design de mundo aberto de Elden Ring é um dos principais destaques de \"Videogame Architecture\", novo livro escrito pelos designers de arquitetura Luke Caspar Pearson e Sandra Youkhana. Publicada pela editora Thames & Hudson, a obra utiliza plantas arquitetônicas e ilustrações detalhadas para analisar as complexidades do design de jogos em títulos populares.",
+   "A publicação explora a transição da FromSoftware para o formato de mundo aberto combinado com seus tradicionais calabouços. O livro relembra o objetivo do diretor Hidetaka Miyazaki de dar ao mundo um visual mitológico e fantástico com uma sensação de romantismo na solidão, mostrando como grandes construções no cenário servem como marcos visuais que atraem e incentivam a exploração do jogador sem guiá-lo de forma rígida.",
+   "Esta não é a primeira vez que a dupla aborda o tema. Em 2022, os autores lançaram \"Videogame Atlas: Mapping Interactive Worlds\", projeto que dissecava games como Minecraft usando teorias arquitetônicas do mundo real. Além de Elden Ring, o novo livro conta com análises dedicadas a outros jogos conhecidos, como The Sims 4."
+  ],
+  "tipo": "anuncio",
+  "tags": [
+   "Elden Ring",
+   "FromSoftware",
+   "Livros",
+   "Game Design"
+  ],
+  "publicado_em": "2026-12-26T15:54:57+00:00",
+  "fontes": [
+   {
+    "nome": "Polygon",
+    "link": "https://www.polygon.com/elden-ring-video-game-architecture-book-chapter-5-excerpt/"
+   },
+   {
+    "nome": "Polygon.com",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaW1yTm1sNnpmWFBjSTZwV0pzTkJoN0FtcDFqTkFZM0ttZW14ODI2dkJEMmZuekdGY2poRlM1N3hLckpWTEU3eEdVUU96eGdjTS1VNGVMcWNRT2h3TTRXYUFxaHF2amxIMk5NMXNBUzJsLTNXT0dISUlldEpDTUJ5VmNsZkliYVhBQWc?oc=5"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/25505194/cerulean_coast_elden_ring_24.jpg",
+   "credito": "Polygon",
+   "link": "https://www.polygon.com/elden-ring-video-game-architecture-book-chapter-5-excerpt/"
+  },
+  "titulo_fonte": "The Key To Elden Ring's Near-Perfect Open World Isn't What You Think",
+  "conferida_por": 2,
+  "ia": "gemini"
+ },
+ {
+  "id": "zeverland-chega-em-acesso-antecipado-a-steam-em-fevereiro-de-2027-64197d01",
+  "editoria": "brasil",
+  "titulo": "Zeverland chega em Acesso Antecipado à Steam em fevereiro de 2027",
+  "linha_fina": "Jogo de sobrevivência sandbox da Quantum Quirks permitirá jogar como zumbi após a infecção.",
+  "corpo": [
+   "A desenvolvedora e distribuidora Quantum Quirks confirmou que Zeverland, seu novo jogo de crafting e sobrevivência em mundo aberto sandbox, será lançado em Acesso Antecipado no dia 17 de fevereiro de 2027. O título estará disponível para PC por meio da Steam, e uma demonstração gratuita está planejada para ser disponibilizada antes do lançamento, embora a data exata para o teste ainda não tenha sido divulgada.",
+   "No jogo, é possível explorar o mapa de forma solo ou no modo cooperativo com amigos em mundos com regras personalizáveis. A proposta envolve a coleta e gerenciamento de recursos, construção de abrigos e o recrutamento de NPCs. O grande destaque da jogabilidade fica por conta da mecânica de infecção: se o personagem virar um zumbi, a partida não termina. O jogador passa a controlar o infectado, podendo liberar outros mortos-vivos, evoluir mutações e trocar partes do próprio corpo.",
+   "Até o momento, a Quantum Quirks não anunciou previsões para o lançamento da versão final 1.0 ou portas para consoles. Novas informações sobre a data de chegada da versão de demonstração devem ser compartilhadas nos próximos meses."
+  ],
+  "tipo": "anuncio",
+  "tags": [
+   "Zeverland",
+   "Quantum Quirks",
+   "Steam",
+   "PC",
+   "Acesso Antecipado"
+  ],
+  "publicado_em": "2026-12-26T15:59:53+00:00",
+  "fontes": [
+   {
+    "nome": "GameBlast",
+    "link": "https://www.gameblast.com.br/2026/12/zeverland-acesso-antecipado-e-confirmado-para-17-de-fevereiro-de-2027.html"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3371050/6ed7d0d620047bbb76a16da2e212a02eb8ac642a/ss_6ed7d0d620047bbb76a16da2e212a02eb8ac642a.1920x1080.jpg",
+   "credito": "Divulgação via Steam",
+   "link": "https://store.steampowered.com/app/3371050/",
+   "jogo": "Zeverland"
+  },
+  "titulo_fonte": "Zeverland: Acesso Antecipado é confirmado para 17 de fevereiro de 2027",
+  "conferida_por": 1,
+  "ia": "gemini"
+ },
+ {
+  "id": "jogadores-estao-rejeitando-cada-vez-mais-o-uso-de-ia-no-entretenimento-b08d7642",
+  "editoria": "mundo",
+  "titulo": "Jogadores estão rejeitando cada vez mais o uso de IA no entretenimento, aponta estudo",
+  "linha_fina": "Pesquisa mostra aumento da resistência a conteúdos gerados por inteligência artificial nos EUA e no Reino Unido.",
+  "corpo": [
+   "O uso de inteligência artificial na indústria do entretenimento e dos videogames continua gerando fortes debates. Um estudo recente de consumo de mídia realizado pela consultoria Bain & Company, focado nos mercados dos Estados Unidos e do Reino Unido entre 2025 e 2026, revelou que a rejeição do público ao conteúdo gerado por IA está crescendo, com as opiniões negativas ficando ainda mais acentuadas no período.",
+   "Nos Estados Unidos, a recusa em consumir conteúdos gerados por inteligência artificial saltou de 27% para 38%. A pesquisa destaca que as faixas etárias mais jovens, que costumam adotar novas tecnologias com mais facilidade, são justamente as mais apreensivas. A forma como a tecnologia é aplicada no processo criativo surge como o ponto central dessa insatisfação.",
+   "No desenvolvimento de jogos, os players demonstraram desconforto com a IA usada para recriar conteúdos de criadores falecidos ou indisponíveis, escrever trechos criativos ou planejar novos personagens. Por outro lado, há maior aceitação quando a ferramenta é limitada ao suporte de produção, como localização, pesquisa, geração de ideias e polimento na etapa final.",
+   "Apesar das ressalvas, a redução de custos surge como um argumento forte para os estúdios. Apenas 33% dos consumidores se incomodam com o uso da IA para criar conteúdos que seriam muito caros ou impossíveis com os recursos disponíveis. Tim Sweeney, chefe da Epic Games, defende que a tecnologia permitirá viabilizar jogos que antes custariam muito mais do que poderiam arrecadar."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "IA",
+   "Indústria de Games",
+   "Epic Games",
+   "Desenvolvimento"
+  ],
+  "publicado_em": "2026-12-26T16:01:28+00:00",
+  "fontes": [
+   {
+    "nome": "Polygon",
+    "link": "https://www.polygon.com/artificial-intelligence-ai-content-rejection-increase-study/"
+   },
+   {
+    "nome": "Polygon.com",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORjFHVG10N3JETTJQaWlMS0l6c3diQ0NubDBrR2FzZldIRDY0LTBDaEFCbFB4S1JiZkVPVTRXTTNKalJuTHpvdURFN204UDNhZ2h5eVVQSUNNaGpldU5ET1VnVG5IbDBYOTJyOGxJeTE0RldiUkxYaU5fbEh0aVctOUFKRUF2YzktMnBlWg?oc=5"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/nintendoswitch2_professor_layton_and_the_new_world_of_steam_screenshot-4.png",
+   "credito": "Polygon",
+   "link": "https://www.polygon.com/artificial-intelligence-ai-content-rejection-increase-study/"
+  },
+  "titulo_fonte": "Gamers Are Increasingly Rejecting One of the Industry’s Biggest Trends",
+  "conferida_por": 2,
+  "ia": "gemini"
+ },
+ {
+  "id": "vendas-do-steam-deck-em-2026-foram-quatro-vezes-menores-que-em-2025-ap-a33b8f59",
+  "editoria": "brasil",
+  "titulo": "Vendas do Steam Deck em 2026 foram quatro vezes menores que em 2025, aponta estimativa",
+  "linha_fina": "Problemas de estoque e aumento no preço de venda impulsionaram a forte queda no desempenho comercial do portátil.",
+  "corpo": [
+   "As vendas do Steam Deck sofreram um forte declínio ao longo de 2026. De acordo com estimativas do site Boiling Steam, o dispositivo portátil da Valve encerra este ano com cerca de 270 mil unidades vendidas, um volume aproximadamente quatro vezes menor do que a média de 1,13 milhão registrada em 2025.",
+   "Como a Valve não costuma revelar dados oficiais de comercialização, o levantamento utiliza métodos próprios de cálculo para chegar a projeções aproximadas. Por manter a mesma metodologia entre os períodos, o estudo permite comparar a proporção da queda das vendas do portátil.",
+   "Dois fatores principais motivaram esse cenário. O primeiro foi o desabastecimento no início do ano, quando problemas de disponibilidade de estoque em fevereiro fizeram o Steam Deck cair bruscamente na lista global de produtos mais vendidos da Valve, chegando a sair do Top 100.",
+   "A partir de junho, o estoque voltou a se normalizar, mas a recuperação das vendas foi freada por um aumento no preço do dispositivo. O Boiling Steam também revelou que prepara um levantamento similar para a Steam Machine, prometendo resultados ainda mais pessimistas."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "Steam Deck",
+   "Valve",
+   "Portáteis",
+   "Vendas",
+   "Mercado"
+  ],
+  "publicado_em": "2026-12-26T16:18:33+00:00",
+  "fontes": [
+   {
+    "nome": "Adrenaline",
+    "link": "https://www.adrenaline.com.br/hardware/colapso-vendas-do-steam-deck-em-2026-foram-4-vezes-menores-do-que-em-2025/"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/steam-deck-vendas-colapso-2026.jpg",
+   "credito": "Adrenaline",
+   "link": "https://www.adrenaline.com.br/hardware/colapso-vendas-do-steam-deck-em-2026-foram-4-vezes-menores-do-que-em-2025/"
+  },
+  "titulo_fonte": "Colapso: vendas do Steam Deck em 2026 foram 4 vezes menores do que em 2025",
+  "conferida_por": 1,
+  "ia": "gemini"
+ },
+ {
+  "id": "novo-fable-tem-lancamento-marcado-para-fevereiro-de-2027-e-detalha-cid-76096b54",
+  "editoria": "mundo",
+  "titulo": "Novo Fable tem lançamento marcado para fevereiro de 2027 e detalha cidade de Bowerstone",
+  "linha_fina": "Após múltiplos adiamentos, jogo da Playground Games promete 400 NPCs totalmente dublados na capital.",
+  "corpo": [
+   "Depois de ter sua estreia adiada em anos anteriores, o novo Fable tem uma data de lançamento estabelecida para 23 de fevereiro de 2027. O título está sob a responsabilidade da Playground Games em parceria com a Eidos Montreal e a Xbox, assumindo o legado da franquia que costumava ser desenvolvida pela Lionhead Games, estúdio encerrado há dez anos.",
+   "Conhecida pelo trabalho na série de corrida Forza Horizon, a Playground Games apresentou novidades do RPG de ação em uma demonstração de gameplay de 18 minutos exibida durante a Gamescom. A apresentação focou no sistema de exploração e no comportamento dos habitantes na capital de Bowerstone.",
+   "A cidade contará com 400 NPCs totalmente dublados, onde cada habitante possui casa, emprego, hobbies, traços e personalidade próprios. As atitudes do jogador no vilarejo influenciam diretamente a opinião dos moradores, agradando ou irritando cada um conforme seus gostos pessoais. O jogo também aposta no humor britânico e traz o ator Richard Ayoade no elenco."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "Fable",
+   "Playground Games",
+   "Xbox",
+   "RPG"
+  ],
+  "publicado_em": "2026-12-26T16:23:38+00:00",
+  "fontes": [
+   {
+    "nome": "Video Games Chronicle",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9oYWdNZjlnQ0lFNXIwQ2k3N3h2bmxXbUtGUUYtSGNxdENudG5uM1BfdmlKMDQzdHVNY3RrZnJQcFhiM1I3Wmt6R3F0U192SHp0Y200WU1ETmNfYUd3cURwSWhpdWFKdWM?oc=5"
+   },
+   {
+    "nome": "VGC",
+    "link": "https://www.videogameschronicle.com/features/fable-2027/"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://www.videogameschronicle.com/files/2026/08/FABLE_Gamescom2026_OfficialQuestGameplay_Screenshot_Clocktower_4K-b2e38a027c63f036b4d6-1536x864-1.jpg",
+   "credito": "VGC",
+   "link": "https://www.videogameschronicle.com/features/fable-2027/"
+  },
+  "titulo_fonte": "After years of delays, will Playground’s Fable deliver the same magic as Lionhead’s classics?",
+  "conferida_por": 2,
+  "ia": "gemini"
+ },
+ {
+  "id": "reboot-de-fable-se-posiciona-como-um-dos-lancamentos-mais-aguardados-p-1b362ce0",
+  "editoria": "brasil",
+  "titulo": "Reboot de Fable se posiciona como um dos lançamentos mais aguardados para 2027",
+  "linha_fina": "Desenvolvido pela Playground Games, novo capítulo da franquia busca reinventar a série em mundo aberto.",
+  "corpo": [
+   "O aguardado reboot de Fable, planejado para 2027, promete trazer a franquia de volta aos holofotes após quase duas décadas desde as explorações clássicas por Albion. Desenvolvido pela Playground Games — conhecida pelo trabalho na franquia Forza Horizon —, o projeto carrega a missão de adaptar o estilo único da série para a era moderna dos jogos de mundo aberto.",
+   "Embora a transição de um estúdio focado em jogos de corrida para um RPG de aventura gere curiosidade, a expectativa é de que o título aproveite a evolução tecnológica atual para entregar uma simulação orientada por sistemas que não era viável no passado, renovando o clássico para os padrões atuais."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "Fable",
+   "Playground Games",
+   "Xbox",
+   "RPG"
+  ],
+  "publicado_em": "2026-12-26T16:28:20+00:00",
+  "fontes": [
+   {
+    "nome": "IGN Brasil",
+    "link": "https://br.ign.com/fable-2027/158777/na-cola-de-gta-6-fable-escolheu-o-momento-perfeito-para-voltar"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://sm.ign.com/ign_br/feature/o/on-the-hee/on-the-heels-of-gta-6-fable-picked-the-perfect-moment-to-ret_gr4x.jpg",
+   "credito": "IGN Brasil",
+   "link": "https://br.ign.com/fable-2027/158777/na-cola-de-gta-6-fable-escolheu-o-momento-perfeito-para-voltar"
+  },
+  "titulo_fonte": "Na cola de GTA 6, Fable escolheu o momento perfeito para voltar",
+  "conferida_por": 1,
+  "ia": "gemini"
+ },
+ {
+  "id": "steam-epic-games-e-amazon-luna-oferecem-jogos-gratis-nesta-semana-de-f-e3598740",
+  "editoria": "mundo",
+  "titulo": "Steam, Epic Games e Amazon Luna oferecem jogos grátis nesta semana de festas",
+  "linha_fina": "Veja os títulos disponíveis e os prazos para garantir o seu download gratuito",
+  "corpo": [
+   "A cada semana, plataformas como Steam, Epic Games Store e Amazon Luna divulgam ofertas limitadas que permitem aos jogadores adicionar jogos às suas bibliotecas sem custo. Entre 4 e 10 de dezembro, a lista de títulos gratuitos inclui opções que podem ficar permanentemente ou apenas por tempo determinado.",
+   "Nesta semana, a Epic Games Store intensificou a ação, distribuindo um jogo gratuito todos os dias da temporada festiva. O destaque foi o presente de Natal: Deathloop, ação da Arkane Studios, disponível para reivindicação até 26 de dezembro, às 11 a.m. ET.",
+   "A Amazon Luna, por sua vez, continua disponibilizando várias opções gratuitas para assinantes do Amazon Prime, garantindo alternativas para quem busca novidades sem gastar nada."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "steam",
+   "epic games",
+   "amazon luna",
+   "free games"
+  ],
+  "publicado_em": "2026-12-26T16:35:29+00:00",
+  "fontes": [
+   {
+    "nome": "Polygon",
+    "link": "https://www.polygon.com/free-games-right-now-steam-epic-xbox-dec-25-jan-1/"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/steam-warhammer-space-marine.jpg",
+   "credito": "Polygon",
+   "link": "https://www.polygon.com/free-games-right-now-steam-epic-xbox-dec-25-jan-1/"
+  },
+  "titulo_fonte": "Every Free Game on Steam Right Now (Dec. 25-Jan. 1)",
+  "conferida_por": 1,
+  "ia": "groq"
+ },
+ {
+  "id": "moss-anuncia-coletanea-raiden-i-ii-dx-collection-com-versoes-ineditas-42e876f7",
+  "editoria": "brasil",
+  "titulo": "MOSS anuncia coletânea RAIDEN I•II•DX Collection com versões inéditas",
+  "linha_fina": "Compilação de clássicos do gênero shoot 'em up trará nove versões de jogos, galeria e reprodutor de áudio.",
+  "corpo": [
+   "A desenvolvedora e publicadora MOSS revelou oficialmente a produção de RAIDEN I•II•DX Collection, título provisório de sua nova compilação de shoot 'em ups clássicos. Por enquanto, a empresa ainda não confirmou em quais plataformas a coletânea será lançada nem uma janela de estreia.",
+   "O pacote trará um total de nove versões, sendo duas delas inéditas. O primeiro Raiden poderá ser jogado nas edições japonesa e americana. Já Raiden II terá opções com a edição original japonesa, a americana e uma versão nova. Por fim, Raiden DX reunirá quatro variantes: japonesa, americana, coreana e mais uma edição inédita.",
+   "Segundo a empresa, o projeto busca agradar tanto a novatos quanto a veteranos. A coletânea terá recursos de assistência para ajudar iniciantes, além de extras para fãs como o Gallery Mode, repleto de documentos de desenvolvimento, e o Sound Player, com músicas e remixes tirados de diferentes títulos da série."
+  ],
+  "tipo": "anuncio",
+  "tags": [
+   "Raiden",
+   "MOSS",
+   "Shoot em up",
+   "Retro"
+  ],
+  "publicado_em": "2026-12-26T16:39:41+00:00",
+  "fontes": [
+   {
+    "nome": "GameBlast",
+    "link": "https://www.gameblast.com.br/2026/12/raiden-i-ii-dx-collection-anuncio.html"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9zEIGk-zGmGfFCuo6tX9MijuLaEa76qC5UYkllNBcyQZXovU2x9kY8xVKJmJXIDx0qT4QsPnhiVdi-FB5gMT2rg_2m96IlJjgLwI7eNy8ig0Sg6N2ZH2IzhMCF9X_mqIbD0Fd21-Ml3JranFLsoaietTBSqHvFcQ635wGy6ApZYpElYnoZsDBEkHeP3jZ/s1600/raiden_i_ii_dx_collection_anuncio.jpg",
+   "credito": "GameBlast",
+   "link": "https://www.gameblast.com.br/2026/12/raiden-i-ii-dx-collection-anuncio.html"
+  },
+  "titulo_fonte": "RAIDEN I•II•DX Collection é anunciada",
+  "conferida_por": 1,
+  "ia": "gemini"
+ },
+ {
+  "id": "final-fantasy-vii-revelation-deve-esclarecer-misterio-deixado-no-final-cc303042",
+  "editoria": "mundo",
+  "titulo": "Final Fantasy VII Revelation deve esclarecer mistério deixado no final do clássico",
+  "linha_fina": "Diretor Tetsuya Nomura fala sobre o ponto ainda aberto na conclusão do FF7 original",
+  "corpo": [
+   "Em entrevista concedida à revista Game Informer, o diretor criativo Tetsuya Nomura revelou que o desfecho de Final Fantasy VII Revelation traz uma solução para \"um mistério\" que ficou pendente no final do jogo original. Nomura, que atuou como designer de personagens e colaborou na história do FF7 clássico, afirmou que a equipe sempre quis fechar esse ponto aberto e que agora conseguiram fazê‑lo.",
+   "O mistério mencionado ainda não foi detalhado, mas entre os fãs destaca‑se a dúvida sobre o destino da humanidade. A cena de epílogo do jogo original mostra Red XIII percorrendo um mundo aparentemente desprovido de seres humanos, com ruínas de Midgar cinco séculos depois. Alguns interpretam isso como a extinção da espécie, enquanto outros acreditam que a humanidade continua existindo de forma espiritual no Lifestream. Nomura indicou que o novo final trará uma resposta definitiva para essa questão.",
+   "O roteirista Kazushige Nojima acrescentou que a conclusão da história foi planejada desde o início da trilogia remasterizada. Nomura, que está em sua 51ª partida de Final Fantasy VII, já jogou o título original quatro ou cinco vezes, reforçando seu profundo conhecimento da obra e a intenção de honrar o legado ao encerrar a saga."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "final fantasy",
+   "square enix",
+   "playstation",
+   "rpg"
+  ],
+  "publicado_em": "2026-12-26T16:42:06+00:00",
+  "fontes": [
+   {
+    "nome": "GamesRadar",
+    "link": "https://www.gamesradar.com/games/final-fantasy/final-fantasy-7-revelations-ending-resolves-one-mystery-the-original-jrpg-left-hanging-lead-says/"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://cdn.mos.cms.futurecdn.net/u4VJrdiLWTwGdLq4vS9STK-1920-80.jpg",
+   "credito": "GamesRadar",
+   "link": "https://www.gamesradar.com/games/final-fantasy/final-fantasy-7-revelations-ending-resolves-one-mystery-the-original-jrpg-left-hanging-lead-says/"
+  },
+  "titulo_fonte": "Final Fantasy 7 Revelation's ending resolves \"one mystery\" the original JRPG left hanging",
+  "conferida_por": 1,
+  "ia": "groq"
+ },
+ {
   "id": "lords-of-the-fallen-bate-3-milhoes-de-copias-vendidas-e-9-milhoes-de-j-74e3b9b7",
   "editoria": "brasil",
   "titulo": "Lords of the Fallen bate 3 milhões de cópias vendidas e 9 milhões de jogadores",
