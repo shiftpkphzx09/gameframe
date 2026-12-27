@@ -1,5 +1,522 @@
 [
  {
+  "id": "resident-evil-veronica-capcom-explica-por-que-removeu-code-do-titulo-n-54bd13e3",
+  "editoria": "mundo",
+  "titulo": "Resident Evil Veronica: Capcom explica por que removeu 'Code' do título no remake",
+  "linha_fina": "Produtor Yoshiaki Hirabayashi destacou que o objetivo é tratar o jogo com o mesmo peso de um capítulo numerado da franquia.",
+  "corpo": [
+   "Lançado originalmente no Dreamcast no ano 2000 e portado posteriormente para PlayStation 2 e GameCube, o clássico Resident Evil Code: Veronica sempre ocupou um lugar especial entre os fãs, apesar de não carregar um número oficial em seu nome. Com a produção do seu remake, intitulado oficialmente Resident Evil Veronica, a Capcom pretende mudar essa percepção e dar ao capítulo a mesma relevância dos títulos numerados da saga.",
+   "Em declarações sobre a reformulação do projeto, o produtor Yoshiaki Hirabayashi explicou que a remoção do termo \"Code\" foi uma escolha deliberada para alinhar o jogo aos lançamentos recentes da série, como Biohazard, Village e Requiem. Todos esses jogos adotaram subtítulos de uma única palavra que resumem um aspecto central da experiência. Segundo Hirabayashi, a equipe considera a aventura de Veronica tão vital quanto qualquer entrada numerada e usou a mudança no nome para reforçar essa mensagem ao público.",
+   "A história do jogo dá sequência à busca de Claire Redfield por seu irmão, Chris Redfield, reunindo os dois personagens enquanto enfrentam os vilões Alfred e Alexia Ashford. A expectativa em torno do novo projeto agora se divide sobre o nível de fidelidade que a Capcom manterá em relação ao enredo e aos eventos do título original."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "Capcom",
+   "Resident Evil",
+   "Resident Evil Veronica",
+   "Remake"
+  ],
+  "publicado_em": "2026-12-27T16:14:34+00:00",
+  "fontes": [
+   {
+    "nome": "Video Games Chronicle",
+    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOY2VrLWhoSEwyZnFlNVFuYTNJR3lzUDJxN2RjbVhrX1lkMGtUVm8yWVpJZ0ZVYjV4aGxKTERFMDNjY2xrcVJ1d1htZGE4N0FTRjh5clhRZkhYLTlLZGM4VjRTN25aVV93aGYxME40VFpwSE1yVG9yNTUwcEVDY1hBRGFxZ01xYm9PLVpxUnNGT0xsMTJ1V21YTDNXVUhyb2FVdktFcHZzSGdHUmVza2JIUmNLX3d1RUVTNURWZWFtWTI4Wjh0c2N3M3dCbEFFVEVjaDVnODBnRVNYa0lPb3hSRQ?oc=5"
+   },
+   {
+    "nome": "VGC",
+    "link": "https://www.videogameschronicle.com/features/will-resident-evil-veronica-finally-give-the-dreamcast-classic-the-mainstream-recognition-it-deserves/"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://www.videogameschronicle.com/files/2026/12/resident-evil-veronica-1.jpg",
+   "credito": "VGC",
+   "link": "https://www.videogameschronicle.com/features/will-resident-evil-veronica-finally-give-the-dreamcast-classic-the-mainstream-recognition-it-deserves/"
+  },
+  "titulo_fonte": "Will Resident Evil Veronica finally give the Dreamcast classic the mainstream recognition it deserves?",
+  "conferida_por": 2,
+  "ia": "gemini"
+ },
+ {
+  "id": "mystery-booster-commander-o-que-mantem-os-precos-das-novas-lendas-tao-3d45ea06",
+  "editoria": "cards",
+  "titulo": "Mystery Booster Commander: o que mantém os preços das novas lendas tão altos",
+  "linha_fina": "Escassez de eventos e mecânicas nostálgicas explicam a alta procura pelas cartas da nova coleção de Magic: The Gathering.",
+  "corpo": [
+   "A estreia de Mystery Booster: Commander Edition chamou a atenção da comunidade de Magic: The Gathering ao apresentar designs inéditos voltados para o formato Commander, o mais popular do jogo, além de revisitar criaturas lendárias clássicas. No entanto, os valores cobrados no mercado secundário permanecem elevados, impulsionados principalmente pela distribuição limitada do produto até o momento.",
+   "A disponibilidade reduzida é o principal gargalo para a queda dos preços. A coleção foi disponibilizada apenas na MagicCon Atlanta e por meio de envios da caixa Festival in a Box. Embora uma nova remessa esteja prevista para a MagicCon Detroit, os Estados Unidos devem registrar quedas de valor antes de outros continentes, já que mercados como Europa e Ásia contam com menor volume de eventos.",
+   "Além do fator de estoque, o design das novas lendas alimenta o interesse dos construtores de decks. Nomes como Homer, the Hermit atraem investimentos pela sinergia com criaturas marinhas, enquanto Ekthi, Contaminator Priest ganha espaço entre entusiastas de decks focados em Living Weapons. Já Olag and Miau, New Friends oferece uma combinação inédita de cores para entusiastas de tribos felinas.",
+   "Outro destaque é o planeswalker pentacolor Arzakon, que ativa a nostalgia ao permitir a criação de fichas de Black Lotus e utilizar modos inspirados em mágicas clássicas como Lightning Bolt e Timetwister. Fora do ambiente de Commander, reimpressões foil de cartas como Oracle of the Alpha e peças do ciclo de colecionadores de Mox também sustentam valores expressivos, atraindo especialmente montadores do formato Cube."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "Magic: The Gathering",
+   "TCG",
+   "Commander",
+   "Wizards of the Coast"
+  ],
+  "publicado_em": "2026-12-27T16:18:32+00:00",
+  "fontes": [
+   {
+    "nome": "Card Kingdom Blog",
+    "link": "https://blog.cardkingdom.com/whats-driving-the-prices-of-mystery-booster-commanders/"
+   }
+  ],
+  "cartas": [
+   {
+    "nome": "Homer, the Hermit",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/d/9/d9934129-11b4-4e91-b81c-9d8e5bb14523.jpg?1792741651",
+    "arte": "https://cards.scryfall.io/art_crop/front/d/9/d9934129-11b4-4e91-b81c-9d8e5bb14523.jpg?1792741651",
+    "link": "https://scryfall.com/card/mbc/40/homer-the-hermit",
+    "credito": "Scryfall · arte de Christina Kraus",
+    "citada": "Homer, the Hermit"
+   },
+   {
+    "nome": "Ekthi, Contaminator Priest",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/9/6/967e3120-a12b-4051-a8fc-98e9cdd987f8.jpg?1796744251",
+    "arte": "https://cards.scryfall.io/art_crop/front/9/6/967e3120-a12b-4051-a8fc-98e9cdd987f8.jpg?1796744251",
+    "link": "https://scryfall.com/card/mbc/1/ekthi-contaminator-priest",
+    "credito": "Scryfall · arte de Fariba Khamseh",
+    "citada": "Ekthi, Contaminator Priest"
+   },
+   {
+    "nome": "Olag and Miau, New Friends",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/d/7/d77ee4fa-1e10-4668-8666-86d37471a1b6.jpg?1796744317",
+    "arte": "https://cards.scryfall.io/art_crop/front/d/7/d77ee4fa-1e10-4668-8666-86d37471a1b6.jpg?1796744317",
+    "link": "https://scryfall.com/card/mbc/48/olag-and-miau-new-friends",
+    "credito": "Scryfall · arte de Steve Argyle",
+    "citada": "Olag and Miau, New Friends"
+   },
+   {
+    "nome": "Seluma, Light of Aysen",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/1/e/1eb501cc-0f83-40ca-8987-424bbee5f584.jpg?1792739677",
+    "arte": "https://cards.scryfall.io/art_crop/front/1/e/1eb501cc-0f83-40ca-8987-424bbee5f584.jpg?1792739677",
+    "link": "https://scryfall.com/card/mbc/4/seluma-light-of-aysen",
+    "credito": "Scryfall · arte de Greg Staples",
+    "citada": "Seluma, Light of Aysen"
+   },
+   {
+    "nome": "Meatsqueak, Hoard Lord",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/9/1/9121582e-5a24-45c6-8c81-c296e379b3fb.jpg?1792740008",
+    "arte": "https://cards.scryfall.io/art_crop/front/9/1/9121582e-5a24-45c6-8c81-c296e379b3fb.jpg?1792740008",
+    "link": "https://scryfall.com/card/mbc/32/meatsqueak-hoard-lord",
+    "credito": "Scryfall · arte de Filipe Pagliuso",
+    "citada": "Meatsqueak, Hoard Lord"
+   },
+   {
+    "nome": "Arzakon",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/8/5/85f81500-1b1b-47e7-93a1-db5f6de95e87.jpg?1792740014",
+    "arte": "https://cards.scryfall.io/art_crop/front/8/5/85f81500-1b1b-47e7-93a1-db5f6de95e87.jpg?1792740014",
+    "link": "https://scryfall.com/card/mbc/33/arzakon",
+    "credito": "Scryfall · arte de Alex Horley-Orlandelli",
+    "citada": "Arzakon"
+   },
+   {
+    "nome": "Oracle of the Alpha",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/f/5/f51d8822-1d4d-417c-a281-8b011b978de2.jpg?1795448708",
+    "arte": "https://cards.scryfall.io/art_crop/front/f/5/f51d8822-1d4d-417c-a281-8b011b978de2.jpg?1795448708",
+    "link": "https://scryfall.com/card/mbc/64/oracle-of-the-alpha",
+    "credito": "Scryfall · arte de Nino Vecia",
+    "citada": "Oracle of the Alpha"
+   },
+   {
+    "nome": "Sapphire Collector",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/9/0/908b6257-be6d-4141-8e75-9edeed4f3f17.jpg?1793992756",
+    "arte": "https://cards.scryfall.io/art_crop/front/9/0/908b6257-be6d-4141-8e75-9edeed4f3f17.jpg?1793992756",
+    "link": "https://scryfall.com/card/mbc/68/sapphire-collector",
+    "credito": "Scryfall · arte de Francis Tneh",
+    "citada": "Sapphire Collector"
+   }
+  ],
+  "imagem": {
+   "url": "https://blog.cardkingdom.com/wp-content/uploads/2026/12/Prices-Mystery-Boosters_Header-1200x675-px.jpg",
+   "credito": "Card Kingdom Blog",
+   "link": "https://blog.cardkingdom.com/whats-driving-the-prices-of-mystery-booster-commanders/"
+  },
+  "titulo_fonte": "What’s Driving the Prices of Mystery Booster Commanders?",
+  "conferida_por": 1,
+  "ia": "gemini"
+ },
+ {
+  "id": "intergalactic-the-heretic-prophet-pode-chegar-no-fim-de-2027-apontam-r-8a49c9b3",
+  "editoria": "brasil",
+  "titulo": "Intergalactic: The Heretic Prophet pode chegar no fim de 2027, apontam rumores",
+  "linha_fina": "Novo jogo de ficção científica da Naughty Dog estaria planejado para o período entre setembro e dezembro de 2027.",
+  "corpo": [
+   "O próximo grande lançamento da Naughty Dog pode estrear no final de 2027. Informações apuradas pelo jornalista Alex Co, do site Bonus XP, e reforçadas pelo insider Nate the Hate indicam que Intergalactic: The Heretic Prophet tem previsão de chegada ao PlayStation 5 entre setembro e dezembro de 2027. Por se tratar de um rumor, a Sony e o estúdio ainda não confirmaram a data oficialmente.",
+   "O projeto marca a primeira franquia inédita da produtora desde a estreia de The Last of Us, em 2013. O diretor Neil Druckmann revelou recentemente que o jogo já está em fase final de produção e polimento, com as gravações das cenas cinematográficas concluídas em agosto. A trama acompanha a caçadora de recompensas Jordan A. Mun, interpretada por Tati Gabrielle, presa no planeta isolado Sempiria.",
+   "Diferente de Uncharted e The Last of Us, a protagonista não terá um companheiro de jornada. Druckmann explicou que a ideia é passar uma sensação genuína de solidão enquanto o jogador desbrava a narrativa, que abordará temas ligados a fé e religião. Mais detalhes oficiais sobre Intergalactic devem ser divulgados ao longo do próximo ano."
+  ],
+  "tipo": "rumor",
+  "tags": [
+   "Intergalactic",
+   "Naughty Dog",
+   "PS5",
+   "PlayStation",
+   "Rumor"
+  ],
+  "publicado_em": "2026-12-27T16:21:35+00:00",
+  "fontes": [
+   {
+    "nome": "GameVicio",
+    "link": "https://www.gamevicio.com/noticias/2026/12/intergalactic-heretic-prophet-lancamento-2027/"
+   },
+   {
+    "nome": "Adrenaline",
+    "link": "https://www.adrenaline.com.br/games/playstation/intergalactic-the-heretic-prophet-chega-no-outono-dos-eua-em-2027-diz-rumor/"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/intergalactic-outono-2027.jpg",
+   "credito": "Adrenaline",
+   "link": "https://www.adrenaline.com.br/games/playstation/intergalactic-the-heretic-prophet-chega-no-outono-dos-eua-em-2027-diz-rumor/"
+  },
+  "titulo_fonte": "Intergalactic: The Heretic Prophet chegará ao PS5 entre setembro e dezembro de 2027 (rumor)",
+  "conferida_por": 2,
+  "ia": "gemini"
+ },
+ {
+  "id": "kirby-and-the-world-beyond-promete-levar-a-franquia-ao-mundo-aberto-2538e4be",
+  "editoria": "mundo",
+  "titulo": "Kirby and the World Beyond promete levar a franquia ao mundo aberto",
+  "linha_fina": "Novo jogo 3D da Nintendo e da HAL Laboratory quer expandir a fórmula vista em Forgotten Land.",
+  "corpo": [
+   "A Nintendo e a HAL Laboratory se preparam para dar o próximo grande passo na franquia Kirby com o anúncio de Kirby and the World Beyond. Após a transição bem-sucedida para o 3D em Kirby and the Forgotten Land, que manteve uma estrutura de fases lineares no estilo de Super Mario 3D World, o novo capítulo promete entregar uma experiência verdadeiramente em mundo aberto.",
+   "Ainda não está totalmente claro como essa estrutura funcionará na prática. Os trailers divulgados até o momento sugerem que o mapa pode ser uma grande área contínua, mas dividida inicialmente por grandes barreiras que precisam ser destruídas para liberar novas regiões. Trata-se de um meio-termo entre o estilo de exploração por áreas de Super Mario Odyssey e o mundo completamente aberto sem barreiras imediatas.",
+   "Essa mudança de formato também deve impactar a dinâmica das tradicionais habilidades de cópia do personagem. Com um mapa mais amplo, o jogo pode desafiar os jogadores a transportar poderes específicos por longas distâncias para resolver quebra-cabeças e acessar áreas secretas. Além disso, a estrutura aberta pode trazer novas opções de dificuldade para os veteranos da série, mantendo a acessibilidade histórica idealizada por Masahiro Sakurai."
+  ],
+  "tipo": "anuncio",
+  "tags": [
+   "Kirby",
+   "Nintendo",
+   "HAL Laboratory",
+   "Nintendo Switch"
+  ],
+  "publicado_em": "2026-12-27T16:23:29+00:00",
+  "fontes": [
+   {
+    "nome": "Video Games Chronicle",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA4UkNvNFVnNjBBeW1kMWxHT2t5dEprUlhIZEd0RDZTSWhKOWJGVXZha1l6U3NlbWZoNEcwN2RwZW9PUDlORnpoN2JQZjFsc1lJbEQyMkIzbmF5dEtpZjBleEF1cTRCZmoxdHJTeHY0Wlhuc1Z2ZEp2X0hXaEo?oc=5"
+   },
+   {
+    "nome": "VGC",
+    "link": "https://www.videogameschronicle.com/features/kirby-and-the-world-beyond/"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://www.videogameschronicle.com/files/2026/09/kirby-and-the-world-beyond.jpg",
+   "credito": "VGC",
+   "link": "https://www.videogameschronicle.com/features/kirby-and-the-world-beyond/"
+  },
+  "titulo_fonte": "Kirby and the World Beyond looks set to fulfil the 3D Kirby promise that Forgotten Land started",
+  "conferida_por": 2,
+  "ia": "gemini"
+ },
+ {
+  "id": "ftc-distribui-mais-de-us-48-milhoes-em-reembolsos-para-jogadores-de-fo-6945fe01",
+  "editoria": "brasil",
+  "titulo": "FTC distribui mais de US$ 48 milhões em reembolsos para jogadores de Fortnite nos EUA",
+  "linha_fina": "Nova rodada de pagamentos é fruto de acordo feito pela Epic Games após acusações de práticas enganosas no jogo.",
+  "corpo": [
+   "A Comissão Federal do Comércio dos Estados Unidos (FTC) deu início a uma nova etapa de pagamentos a usuários afetados por cobranças indevidas em Fortnite. Ao todo, a agência governamental está liberando mais de US$ 48 milhões para 669.977 consumidores que enviaram solicitações válidas até julho de 2025. Com esse lote, o montante total devolvido aos jogadores norte-americanos já ultrapassa US$ 231 milhões.",
+   "O reembolso faz parte de um acordo firmado em dezembro de 2022, no qual a Epic Games aceitou pagar um total de US$ 520 milhões para encerrar investigações. Da quantia total, US$ 275 milhões foram destinados ao pagamento de uma multa por descumprimento de leis de privacidade infantil, enquanto US$ 245 milhões foram reservados exclusivamente para a compensação de consumidores prejudicados no país.",
+   "As investigações apontaram que a Epic utilizou os chamados \"padrões sombrios\" (dark patterns), estratégias de design que induziam usuários a compras acidentais dentro do jogo. Na versão para celulares, por exemplo, o botão de visualizar o item ficava muito perto do botão de confirmação. A empresa também foi acusada de autorizar transações feitas por crianças sem a liberação dos pais e de bloquear as contas de quem contestava os valores no cartão de crédito.",
+   "Os pagamentos recentes contemplam jogadores que tiveram cobranças indesejadas, pais cujos filhos gastaram sem autorização e usuários que sofreram com o bloqueio de conta. Segundo as informações da FTC, as quantias recebidas por cada consumidor variam de cerca de US$ 10 a mais de US$ 200, e os jogadores elegíveis poderão manter as skins e os itens adquiridos na conta mesmo após receberem o dinheiro."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "Fortnite",
+   "Epic Games",
+   "FTC",
+   "Games"
+  ],
+  "publicado_em": "2026-12-27T16:26:46+00:00",
+  "fontes": [
+   {
+    "nome": "GameBlast",
+    "link": "https://www.gameblast.com.br/2026/12/fortnite-jogadores-recebem-mais-de-us-48-milhoes-em-reembolsos-por-compras-indesejadas-nos-estados-unidos.html"
+   },
+   {
+    "nome": "GameVicio",
+    "link": "https://www.gamevicio.com/noticias/2026/12/fortnite-reembolsos-ftc-epic-games/"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjqXX4pOce7-3v33fuDYOa3tlXJeRpm2cAkLC9nV3K-tf4FIRIZwEQGWnsEB1lTAI0byEdONzMitwz26-3phFzwtF7pSvfKsJl_Se3ZeX2zO8pnMNAAtsasJffo0C_2SESR-YfEczUDB9ch6Se7iMphXsTNhEO5IdSdlDKvx8o9zC70DFjSft4at2NVyhA/s1600/fortnite-jogadores-recebem-mais-de-us-48-milhoes-em-reembolsos-nos-estados-unidos.webp",
+   "credito": "GameBlast",
+   "link": "https://www.gameblast.com.br/2026/12/fortnite-jogadores-recebem-mais-de-us-48-milhoes-em-reembolsos-por-compras-indesejadas-nos-estados-unidos.html"
+  },
+  "titulo_fonte": "Fortnite: jogadores recebem mais de US$ 48 milhões em reembolsos por compras indesejadas nos Estados Unidos",
+  "conferida_por": 2,
+  "ia": "gemini"
+ },
+ {
+  "id": "konami-explica-por-que-escolheu-o-terceiro-jogo-para-o-remake-de-yu-gi-cb6b14ba",
+  "editoria": "cards",
+  "titulo": "Konami explica por que escolheu o terceiro jogo para o remake de Yu-Gi-Oh! Tag Force GX",
+  "linha_fina": "Empresa detalhou a decisão por trás da reconstrução focada no terceiro título da franquia.",
+  "corpo": [
+   "A Konami revelou os motivos que a levaram a desenvolver o remake de Yu-Gi-Oh! Tag Force GX tomando como base especificamente o terceiro jogo da série. A decisão chamou a atenção dos fãs da franquia de duelos, que questionavam a escolha de um capítulo específico em vez de uma coletânea ou do primeiro título.",
+   "Segundo a empresa, a escolha pelo terceiro jogo da linha Tag Force GX ocorreu por ele reunir a estrutura mais completa e polida entre os lançamentos da era GX. A desenvolvedora buscou resgatar a experiência de duelos em dupla que marcou a série, utilizando a versão que entregava o conteúdo mais refinado do anime na época."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "Yu-Gi-Oh!",
+   "Konami",
+   "Tag Force GX",
+   "Card Games"
+  ],
+  "publicado_em": "2026-12-27T16:28:17+00:00",
+  "fontes": [
+   {
+    "nome": "GoNintendo",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQLThNdFhiLVRNTkxkTVZmTXBlTm5sN0QwclhhZU9PZXV1Q18zc2VOa205SFc4YUVxVUN4VHNESFRmNndrdjZaS3RsT2Q1YjBhNm15TVFSVldsbEtVZ3BLRzNGS1BUbWY5RG1lbVN5UHhFUlI0MUxFay1hRWpWOVVtWHdndzBTYUtheGhNeV9rNVJiNEdJTEFtWURHMVZ5ckxyTGdlemFOVGlKUWc3djZmeWVFSGp3T1k0QXYzcklB?oc=5"
+   },
+   {
+    "nome": "Nintendo Everything",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeXU0S05JbG1GQWh3eVJRXzVoamxpRG9xeHB3QkRvcXMzdVNTMUozWktLQUpHekRadjNLeXVVT2wyWXJOVFNCRGFValk1R01KejY2OVVBQ2xlQS1JSjgzZXFueERlZmVRVlZ1MkpZQTB5OWg4eU9MTU5xcUk5WGtocFlaamMzakpScG42TlBfdTFUYkZ2M3E5eWduSnhnQVk?oc=5"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4416300/b1a6316aa7b2fe78d9bfde90e6cee5982d54dc1f/ss_b1a6316aa7b2fe78d9bfde90e6cee5982d54dc1f.1920x1080.jpg",
+   "credito": "Divulgação via Steam",
+   "link": "https://store.steampowered.com/app/4416300/",
+   "jogo": "Yu-Gi-Oh! TAG FORCE GX"
+  },
+  "titulo_fonte": "Konami explains why Yu-Gi-Oh! TAG FORCE GX is a remake of just the third game in the franchise",
+  "conferida_por": 2,
+  "ia": "gemini"
+ },
+ {
+  "id": "team-ninja-planeja-revelar-novo-jogo-comandado-por-fumihiko-yasuda-em-a62bdb5c",
+  "editoria": "brasil",
+  "titulo": "Team Ninja planeja revelar novo jogo comandado por Fumihiko Yasuda em 2027",
+  "linha_fina": "Executivo trabalha no projeto há anos e espera apresentá-lo ao público em breve.",
+  "corpo": [
+   "O produtor Fumihiko Yasuda revelou que espera apresentar ao público seu próximo projeto à frente do Team Ninja durante o ano de 2027. O executivo da Koei Tecmo comentou sobre os planos na entrevista de fim de ano da revista Famitsu, publicada em 25 de dezembro, destacando que vem trabalhando no comando deste novo jogo há bastante tempo.",
+   "Apesar da expectativa de mostrar o título no próximo ano, a declaração não garante uma data fixa de anúncio. Até o momento, a produtora mantém sigilo absoluto sobre os detalhes do game, sem divulgar o nome oficial, o gênero da aventura ou para quais plataformas ele será lançado. Também não há indicações se a novidade pertence a franquias conhecidas da casa ou se trará uma propriedade intelectual inédita.",
+   "Enquanto a revelação do projeto de Yasuda não acontece, a desenvolvedora se prepara para seus compromissos agendados no calendário. O pacote Nioh 3: Complete Edition chega no dia 28 de janeiro para PlayStation 5, PC via Steam e Xbox Series X|S — marcando a estreia da série nas plataformas da Microsoft. Já Wo Long 2: Wings of Ember está marcado para 4 de março, com versões confirmadas para PlayStation 5, Xbox Series X|S, PC e Nintendo Switch 2, além de fazer parte do catálogo do Game Pass no lançamento."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "Team Ninja",
+   "Koei Tecmo",
+   "Fumihiko Yasuda",
+   "Games"
+  ],
+  "publicado_em": "2026-12-27T16:29:18+00:00",
+  "fontes": [
+   {
+    "nome": "Critical Hits",
+    "link": "https://criticalhits.com.br/games/team-ninja-pode-revelar-projeto-de-yasuda-em-2027/"
+   },
+   {
+    "nome": "GameHall",
+    "link": "https://gamehall.com.br/team-ninja-yasuda-novo-jogo-2027/"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://criticalhits.com.br/wp-content/uploads/2026/12/team-ninja-pode-revelar-projeto-de-yasuda-em-2027-featured.webp",
+   "credito": "Critical Hits",
+   "link": "https://criticalhits.com.br/games/team-ninja-pode-revelar-projeto-de-yasuda-em-2027/"
+  },
+  "titulo_fonte": "Team Ninja pode revelar projeto de Yasuda em 2027",
+  "conferida_por": 2,
+  "ia": "gemini"
+ },
+ {
+  "id": "sauron-sera-chefe-em-fortnite-no-dia-31-de-dezembro-derrotar-o-vilao-g-4bc4b5c3",
+  "editoria": "brasil",
+  "titulo": "Sauron será chefe em Fortnite no dia 31 de dezembro; derrotar o vilão garante o Um Anel",
+  "linha_fina": "Epic Games confirma evento de O Senhor dos Anéis, mas ainda mantém em segredo horários e detalhes dos efeitos do artefato nas partidas.",
+  "corpo": [
+   "A Epic Games confirmou oficialmente que os jogadores de Fortnite terão um grande desafio no encerramento do ano: enfrentar Sauron. A batalha contra o vilão de O Senhor dos Anéis estará disponível a partir de 31 de dezembro de 2026, permitindo que quem o derrotar conquiste o lendário Um Anel.",
+   "A novidade expande a colaboração com a franquia inspirada na obra de J.R.R. Tolkien, que já havia sido anunciada no Natal. Diferente de um item cosmético comum, a obtenção do Um Anel estará diretamente atrelada ao confronto contra o chefe no jogo. No entanto, a desenvolvedora ainda não revelou como funcionará essa mecânica nas partidas, quais efeitos o artefato concederá ou se ele será uma recompensa permanente.",
+   "Detalhes operacionais sobre a atividade também seguem mantidos em segredo. A Epic Games não informou o horário de início do evento, em quais modos de jogo Sauron vai aparecer, sua localização no mapa nem o tempo de permanência da batalha no Battle Royale.",
+   "Além do combate contra o antagonista, o crossover prevê a chegada de trajes inspirados em Gandalf, Aragorn e Legolas na loja de itens do jogo. Até o momento, os valores em V-Bucks e a data de estreia dos pacotes visuais não foram divulgados pela empresa."
+  ],
+  "tipo": "atualizacao",
+  "tags": [
+   "Fortnite",
+   "Epic Games",
+   "O Senhor dos Anéis",
+   "Sauron"
+  ],
+  "publicado_em": "2026-12-27T16:30:03+00:00",
+  "fontes": [
+   {
+    "nome": "Critical Hits",
+    "link": "https://criticalhits.com.br/games/sauron-chega-a-fortnite-como-chefe-em-31-de-dezembro/"
+   },
+   {
+    "nome": "GameHall",
+    "link": "https://gamehall.com.br/fortnite-sauron-chefe-um-anel-31-dezembro/"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://criticalhits.com.br/wp-content/uploads/2026/12/sauron-chega-a-fortnite-como-chefe-em-31-de-dezembro-featured.webp",
+   "credito": "Critical Hits",
+   "link": "https://criticalhits.com.br/games/sauron-chega-a-fortnite-como-chefe-em-31-de-dezembro/"
+  },
+  "titulo_fonte": "Sauron chega a Fortnite como chefe em 31 de dezembro",
+  "conferida_por": 2,
+  "ia": "gemini"
+ },
+ {
+  "id": "michael-jai-white-critica-jogos-na-vida-adulta-e-chama-habito-de-tempo-072c33ef",
+  "editoria": "mundo",
+  "titulo": "Michael Jai White critica jogos na vida adulta e chama hábito de 'tempo perdido'",
+  "linha_fina": "Ator que está no elenco de GTA 6 gerou polêmica ao dar sua opinião sobre adultos que jogam videogame.",
+  "corpo": [
+   "O ator Michael Jai White, que faz parte do elenco do aguardado Grand Theft Auto VI, causou controvérsia ao compartilhar sua visão sobre a comunidade gamer. Durante declarações recentes, ele afirmou que adultos dedicarem seu tempo a videogames é uma perda de tempo.",
+   "A fala do artista repercutiu rapidamente entre os jogadores na internet. Apesar de estar diretamente envolvido em uma das maiores produções da indústria dos games, o ator demonstrou uma visão crítica sobre o consumo de jogos eletrônicos por públicos mais velhos."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "GTA 6",
+   "Michael Jai White",
+   "Grand Theft Auto VI",
+   "Rockstar Games",
+   "Polêmica"
+  ],
+  "publicado_em": "2026-12-27T16:31:36+00:00",
+  "fontes": [
+   {
+    "nome": "Nacionale",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSE8zYkJxUEFpR2VxSGRwVW5TdnhjM3JoWHZmWDNnbGh6NDdJRlpCUk5ydmdtOFo2bTRLZXlxanU1alh1c3JrZG1fcFpVZ1FQQkx4UkdwLW5QVHhNbUNXakoyX2tVT1I4OXhkOGtYNGJvdjgzOU1rNkxrbXpaMUpRSDZlYVFhaGoxZmZvRVVSVjF2cUZiaWctaEU3RC1IWkFxaEV3WFVEVWZGMUJreDltQ3lxOUZNd2Q4aWc?oc=5"
+   },
+   {
+    "nome": "Forbes",
+    "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNTXJiNEZxS2EtTkc2UW9NYWQ3TUNheTU1dGZ0amFEZHBmbUh4UHRVUUJXV2V2UjhxSjJHMTRzYlRxRUg2anl5SlhVbUhxZERSYlFZZmtRLWRxOXdQN29QY3l6RjlpVDd5cWpjazhhWHkycWtZZ2pLbGc4SC1Hc3dIekljRXEwVlptWTZVSWV6enEzcDB2RzlnNVdEb01QUVl5MEhNYWlGMzhaT3pUcGpnTlY4X2dCMlk1RlJEZ3dabnZOWTl4NmZ5TXBLbGdBQi1kdFZkODdsZnNfUHlDVVFwNDBuakFmN2JYRFNqaFBtVWNNeFI5MkR2QUFrT1BOU1lvNUdzejJxam0?oc=5"
+   }
+  ],
+  "cartas": [],
+  "imagem": null,
+  "titulo_fonte": "What did Michael Jai White say about video games? The GTA 6 actor called adult gaming 'wasted time'",
+  "conferida_por": 2,
+  "ia": "gemini"
+ },
+ {
+  "id": "ex-chefao-do-playstation-diz-que-xbox-precisa-recuperar-forcas-para-be-27de70a7",
+  "editoria": "mundo",
+  "titulo": "Ex-chefão do PlayStation diz que Xbox precisa recuperar forças para beneficiar o mercado",
+  "linha_fina": "Shawn Layden defende que uma rivalidade forte entre consoles estimula todas as empresas a evoluírem.",
+  "corpo": [
+   "Shawn Layden, ex-líder da Sony Interactive Entertainment, defendeu recentemente que a indústria de games precisa de uma disputa mais acirrada entre as grandes marcas. Para ele, uma concorrência saudável traz benefícios diretos aos jogadores e ajuda as próprias empresas a alcançarem um nível melhor.",
+   "Durante sua participação no podcast Kit and Krysta, o executivo comentou que nunca enxergou a rivalidade entre consoles como uma tentativa de fazer o adversário perder, mas sim como um incentivo mútuo de superação. Segundo Layden, falta atualmente no setor uma grande rivalidade no estilo de clássicos duelos do esporte.",
+   "Ao analisar o cenário atual, o ex-executivo pontuou que a Nintendo costuma atuar em uma dinâmica própria, enquanto PlayStation e Xbox historicamente disputaram o mesmo espaço direto. Diante desse panorama, ele torce para que a marca da Microsoft recupere sua força competitiva e volte a ser um grande rival para a Sony, fortalecendo ambas no processo.",
+   "A marca Xbox passou por reestruturações recentes após mudanças em sua liderança no início do ano. Os ajustes internos resultaram em cortes de pessoal, alienação de estúdios, mudanças na estratégia de jogos exclusivos e a criação da divisão Xbox Pictures para focar em adaptações para o cinema e a televisão."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "PlayStation",
+   "Xbox",
+   "Sony",
+   "Microsoft",
+   "Indústria"
+  ],
+  "publicado_em": "2026-12-27T16:33:34+00:00",
+  "fontes": [
+   {
+    "nome": "GamesRadar",
+    "link": "https://www.gamesradar.com/platforms/xbox-series-x/ex-playstation-boss-wants-xbox-to-get-its-mojo-back-because-the-competition-will-be-good-for-sony-that-will-make-both-of-them-stronger/"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://cdn.mos.cms.futurecdn.net/RKDGUuF44k94Zony2NSYha-1920-80.jpg",
+   "credito": "GamesRadar",
+   "link": "https://www.gamesradar.com/platforms/xbox-series-x/ex-playstation-boss-wants-xbox-to-get-its-mojo-back-because-the-competition-will-be-good-for-sony-that-will-make-both-of-them-stronger/"
+  },
+  "titulo_fonte": "Ex-PlayStation boss wants Xbox to get \"its mojo back\" because the competition will be good for Sony",
+  "conferida_por": 1,
+  "ia": "gemini"
+ },
+ {
+  "id": "ruler-compara-novo-suporte-da-gen-g-a-keria-daa3e7de",
+  "editoria": "brasil",
+  "titulo": "Ruler compara novo suporte da Gen.G a Keria",
+  "linha_fina": "Jogador da T1 diz que o futuro suporte da equipe sul‑coreana lembra o estilo da Keria antes da LCK 2027",
+  "corpo": [
+   "Em entrevista concedida pouco antes da abertura da LCK 2027, Ruler, mid laner da T1, comentou que o próximo suporte da Gen.G lhe traz lembranças da jogada de Keria, uma das principais referências da rota. O jogador destacou sem revelar detalhes que as habilidades do futuro campeão parecem espelhar o ritmo e a utilidade que Keria costuma oferecer em partidas de alto nível.",
+   "A observação de Ruler alimenta a curiosidade da comunidade, já que a Gen.G ainda não divulgou oficialmente quem será o novo suporte nem as características do campeão. Comparar o estilo ao de Keria sugere um enfoque em controle de visão, utilidade em teamfights e mobilidade, atributos que costumam definir os melhores suportes do meta atual.",
+   "Até o momento, nada foi confirmado pela Gen.G ou pela Riot Games. Assim, a declaração de Ruler deve ser tratada como um rumor de pré‑temporada, que poderá ser validado ou descartado quando a equipe revelar oficialmente seu elenco para a próxima temporada da LCK."
+  ],
+  "tipo": "rumor",
+  "tags": [
+   "league of legends",
+   "lck",
+   "gen.g",
+   "ruler"
+  ],
+  "publicado_em": "2026-12-27T16:33:42+00:00",
+  "fontes": [
+   {
+    "nome": "Mais Esports",
+    "link": "https://maisesports.com.br/lol-me-lembra-um-pouco-o-keria-diz-ruler-sobre-novo-suporte-da-geng"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://media.maisesports.com.br/cloud_t1_academy_2026_a4acafe136.png",
+   "credito": "Mais Esports",
+   "link": "https://maisesports.com.br/lol-me-lembra-um-pouco-o-keria-diz-ruler-sobre-novo-suporte-da-geng"
+  },
+  "titulo_fonte": "LoL: \"Me lembra um pouco o Keria\", diz Ruler sobre novo suporte da Gen.G",
+  "conferida_por": 1,
+  "ia": "groq"
+ },
+ {
+  "id": "diretor-de-ffvii-remake-diz-que-os-personagens-sao-sua-familia-e-nao-t-310b88de",
+  "editoria": "mundo",
+  "titulo": "Diretor de FFVII Remake diz que os personagens são sua 'família' e não tem favorito",
+  "linha_fina": "Naoki Hamaguchi revela o vínculo emocional com Cloud, Aerith, Tifa e companhia após 12 anos no projeto.",
+  "corpo": [
+   "Na entrevista concedida ao Game Informer, Naoki Hamaguchi, diretor de Final Fantasy VII Revelation, explicou que não consegue apontar um personagem preferido da saga porque, para ele, os membros do grupo são como família.",
+   "Com 45 anos, Hamaguchi destacou que dedicou cerca de 12 anos ao remake, o que representa cerca de um quarto ou um terço da sua vida, e que essa proximidade afetiva impede comparações do tipo “quem é a mãe ou o pai?”.",
+   "Ele lembrou que Final Fantasy VII Revelation encerrará a ambiciosa recontagem da história no próximo ano, e que, após esse ciclo, pretende aceitar um novo desafio em outro RPG – seja dentro da franquia Final Fantasy ou em um IP totalmente diferente, o que ele descreve como empolgante.",
+   "Hamaguchi também revelou que está na 51ª vez jogando FFVII, tendo completado a versão original quatro ou cinco vezes, o que demonstra o quanto o universo do jogo está enraizado em sua identidade profissional."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "Final Fantasy VII",
+   "Square Enix",
+   "RPG",
+   "Remake",
+   "FFVII Revelation"
+  ],
+  "publicado_em": "2026-12-27T16:58:54+00:00",
+  "fontes": [
+   {
+    "nome": "GamesRadar",
+    "link": "https://www.gamesradar.com/games/final-fantasy/final-fantasy-7-remake-lead-cant-pick-a-favorite-character-because-its-like-being-asked-do-you-like-mom-or-dad-better/"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://cdn.mos.cms.futurecdn.net/dvrNTyjGddxAzLQ6mKc8rS-1920-80.jpg",
+   "credito": "GamesRadar",
+   "link": "https://www.gamesradar.com/games/final-fantasy/final-fantasy-7-remake-lead-cant-pick-a-favorite-character-because-its-like-being-asked-do-you-like-mom-or-dad-better/"
+  },
+  "titulo_fonte": "Final Fantasy 7 Remake lead can't pick a favorite character because they're like \"family\"",
+  "conferida_por": 1,
+  "ia": "groq"
+ },
+ {
   "id": "13z-the-zodiac-trials-chega-em-janeiro-de-2027-com-legendas-em-portugu-6342c013",
   "editoria": "brasil",
   "titulo": "13Z: The Zodiac Trials chega em janeiro de 2027 com legendas em português",
