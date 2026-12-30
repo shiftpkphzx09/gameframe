@@ -1,5 +1,41 @@
 [
  {
+  "id": "generative-ai-o-debate-que-agita-a-industria-de-games-9aa0a78d",
+  "editoria": "mundo",
+  "titulo": "Generative AI: o debate que agita a indústria de games",
+  "linha_fina": "Especialistas analisam o impacto da IA generativa na criação de jogos.",
+  "corpo": [
+   "Um artigo da Edge, reprisado no GamesRadar+, trouxe à tona o que alguns descrevem como uma revolução – a inserção da IA generativa nos processos criativos dos videogames. O título provocativo \"This is f**king insane\" resume a mistura de entusiasmo e apreensão que o tema tem gerado entre desenvolvedores e analistas.",
+   "Segundo o pesquisador Dr. Mike Cook, da King's College London, a IA generativa ainda não tem definição clara porque o termo surgiu mais como estratégia de marketing do que como categoria científica. Ele a descreve como um conjunto de sistemas de aprendizado de máquina em larga escala, alimentados por enormes volumes de dados, capazes de executar tarefas variadas – de texto a arte ou áudio – sem serem focados em um único objetivo.",
+   "O setor está polarizado. Enquanto Clint Hocking critica a ideia de substituir criadores humanos, chamando-a de \"ameaça existencial\" à arte, outros, como Mike Verdu, lamentam a estagnação da indústria e veem na IA uma ferramenta que pode impulsionar a inovação. Essa divisão reflete não apenas questões técnicas, mas também debates éticos, morais e comerciais.",
+   "Além das dúvidas sobre qualidade, a discussão inclui preocupações ambientais decorrentes do consumo energético dos grandes modelos, bem como implicações legais ao treinar sistemas com material protegido por direitos autorais. O consenso, embora ainda distante, aponta que a tecnologia chegou e a comunidade precisa decidir não só se pode, mas se deve ser adotada amplamente."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "ai",
+   "game development",
+   "industry",
+   "generative-ai",
+   "games"
+  ],
+  "publicado_em": "2026-12-30T01:03:08+00:00",
+  "fontes": [
+   {
+    "nome": "GamesRadar",
+    "link": "https://www.gamesradar.com/games/this-is-f-king-insane-what-does-generative-ai-mean-for-video-game-development/"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://cdn.mos.cms.futurecdn.net/A7XEPGWbDZmaQWcMWk2X7T-1920-80.jpg",
+   "credito": "GamesRadar",
+   "link": "https://www.gamesradar.com/games/this-is-f-king-insane-what-does-generative-ai-mean-for-video-game-development/"
+  },
+  "titulo_fonte": "\"This is f**king insane\": What does generative-AI mean for video game development?",
+  "conferida_por": 1,
+  "ia": "groq"
+ },
+ {
   "id": "pokemon-tcg-colecao-flowing-fists-revela-quatro-novas-cartas-promocion-884ed8d1",
   "editoria": "cards",
   "titulo": "Pokémon TCG: Coleção Flowing Fists revela quatro novas cartas promocionais foil",
