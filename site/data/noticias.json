@@ -1,5 +1,394 @@
 [
  {
+  "id": "programador-usa-ia-para-zerar-super-mario-bros-em-menos-de-um-minuto-bf8696d8",
+  "editoria": "brasil",
+  "titulo": "Programador usa IA para zerar Super Mario Bros. em menos de um minuto",
+  "linha_fina": "Com auxílio de ferramentas de inteligência artificial, falha de memória leva aos créditos finais direto da fase 1-2.",
+  "corpo": [
+   "O clássico Super Mario Bros. foi finalizado em apenas 56,8 segundos graças a uma falha de memória encontrada pelo programador Mikola Lysenko. Curiosamente, a façanha surgiu enquanto ele tentava provar que era impossível bater a marca de 4 minutos e 54,265 segundos sem explorar falhas estruturais desse tipo. A demonstração, feita em corrida assistida por ferramentas (TAS) via emulador, foi divulgada no Natal e atinge a tela de encerramento já na fase 1-2.",
+   "Para investigar brechas na memória gráfica do jogo, Lysenko utilizou os modelos Gemini 4 Neon, Claude Opus 5.6 e Astra 6.3. O método faz o console interpretar os comandos dos botões como se fossem instruções de programação, acionando a mensagem que tradicionalmente encerra o mundo 8-4. A precisão necessária é extrema: Mario precisa pegar uma moeda exatos 14 quadros antes de quebrar um bloco específico. Pouco depois, outro membro da comunidade, chamado Elián, ajustou a rota em 27 quadros e reduziu a marca para 56,390 segundos.",
+   "Apesar do youtuber Alyosha ter mostrado que o truque funciona até no hardware original do NES, a técnica não afeta as disputas tradicionais feitas em tempo real. A sequência programada exige pressionar as direções 'cima' e 'baixo' simultaneamente durante os últimos sete quadros, algo inviável em um controle padrão de NES. O speedrunner Summoning Salt comentou na rede X que a expectativa é que corridas focadas nesse glitch recebam uma categoria exclusiva."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "Super Mario Bros.",
+   "NES",
+   "Nintendo",
+   "Speedrun"
+  ],
+  "publicado_em": "2026-12-31T17:23:10+00:00",
+  "fontes": [
+   {
+    "nome": "Critical Hits",
+    "link": "https://criticalhits.com.br/games/programador-usa-glitch-e-ia-para-zerar-super-mario-bros-em-568-segundos/"
+   },
+   {
+    "nome": "GameVicio",
+    "link": "https://www.gamevicio.com/noticias/2026/12/ia-glitch-super-mario-bros-56-segundos/"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://criticalhits.com.br/wp-content/uploads/2026/12/programador-usa-glitch-e-ia-para-zerar-super-mario-bros-em-568-segundos-featured.webp",
+   "credito": "Critical Hits",
+   "link": "https://criticalhits.com.br/games/programador-usa-glitch-e-ia-para-zerar-super-mario-bros-em-568-segundos/"
+  },
+  "titulo_fonte": "Programador usa glitch e IA para zerar Super Mario Bros. em 56,8 segundos",
+  "conferida_por": 2,
+  "ia": "gemini"
+ },
+ {
+  "id": "oficinas-gratuitas-de-games-e-conteudo-digital-abrem-inscricoes-b0d7518b",
+  "editoria": "brasil",
+  "titulo": "Oficinas gratuitas de games e conteúdo digital abrem inscrições",
+  "linha_fina": "Iniciativa voltada à capacitação tecnológica oferece vagas gratuitas para cursos na área de jogos.",
+  "corpo": [
+   "Interessados em ingressar na área de desenvolvimento de jogos e produção de conteúdo contam com novas oportunidades de formação. A Secretaria de Ciência e Tecnologia abriu inscrições para oficinas gratuitas voltadas ao setor de games e criação digital.",
+   "A iniciativa do projeto High Tech Course visa capacitar novos talentos de forma gratuita, oferecendo atividades práticas focadas tanto no universo dos jogos eletrônicos quanto na produção para plataformas digitais."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "Indústria BR",
+   "Cursos",
+   "Desenvolvimento",
+   "Brasil"
+  ],
+  "publicado_em": "2026-12-31T17:25:24+00:00",
+  "fontes": [
+   {
+    "nome": "PDNews",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOa2tZZk1YT1ZaZDU0QkluUGRQaGJjUlA0UmhZLVpKUmxLbzBnQXVNQzA4SE13Z0JLTVNjQzVRckpVYTZfLWxqWXotM1Q2SEMwc0FMbHJMajk5azJWdnExZVRhT2pzbEhnZnl2U18xLTZ1dHkzSmRFaFNwMzBONlN4ZlFXUUZncHZZVHN0NGUxTUl5UlI0ZjhQekltRFFobGo1RVU2UWJtRkJDOUJLQVh2SlVBT2thU0ktSDFuUFZmMTNPSkxTX2xtWkZjcU8zRFVCNGN3bzNMRQ?oc=5"
+   },
+   {
+    "nome": "Agência Brasília",
+    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQbkZ0Smw2OW1IWi0tZVF0dzhCbFZQb2duZEU5WndXVnZmRFp1NVhoX3BJNk95Y3o3RFMxVGw4WTFpVmpKZ0xYYTFvWFdmR2liRk1rbTI0YVdYQmVpRWZWWEEzeG1rdThzTmJWdk8zQmtJWTRXN3FxTXNvdnYwV3JoTVktYllaNkhTckd6R1o2X0RleUFKak1vMHVnNklibDdzQ1NQQkdjemZabG1pZmptTS1mSl9nZUFjNlFtWFhkalhMUjY2RnNqdlZCdTI2ZThrNjZsSVRIYW1pWXgwdEs4WHd3eXFVTnFD?oc=5"
+   }
+  ],
+  "cartas": [],
+  "imagem": null,
+  "titulo_fonte": "Secretaria de Ciência e Tecnologia abre inscrições para oficinas gratuitas de games e conteúdo digital",
+  "conferida_por": 2,
+  "ia": "gemini"
+ },
+ {
+  "id": "mod-gratuito-traz-path-tracing-e-dlss-5-para-nier-automata-no-pc-1583b4bd",
+  "editoria": "brasil",
+  "titulo": "Mod gratuito traz Path Tracing e DLSS 5 para NieR: Automata no PC",
+  "linha_fina": "Projeto feito por fã reformula a iluminação do clássico da PlatinumGames e adiciona recursos gráficos avançados.",
+  "corpo": [
+   "Quase dez anos após seu lançamento original, NieR: Automata recebeu um mod gratuito para PC focado em retrabalhar completamente a iluminação do jogo. Criada pelo modder Swiftlyx e disponibilizada no Nexus Mods, a modificação adiciona suporte a Path Tracing — a forma mais avançada de Ray Tracing —, além de compatibilidade com DLSS 5 e geração de quadros.",
+   "O mod funciona na versão do jogo disponível no Steam e faz com que elementos como sol, céu, lâmpadas, telas e fogo passem a emitir luz real, que rebate nas superfícies do cenário. As texturas, modelos e personagens mantêm o trabalho original da PlatinumGames, mas ganham melhorias como sombreamento ajustado e uma opção de cabelo fio a fio para 2B, 9S e A2.",
+   "Para rodar a tecnologia de Path Tracing, é necessária uma placa de vídeo com suporte a Ray Tracing por hardware (GeForce, Radeon ou Intel Arc). O criador testou a novidade em uma RTX 5070 Ti, mas implementou compatibilidade com FSR e XeSS para outras marcas. Jogadores com placas antigas também se beneficiam de ajustes leves que funcionam sem Ray Tracing, como sombras de sol mais suaves e oclusão de ambiente aprimorada.",
+   "Apesar do incremento visual e da geração de quadros, o jogo permanece travado internamente a 60 FPS para evitar problemas na física e nas mecânicas. O mod permite alternar entre os novos gráficos e o visual original em tempo real durante a partida pressionando a tecla F11."
+  ],
+  "tipo": "atualizacao",
+  "tags": [
+   "NieR Automata",
+   "PC",
+   "Mods",
+   "Nvidia",
+   "Path Tracing"
+  ],
+  "publicado_em": "2026-12-31T17:34:46+00:00",
+  "fontes": [
+   {
+    "nome": "Adrenaline",
+    "link": "https://www.adrenaline.com.br/games/nier-automata-mod-path-tracing-dlss-5/"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/nier-automata-mod-path-tracing-dlss-5-10.jpg",
+   "credito": "Adrenaline",
+   "link": "https://www.adrenaline.com.br/games/nier-automata-mod-path-tracing-dlss-5/"
+  },
+  "titulo_fonte": "Quase 10 anos depois, NieR: Automata ganha nova vida com Path Tracing e DLSS 5",
+  "conferida_por": 1,
+  "ia": "gemini"
+ },
+ {
+  "id": "russia-declara-4a-games-como-indesejavel-a-poucas-semanas-do-lancament-79dbf152",
+  "editoria": "mundo",
+  "titulo": "Rússia declara 4A Games como 'indesejável' a poucas semanas do lançamento de Metro 2039",
+  "linha_fina": "Decisão do governo russo pode criminalizar a compra e a transmissão dos jogos do estúdio no país.",
+  "corpo": [
+   "A Procuradoria-Geral da Rússia classificou a 4A Games, desenvolvedora da franquia Metro, como uma organização \"indesejável\". Com a decisão, o estúdio com sede em Malta foi incluído no registro oficial do país. Nenhuma justificativa formal foi apresentada pelas autoridades russas para a medida.",
+   "A classificação traz consequências severas no território russo: advogados alertam que qualquer pessoa que participe ou financie o trabalho do estúdio — o que pode incluir a compra ou a transmissão online de seus jogos — corre o risco de ser processada. O movimento é semelhante ao que ocorreu com a GSC Game World em 2025. Como reflexo imediato, Metro 2039 já foi removido da pré-venda na loja digital russa Rostelecom, após queixas de blogueiros pró-guerra sobre o apoio da desenvolvedora à Ucrânia e a ausência de dublagem ou legendas em russo no game.",
+   "Fundada em Kiev no ano de 2005 por ex-funcionários da GSC Game World, a 4A Games transferiu sua sede para Malta em 2014, embora a maior parte de sua equipe continue baseada na Ucrânia. O estúdio já declarou que a invasão russa influenciou diretamente a narrativa do novo título, destacando que a realidade da guerra exigiu uma abordagem diferente para a série. O jogo conta ainda com a participação de Dmitry Glukhovsky, autor dos livros que inspiraram a franquia, que foi condenado à revelia pela justiça russa a oito anos de prisão em 2023.",
+   "Metro 2039 tem lançamento agendado para 4 de fevereiro de 2027 no PlayStation 5, Xbox Series X/S e PC (via Steam, Epic Games Store e aplicativo Xbox)."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "4A Games",
+   "Metro 2039",
+   "PC",
+   "PS5",
+   "Xbox Series X/S"
+  ],
+  "publicado_em": "2026-12-31T17:34:58+00:00",
+  "fontes": [
+   {
+    "nome": "Eurogamer",
+    "link": "https://www.eurogamer.net/metro-2039-4a-games-russia-undesirable-organisation"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://assetsio.gnwcdn.com/metro-2039_qZB5f9I.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "credito": "Eurogamer",
+   "link": "https://www.eurogamer.net/metro-2039-4a-games-russia-undesirable-organisation"
+  },
+  "titulo_fonte": "Russia declares Metro developer 4A Games \"undesirable\" weeks before Metro 2039's release",
+  "conferida_por": 1,
+  "ia": "gemini"
+ },
+ {
+  "id": "remedy-indica-desenvolvimento-de-novo-alan-wake-com-equipe-liderada-po-d1bc6f52",
+  "editoria": "brasil",
+  "titulo": "Remedy indica desenvolvimento de novo Alan Wake com equipe liderada por Sam Lake",
+  "linha_fina": "Diretor de Control Resonant explicou como a divisão de times funciona dentro do estúdio.",
+  "corpo": [
+   "A Remedy Entertainment deu novas pistas sobre o futuro de suas franquias em uma entrevista recente. Durante conversa com o portal RPG Site, Mikael Kasurinen, diretor de Control Resonant, comentou sobre a dinâmica de trabalho no estúdio e reforçou que a empresa mantém equipes separadas para cuidar de suas principais marcas.",
+   "Ao ser questionado sobre a participação de Sam Lake na produção de Control Resonant, Kasurinen explicou que enquanto seu foco está em Control, o trabalho de Lake é totalmente voltado para Alan Wake. Segundo o diretor, ambos atuam como diretores criativos e mantêm o universo compartilhado dos jogos alinhado, mas cada projeto é tocado por um time independente.",
+   "Apesar de a declaração sinalizar a existência de um projeto ativamente liderado por Sam Lake para Alan Wake, a Remedy não fez nenhum anúncio oficial de uma nova sequência. A expectativa é que o estúdio foque seus próximos esforços de divulgação e novidades em Control Resonant antes de revelar qualquer outro título."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "Remedy",
+   "Alan Wake",
+   "Control Resonant",
+   "Sam Lake"
+  ],
+  "publicado_em": "2026-12-31T17:38:09+00:00",
+  "fontes": [
+   {
+    "nome": "Adrenaline",
+    "link": "https://www.adrenaline.com.br/games/remedy-praticamente-confirma-um-novo-alan-wake-em-entrevista/"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/alan-wake-novo-remedy-entrevista.jpg",
+   "credito": "Adrenaline",
+   "link": "https://www.adrenaline.com.br/games/remedy-praticamente-confirma-um-novo-alan-wake-em-entrevista/"
+  },
+  "titulo_fonte": "Remedy praticamente confirma um novo Alan Wake em entrevista",
+  "conferida_por": 1,
+  "ia": "gemini"
+ },
+ {
+  "id": "desenvolvedores-de-gta-4-riram-de-sugestao-para-copiar-dirigibilidade-59699cb7",
+  "editoria": "mundo",
+  "titulo": "Desenvolvedores de GTA 4 riram de sugestão para copiar dirigibilidade de San Andreas",
+  "linha_fina": "Antigo diretor técnico contou que a equipe preferiu buscar inspiração no clássico Driver a manter o estilo do PS2.",
+  "corpo": [
+   "A transição da franquia Grand Theft Auto para a geração do PlayStation 3 e Xbox 360 exigiu grandes inovações por parte da Rockstar. No entanto, o estilo de pilotagem de Grand Theft Auto IV quase tomou um rumo diferente devido a cobranças internas da executiva da empresa em Nova York.",
+   "Em participação no podcast Digital Foundry Retro Super Show, Obbe Vermeij, ex-diretor técnico da Rockstar, revelou que a diretoria queria que os veículos fossem mais fáceis de pilotar, pedindo que a física lembrasse a de Grand Theft Auto: San Andreas. Segundo Vermeij, a equipe de desenvolvimento chegou a testar o jogo do PS2 a pedido do produtor, mas acabou rindo da sugestão após poucos segundos e retornou aos seus trabalhos por considerar a dirigibilidade antiga dura e artificial demais para a nova era.",
+   "Em vez de seguir o modelo de San Andreas, os produtores buscaram inspiração no jogo Driver, lançado em 1999. A intenção era entregar um comportamento de veículos mais pesado e próximo da realidade, escolha que acabou definindo a identidade única que os fãs encontraram em Grand Theft Auto IV."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "Grand Theft Auto IV",
+   "Rockstar Games",
+   "Driver",
+   "GTA San Andreas",
+   "Bastidores"
+  ],
+  "publicado_em": "2026-12-31T17:38:29+00:00",
+  "fontes": [
+   {
+    "nome": "GamesRadar",
+    "link": "https://www.gamesradar.com/games/grand-theft-auto/gta-4-devs-were-told-to-make-driving-feel-more-like-san-andreas-but-laughed-off-the-idea-in-seconds-lead-says-it-doesnt-feel-like-a-real-car-at-all-its-completely-fudged/"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://cdn.mos.cms.futurecdn.net/WkWmmscMfMBd6oAvbphYsf-1920-80.jpg",
+   "credito": "GamesRadar",
+   "link": "https://www.gamesradar.com/games/grand-theft-auto/gta-4-devs-were-told-to-make-driving-feel-more-like-san-andreas-but-laughed-off-the-idea-in-seconds-lead-says-it-doesnt-feel-like-a-real-car-at-all-its-completely-fudged/"
+  },
+  "titulo_fonte": "GTA 4 devs were told to make driving more like San Andreas, but laughed the idea off, lead says",
+  "conferida_por": 1,
+  "ia": "gemini"
+ },
+ {
+  "id": "raffine-volta-a-brilhar-no-standard-celebra-mtggoldfish-d7e1e9af",
+  "editoria": "cards",
+  "titulo": "Raffine volta a brilhar no Standard, celebra MTGGoldfish",
+  "linha_fina": "Autor da Single Scoop demonstra entusiasmo ao retomar a carta que antes dominava o formato.",
+  "corpo": [
+   "A MTGGoldfish publicou, no dia 31 de dezembro de 2026, um texto na seção Single Scoop em que o autor declara estar ansioso para jogar novamente com Raffine, carta que já chegou a dominar o formato Standard em ciclos anteriores.",
+   "O comentário destaca o retorno de Raffine ao cenário competitivo, sinalizando que os jogadores podem esperar novas interações e estratégias envolvendo a peça que antes era referência de força no Standard.",
+   "A matéria não traz detalhes adicionais sobre mudanças na impressão ou em listas de banimento, limitando‑se a expressar o entusiasmo do autor com a reemergência da carta."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "magic",
+   "mtggoldfish",
+   "standard"
+  ],
+  "publicado_em": "2026-12-31T17:43:09+00:00",
+  "fontes": [
+   {
+    "nome": "MTGGoldfish",
+    "link": "https://www.mtggoldfish.com/articles/single-scoop-oh-how-i-ve-missed-raffine"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://images1.mtggoldfish.com/featured_images/11880/raffine_featured.webp",
+   "credito": "MTGGoldfish",
+   "link": "https://www.mtggoldfish.com/articles/single-scoop-oh-how-i-ve-missed-raffine"
+  },
+  "titulo_fonte": "Single Scoop: Oh How I've Missed Raffine",
+  "conferida_por": 1,
+  "ia": "groq"
+ },
+ {
+  "id": "gsc-lanca-teaser-de-ano-novo-que-aponta-para-proximo-capitulo-de-stalk-059d3b57",
+  "editoria": "mundo",
+  "titulo": "GSC lança teaser de Ano Novo que aponta para próximo capítulo de Stalker 2 em 2027",
+  "linha_fina": "Vídeo de cinco minutos mostra três stalkers ao redor de uma fogueira e termina com a mensagem \"Monolith, hear my words\" e a data 2027.",
+  "corpo": [
+   "A desenvolvedora GSC Game World divulgou um teaser de Ano Novo para Stalker 2: Heart of Chornobyl, oferecendo um vislumbre do próximo capítulo da série. O vídeo de cinco minutos não contém gameplay tradicional; em vez disso, foca em três stalkers reunidos ao redor de uma fogueira nas ruínas da Zona. No final, uma voz distorcida pronuncia \"Monolith, hear my words\" antes de aparecer o número \"2027\" na tela.",
+   "Na descrição do vídeo, a GSC escreveu que a sequência faz parte de uma tradição da empresa de compartilhar “uma pista do próximo capítulo” de Stalker 2, mas não revelou detalhes sobre a forma ou a data exata de lançamento. A mensagem deixa em aberto o que os fãs podem esperar do próximo conteúdo.",
+   "A comunidade já começou a vasculhar possíveis pistas ocultas no teaser, apontando que a duração de cinco minutos e 18 segundos poderia ser um indício de um lançamento em maio, embora isso ainda seja pura especulação. Até o momento, a desenvolvedora não confirmou nenhuma data oficial.",
+   "Vale lembrar que a GSC já usou o final do ano para insinuar novidades antes; no dezembro passado, a mensagem de Ano Novo prometeu uma \"grande atualização para uma nova versão do Unreal Engine 5, tornando a Zona ainda mais estável e deslumbrante\". Além disso, no início do ano, o fundador Sergiy Grygorovych alegou que a Microsoft teria pago uma quantia significativa para tornar o título um exclusivo temporário para Xbox, alegação que a própria GSC refutou posteriormente."
+  ],
+  "tipo": "rumor",
+  "tags": [
+   "stalker",
+   "gsc game world",
+   "unreal engine 5"
+  ],
+  "publicado_em": "2026-12-31T17:45:21+00:00",
+  "fontes": [
+   {
+    "nome": "Eurogamer",
+    "link": "https://www.eurogamer.net/stalker-2-next-chapter-teaser-2027-monolith"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://assetsio.gnwcdn.com/Screenshot-2026-12-31-at-15.01.50.png?width=690&quality=85&format=jpg&auto=webp",
+   "credito": "Eurogamer",
+   "link": "https://www.eurogamer.net/stalker-2-next-chapter-teaser-2027-monolith"
+  },
+  "titulo_fonte": "Stalker 2's next chapter teased in cryptic New Year video pointing to 2027",
+  "conferida_por": 1,
+  "ia": "groq"
+ },
+ {
+  "id": "zenless-zone-zero-revela-novos-personagens-e-atualizacao-v3-5-para-202-74bfe770",
+  "editoria": "mundo",
+  "titulo": "Zenless Zone Zero revela novos personagens e atualização v3.5 para 2027",
+  "linha_fina": "Jogadores veem duas novidades – Cecilia e Hugie – enquanto a competição nos gacha de PS5 esquenta.",
+  "corpo": [
+   "O espaço de jogos gacha para PS5 está mais lotado que nunca, com a competição em alta. Depois do lançamento bem recebido de Silver Palace e com a tão aguardada Ananta a pouco mais de duas semanas, os títulos free‑to‑play disputam cada minuto de atenção dos jogadores.",
+   "Zenless Zone Zero (ZZZ) aproveitou a ocasião para divulgar seu próximo elenco de personagens antes da chegada da atualização v3.5, prevista para 13 de janeiro. Embora a série normalmente traga grandes mudanças anuais – novos ambientes, mecânicas e personagens – esta atualização ainda não traz novidades de grande porte, servindo mais como um teaser para o que está por vir em 2027.",
+   "A atualização v3.5 inclui duas novas personagens jogáveis: a musicista Cecilia, que chega até com um traje de biquíni, e o repórter de jornal Hugie, cuja jogabilidade parece ser bastante singular e promissora.",
+   "O patch também coincide com o Ano Novo Chinês, trazendo a celebração anual do Gilded Carrot Day. O evento oferece recompensas abundantes e minijogos, porém a narrativa fica mais leve após o encerramento do arco Roscaelifer na atualização anterior.",
+   "HoYoverse, desenvolvedora de ZZZ, espera manter a comunidade engajada ao sugerir o que está reservado para 2027, enquanto a disputa entre títulos gacha continua a se intensificar."
+  ],
+  "tipo": "atualizacao",
+  "tags": [
+   "Zenless Zone Zero",
+   "PS5",
+   "gacha",
+   "HoYoverse",
+   "atualizacao"
+  ],
+  "publicado_em": "2026-12-31T17:46:06+00:00",
+  "fontes": [
+   {
+    "nome": "Push Square",
+    "link": "https://www.pushsquare.com/news/2026/12/zenless-zone-zero-teases-its-new-cast-of-characters-as-competition-hots-up-in-2027"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://images.pushsquare.com/8772de5f5f23e/large.jpg",
+   "credito": "Push Square",
+   "link": "https://www.pushsquare.com/news/2026/12/zenless-zone-zero-teases-its-new-cast-of-characters-as-competition-hots-up-in-2027"
+  },
+  "titulo_fonte": "Zenless Zone Zero Teases Its New Cast of Characters as Competition Hots Up in 2027",
+  "conferida_por": 1,
+  "ia": "groq"
+ },
+ {
+  "id": "slitterhead-e-dead-island-2-recebem-classificacao-para-switch-2-5f21ad7b",
+  "editoria": "mundo",
+  "titulo": "Slitterhead e Dead Island 2 recebem classificação para Switch 2",
+  "linha_fina": "Dois cult games obtêm aprovação oficial para o novo console da Nintendo.",
+  "corpo": [
+   "Dois títulos pouco convencionais ganharam recentemente classificação na agência de classificação de Taiwan para o ainda não lançado Switch 2, conforme apontado em postagens do subreddit GamingLeaksAndRumors e NintendoSwitch2. Os registros indicam que a Nintendo está considerando levar essas obras ao seu próximo console, apesar da expectativa de que a lista de ports seja mais conservadora.",
+   "Slitterhead, desenvolvido pela Bokeh Head Studio, aparece como o primeiro título a ser avaliado. O jogo, lançado em 2022, foi co‑direcionado por Keiichiro Toyama – o criador de Silent Hill e Gravity Rush – e gira em torno de troca de corpos e combate à base de sangue. Recebeu críticas mistas na época, mas o envolvimento de Toyama gera curiosidade sobre uma possível releitura no Switch 2.",
+   "O segundo jogo listado é Dead Island 2, sequência da série de zumbis que demorou nove anos para chegar ao mercado depois do anúncio em 2014. A classificação foi observada por um usuário do subreddit NintendoSwitch2. O título oferece áreas abertas para enfrentar hordas de mortos‑vivos de forma criativa, e apesar dos problemas de desenvolvimento, foi bem‑recebido e considerado subestimado por parte da comunidade.",
+   "Ambos são considerados “cult” e, segundo a cobertura da Push Square citada na matéria original, podem ser adições bem‑vindas ao catálogo do Switch 2, ampliando o leque de experiências para o console da Nintendo."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "Nintendo",
+   "Switch 2",
+   "Slitterhead",
+   "Dead Island 2",
+   "Bokeh Head Studio"
+  ],
+  "publicado_em": "2026-12-31T17:47:05+00:00",
+  "fontes": [
+   {
+    "nome": "Nintendo Life",
+    "link": "https://www.nintendolife.com/news/2026/12/silent-hill-creators-body-swapping-horror-has-been-rated-for-switch-2"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://images.nintendolife.com/00ac81a6eeb3a/large.jpg",
+   "credito": "Nintendo Life",
+   "link": "https://www.nintendolife.com/news/2026/12/silent-hill-creators-body-swapping-horror-has-been-rated-for-switch-2"
+  },
+  "titulo_fonte": "Silent Hill Creator's Body-Swapping Horror Has Been Rated For Switch 2",
+  "conferida_por": 1,
+  "ia": "groq"
+ },
+ {
+  "id": "samsung-anuncia-monitores-odyssey-de-ate-57-e-taxa-de-ate-720-hz-ce7fc464",
+  "editoria": "brasil",
+  "titulo": "Samsung anuncia monitores Odyssey de até 57\" e taxa de até 720 Hz",
+  "linha_fina": "Linha de monitores OLED e LCD com painéis QD-OLED de 5ª geração, modos de exibição e parcerias com Razer e JBL.",
+  "corpo": [
+   "A Samsung revelou, ainda esta semana, a próxima geração da família Odyssey, que será exibida na CES 2027. São seis modelos novos, variando de 32 a 57 polegadas, todos focados no público gamer que busca alta taxa de atualização e qualidade de imagem.",
+   "O destaque principal é o Odyssey OLED G8 de 32 polegadas, equipado com o painel QD‑OLED Penta Tandem de quinta geração. O monitor traz o recurso Triple Mode, que permite alternar entre qualidade gráfica, um meio‑termo e desempenho máximo, alcançando até 720 Hz em resoluções mais baixas e 360 Hz em 4K.",
+   "A linha inclui ainda o Odyssey OLED G9 ultrawide de 49 polegadas e duas versões de 45 polegadas desenvolvidas em parceria com a Razer. Esses painéis também usam a tecnologia Penta Tandem, prometendo 20 % mais brilho que a geração anterior e oferecendo até 720 Hz em modo Full HD e 360 Hz em resoluções intermediárias.",
+   "Complementam a série o Odyssey OLED G7 curvo de 42 polegadas, que traz áudio sintonizado pela JBL, e o gigantesco Odyssey Neo G9 de 57 polegadas, LCD 32:9 com taxas de 240 Hz ou 360 Hz dependendo da resolução selecionada.",
+   "A Samsung ainda não informou preços ou datas de disponibilidade no Brasil. Para referência, o modelo anterior de 57 polegadas foi vendido nos EUA por US$2.499, o que corresponde a cerca de R$14.289, indicando que o custo será elevado para o consumidor brasileiro."
+  ],
+  "tipo": "anuncio",
+  "tags": [
+   "Samsung",
+   "Odyssey",
+   "monitores",
+   "gaming",
+   "hardware"
+  ],
+  "publicado_em": "2026-12-31T17:47:41+00:00",
+  "fontes": [
+   {
+    "nome": "Adrenaline",
+    "link": "https://www.adrenaline.com.br/perifericos/samsung-apresenta-monitores-gamer-gigantes-de-ate-57-polegadas-e-taxas-de-ate-720-hz/"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/samsung-apresenta-monitores-gamer-gigantes-de-ate-57-polegadas-e-taxas-de-ate-720-hz-cover.jpg",
+   "credito": "Adrenaline",
+   "link": "https://www.adrenaline.com.br/perifericos/samsung-apresenta-monitores-gamer-gigantes-de-ate-57-polegadas-e-taxas-de-ate-720-hz/"
+  },
+  "titulo_fonte": "Samsung apresenta monitores gamer gigantes de até 57 polegadas e taxas de até 720 Hz",
+  "conferida_por": 1,
+  "ia": "groq"
+ },
+ {
   "id": "another-crab-s-treasure-sai-gratis-na-epic-games-store-nesta-quarta-30-087410d4",
   "editoria": "brasil",
   "titulo": "Another Crab's Treasure sai grátis na Epic Games Store nesta quarta (30/12)",
