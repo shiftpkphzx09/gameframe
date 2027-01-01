@@ -1,5 +1,591 @@
 [
  {
+  "id": "set-de-star-wars-de-magic-the-gathering-gera-preocupacao-entre-fas-de-99bf0aba",
+  "editoria": "cards",
+  "titulo": "Set de Star Wars de Magic: The Gathering gera preocupação entre fãs de outro TCG",
+  "linha_fina": "Novo set de Star Wars está a caminho e deixa fãs de Star Wars: Unlimited apreensivos.",
+  "corpo": [
+   "Magic: The Gathering confirmou que está preparando um novo conjunto temático de Star Wars, programado para ser lançado em breve, conforme reportado por IMDb, DualShockers e ComicBook.com.",
+   "A notícia tem gerado ansiedade entre jogadores de outro jogo de cartas colecionáveis, Star Wars: Unlimited, que expressam preocupação sobre possíveis impactos no cenário competitivo e nas escolhas de coleção.",
+   "Até o momento, nenhuma informação adicional sobre datas, cartas específicas ou mecânicas foi divulgada pelos canais oficiais, deixando a comunidade em expectativa por mais detalhes."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "magic",
+   "star wars",
+   "tcg"
+  ],
+  "publicado_em": "2027-01-01T01:03:36+00:00",
+  "fontes": [
+   {
+    "nome": "IMDb",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9PT1RNbjRVMFpPSzJhUW9TT3RVYUVxRFVFLURwcmw3RnNRbGFlWXZxLTFfeHFLUXhjNEh3NkZNWnVBU1FVT2RTVzJldWtqeFlHMVFCX2p6N0hDX3ZRVy1tTGlCLVN5VzA?oc=5"
+   },
+   {
+    "nome": "DualShockers",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNT0NabXgtUjlsVWFETktDdVQzaHFlclFjc3RBNzdmYmF6emxtX2Y0bk5BN1d4dnRTemp6VHlSOFQ1cnViOW12b3dxblRKTW13TXZhLTFwc1JTOFg2Wk11TlpYVEppbVExQXpHdC1OVzQyc09iVnZSWnl0clhKTUM4M0gyRDNTdkQ0SFIxbllpTGZZeW9zcUkxWkpWa01YbUJucVktVDF3?oc=5"
+   },
+   {
+    "nome": "ComicBook.com",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbF9wblBmNHNRVU82M25ySDlaNW1DOUlaaVF1YjJEOTVBM2R3QVI3MEVFa3ZLcVFqSlJyZlhvRTVCQVVocnlFeEozdF9vRjU2VjVKSnNUS1FvdzF0SDJtb0xLMU1PbVphQWFQSEN6VndBMDNCandaS0RiUlpFSzVva1JuUFJ1X2NjNmg5R1Y1MTlNXzRnYlE?oc=5"
+   }
+  ],
+  "cartas": [],
+  "imagem": null,
+  "titulo_fonte": "Magic: The Gathering’s Upcoming Set Has Star Wars: Unlimited Fans Stressing",
+  "conferida_por": 3,
+  "ia": "groq"
+ },
+ {
+  "id": "concerto-online-celebra-20-anos-de-mother-3-em-27-02-2027-33ab3a37",
+  "editoria": "brasil",
+  "titulo": "Concerto online celebra 20 anos de Mother 3 em 27/02/2027",
+  "linha_fina": "Shogo Sakai tocará músicas da trilogia às 7h (horário de Brasília).",
+  "corpo": [
+   "A Hobonichi Mother Project divulgou que, em 27 de fevereiro de 2027, será transmitido ao vivo o concerto \"The Music of Mother 2027\", uma celebração digital dos 20 anos de Mother 3. O evento, organizado pelos responsáveis pela série, reunirá a trilogia completa – Mother (EarthBound Beginnings), Mother 2 (EarthBound) e Mother 3 – em um único programa musical.",
+   "O compositor Shogo Sakai, que escreveu a trilha sonora de Mother 3, ficará responsável pelos arranjos e pela interpretação das peças. A transmissão ocorrerá às 19h no Japão, o que corresponde a 7h da manhã em Brasília. Até o momento, a organização não revelou a plataforma de streaming nem detalhes sobre ingressos ou acesso para público fora do Japão.",
+   "Mother 3 chegou ao Game Boy Advance em 20 de abril de 2006, exclusivamente no Japão, e nunca recebeu uma versão oficial para o ocidente. O jogo, criado por Shigesato Itoi, segue a história dos irmãos gêmeos Lucas e Claus e é lembrado por seu humor melancólico e narrativa única. O concerto não anuncia nenhum relançamento ou localização, apenas oferece uma oportunidade de reviver a trilogia por meio da música.",
+   "Os fãs brasileiros podem anotar a data na agenda, mas precisarão aguardar novos comunicados oficiais para saber como assistir à transmissão. Vale acompanhar os canais do Hobonichi Mother Project e as redes da Nintendo para receber as informações de acesso assim que forem divulgadas."
+  ],
+  "tipo": "anuncio",
+  "tags": [
+   "Mother 3",
+   "Nintendo",
+   "concert",
+   "online",
+   "Brazil"
+  ],
+  "publicado_em": "2027-01-01T01:04:15+00:00",
+  "fontes": [
+   {
+    "nome": "Nintendo Blast",
+    "link": "https://www.nintendoblast.com.br/2026/12/mother-3-concerto-online-lancamento.html"
+   },
+   {
+    "nome": "GameHall",
+    "link": "https://gamehall.com.br/mother-3-concerto-online-20-anos/"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://lh3.googleusercontent.com/--r5HRjmxhJo/azbIWpaIefI/AAAAAAAAj4k/Gp7h3xJIPZwHLGLAO7f9QBZGSjWEUUumACNcBGAsYHQ/s1600/mother-3-concerto-online-lancamento.png",
+   "credito": "Nintendo Blast",
+   "link": "https://www.nintendoblast.com.br/2026/12/mother-3-concerto-online-lancamento.html"
+  },
+  "titulo_fonte": "Mother 3 terá concerto online em comemoração aos 20 anos de lançamento",
+  "conferida_por": 2,
+  "ia": "groq"
+ },
+ {
+  "id": "2026-o-ano-turbulento-dos-games-e-o-que-nao-aprendemos-b799d584",
+  "editoria": "mundo",
+  "titulo": "2026: O ano turbulento dos games e o que (não) aprendemos",
+  "linha_fina": "Lançamentos abortados, vendas inesperadas e controvérsias marcam um período de incertezas.",
+  "corpo": [
+   "O último trimestre de 2026 trouxe um panorama de altos e baixos que desafia qualquer tentativa de resumir tendências. O shooter cooperativo Highguard, anunciado com destaque na Game Awards de 2025, chegou ao mercado em janeiro, mas teve sua operação encerrada em apenas 45 dias, mostrando que até grandes campanhas de divulgação não garantem sucesso.",
+   "Enquanto isso, o multiplayer Arc Raiders surpreendeu ao ultrapassar a marca de 14 milhões de cópias vendidas, provando que shooters live‑service ainda podem alcançar números expressivos quando encontram seu público. Já o título Marathon, da Bungie, recebeu uma atualização de fim de ano que impulsionou seu número de jogadores a patamares históricos, indicando que suporte pós‑lançamento ainda tem peso.",
+   "Por outro lado, o jogo da Insomniac, Marvel’s Wolverine, recebeu críticas mornas ao ser lançado em setembro, levando alguns analistas a sugerir um cansaço do público por aventuras narrativas com pegada hollywoodiana. Essa teoria, porém, não se sustenta quando comparada ao desempenho de 007 First Light, outro título de grande orçamento que encerrou 2026 como um dos mais vendidos do ano.",
+   "Em síntese, 2026 se mostrou um ano de histórias contrastantes: projetos que desaparecem rapidamente ao lado de títulos que prosperam apesar de críticas mistas. A indústria, inundada de narrativas conflitantes, ainda carece de um padrão claro para definir o que realmente funciona no cenário atual."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "industry",
+   "highguard",
+   "arc raiders",
+   "marathon",
+   "insomniac"
+  ],
+  "publicado_em": "2027-01-01T01:04:24+00:00",
+  "fontes": [
+   {
+    "nome": "Polygon",
+    "link": "https://www.polygon.com/video-game-industry-2026-analysis/"
+   },
+   {
+    "nome": "Polygon.com",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zQ3BkYzV0RmlBUk0wTUgwUm9jNnF0VXJ5cjZWNlRidmtyYW51VllSczZST211N0djNF9XZlhWSktCYm5JR0pkVFdOY09ZQnVoVkx1Q0xfcEVSVEtyZFozMHI4NFJHaEZ3U0E?oc=5"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/01/highguard-review-header.jpg",
+   "credito": "Polygon",
+   "link": "https://www.polygon.com/video-game-industry-2026-analysis/"
+  },
+  "titulo_fonte": "What Can We Learn From the State of Video Games in 2026? Nothing!",
+  "conferida_por": 2,
+  "ia": "groq"
+ },
+ {
+  "id": "cartas-de-magic-registram-maiores-aumentos-de-preco-na-ultima-semana-429abdb1",
+  "editoria": "cards",
+  "titulo": "Cartas de Magic registram maiores aumentos de preço na última semana",
+  "linha_fina": "IMDb e ScreenRant apontam picos de valor em cartas de Magic até 31 de dezembro de 2026.",
+  "corpo": [
+   "De acordo com publicações recentes no IMDb e no ScreenRant, a semana que terminou em 31 de dezembro de 2026 trouxe os maiores aumentos de preço observados recentemente para cartas de Magic: The Gathering.",
+   "Embora os relatórios não detalhem quais cartas foram mais afetadas, o destaque sugere que colecionadores e jogadores devem ficar atentos ao mercado secundário para possíveis oportunidades ou riscos."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "magic",
+   "tcg",
+   "cards",
+   "preços"
+  ],
+  "publicado_em": "2027-01-01T01:04:32+00:00",
+  "fontes": [
+   {
+    "nome": "IMDb",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1qRGVQc2NBUXdIa2pwdi1NQlJRY0lyRDdtWWIyZWR0blhac3dncDRaVk9rbk5IYjVQVjZ2NGpGT09qYU1YQy1wUWc5c19HcWVRUkFxZ05tTW1LRFZLdC1ZQw?oc=5"
+   },
+   {
+    "nome": "ScreenRant",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQlA4ZWdSdFlJUnRUOHNDSDcyWUZ1cDc5TFdaSnA2MTFCOC1mQkRPWEpqT1p4eXh1T3AzaUUxV3J4UG82al95d1VFdkFsTjlTdUlWZDVPY2pYMEhJMFdBQ1Y1RGY1bHVVeWdESXNRa25zZndDeTdFYURrY0xLWjloMU1XdEFicUNP?oc=5"
+   }
+  ],
+  "cartas": [],
+  "imagem": null,
+  "titulo_fonte": "Magic: The Gathering's Biggest Card Price Spikes This Week (December 31)",
+  "conferida_por": 2,
+  "ia": "groq"
+ },
+ {
+  "id": "eye-of-sauron-e-o-um-anel-chegam-ao-fortnite-infinite-season-1-f9892866",
+  "editoria": "mundo",
+  "titulo": "Eye of Sauron e O Um Anel chegam ao Fortnite Infinite Season 1",
+  "linha_fina": "Evento de Ano Novo traz o Olho de Sauron e o Anel Único como itens raros no modo Battle Royale.",
+  "corpo": [
+   "A Epic Games lançou um evento de Ano Novo dentro de Fortnite Infinite Season 1. A cada hora completa, um disco‑bola gigante aparece no centro da ilha, inicia uma contagem regressiva de 10 segundos e, ao terminar, se transforma no Olho de Sauron. Enquanto o olho brilha, o combate é temporariamente interrompido, dando tempo para os jogadores se posicionarem.",
+   "Logo depois, a luz do Olho revela o chefe Dark Lord Sauron no mesmo ponto. Derrotá‑lo faz o item “The One Ring” cair. O anel concede invisibilidade ao usuário e destaca todos os baús nas proximidades, porém quem o usa passa a ser marcado no mapa e sofre dois pontos de dano por segundo caso seja localizado pelo Olho.",
+   "Para participar, basta entrar em uma partida de Battle Royale alguns minutos antes da hora cheia e aguardar a contagem. Não há horário oficial de término, mas o evento deve encerrar quando o calendário virar 2027 em todo o mundo (último fuso‑horário AoE, que corresponde a 7 h EST do dia 1 de jan 2027). Portanto, quanto antes, melhor."
+  ],
+  "tipo": "evento",
+  "tags": [
+   "Fortnite",
+   "Epic Games",
+   "The Lord of the Rings",
+   "Battle Royale",
+   "Evento"
+  ],
+  "publicado_em": "2027-01-01T01:04:41+00:00",
+  "fontes": [
+   {
+    "nome": "Polygon",
+    "link": "https://www.polygon.com/fortnite-infinite-eye-sauron-one-ring-location-live-event/"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/eye-of-sauron-nye_fni-11741c8e2105c9c5c991dae8bac0d364.jpg",
+   "credito": "Polygon",
+   "link": "https://www.polygon.com/fortnite-infinite-eye-sauron-one-ring-location-live-event/"
+  },
+  "titulo_fonte": "Eye of Sauron and The One Ring location in Fortnite Infinite Season 1",
+  "conferida_por": 1,
+  "ia": "groq"
+ },
+ {
+  "id": "card-kingdom-faz-retrospectiva-de-2026-e-celebra-magic-7df2c9d7",
+  "editoria": "cards",
+  "titulo": "Card Kingdom faz retrospectiva de 2026 e celebra Magic",
+  "linha_fina": "Blog da Card Kingdom relembra os momentos marcantes de Magic no último ano.",
+  "corpo": [
+   "A Card Kingdom divulgou, no final de 2026, um post intitulado \"Moments in Magic 2026\" que faz um tour pelos principais acontecimentos do ano para o jogo de cartas Magic: The Gathering. O texto destaca que \"a lot happened in Magic in 2026\" e convida a comunidade a revisitar a memória desses momentos, reforçando que o ano foi intenso para o cenário do TCG.",
+   "A publicação encerra com uma mensagem de otimismo para 2027, agradecendo aos jogadores e desejando um feliz Ano Novo. A retrospectiva serve como um ponto de partida para quem deseja relembrar os lançamentos, eventos e novidades que marcaram o universo de Magic ao longo de 2026."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "Magic",
+   "Card Kingdom",
+   "TCG"
+  ],
+  "publicado_em": "2027-01-01T01:04:49+00:00",
+  "fontes": [
+   {
+    "nome": "Card Kingdom Blog",
+    "link": "https://blog.cardkingdom.com/moments-in-magic-2026/"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://blog.cardkingdom.com/wp-content/uploads/2026/12/Infographicc-2100-x-900-1.jpg",
+   "credito": "Card Kingdom Blog",
+   "link": "https://blog.cardkingdom.com/moments-in-magic-2026/"
+  },
+  "titulo_fonte": "Moments in Magic 2026",
+  "conferida_por": 1,
+  "ia": "groq"
+ },
+ {
+  "id": "os-jogos-que-dominaram-as-maratonas-dos-jogadores-em-2026-a8e02efe",
+  "editoria": "mundo",
+  "titulo": "Os jogos que dominaram as maratonas dos jogadores em 2026",
+  "linha_fina": "Polygon revela quais títulos fizeram os gamers passarem mais tempo em frente ao controle no último ano.",
+  "corpo": [
+   "A equipe da Polygon divulgou sua lista dos títulos que mais consumiram tempo dos jogadores ao longo de 2026, mostrando que o ano foi marcado por experiências extensas, de mundos abertos gigantes a simuladores detalhados.",
+   "Entre os destaques estão o aguardado Grand Theft Auto 6, o simulador de vida Tomodachi Life: Living the Dream e o RPG de exploração Fields of Mistria, todos citados como exemplos de jogos que exigem dezenas de horas para serem concluídos.",
+   "O strategy RPG Fire Emblem: Fortune's Weave recebeu atenção especial, com um colaborador relatando mais de 60 horas de jogo. A desenvolvedora anunciou que, em 2027, quatro novos personagens com narrativas exclusivas chegarão como conteúdo adicional, prometendo estender ainda mais a jornada.",
+   "Um veterano de Final Fantasy XIV compartilhou que, mesmo após quase 13 anos de história, ainda retorna ao jogo para missões, progressão de classes e interações sociais, reforçando o vínculo de longo prazo que alguns títulos conseguem criar com sua comunidade.",
+   "Por fim, o veterano MMO World of Warcraft também esteve na lista, com um leitor reportando 73 horas de jogo no último ano (além de cerca de 30 horas na fase beta), evidenciando que mesmo franquias antigas continuam a atrair dedicação significativa dos jogadores."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "games",
+   "2026",
+   "GTA6",
+   "Fire Emblem",
+   "World of Warcraft"
+  ],
+  "publicado_em": "2027-01-01T01:05:37+00:00",
+  "fontes": [
+   {
+    "nome": "Polygon",
+    "link": "https://www.polygon.com/most-played-video-games-2026-hours/"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-gt-6-cal-and-jaosn-playing-games-2.jpeg",
+   "credito": "Polygon",
+   "link": "https://www.polygon.com/most-played-video-games-2026-hours/"
+  },
+  "titulo_fonte": "The Video Games We Played the Most in 2026",
+  "conferida_por": 1,
+  "ia": "groq"
+ },
+ {
+  "id": "calendario-2027-traz-principais-torneios-de-esports-e-eventos-no-brasi-a8135675",
+  "editoria": "brasil",
+  "titulo": "Calendário 2027 traz principais torneios de esports e eventos no Brasil",
+  "linha_fina": "CBLOL, CS2 e outros retornam com datas e sedes confirmadas para 2027.",
+  "corpo": [
+   "A Mais Esports divulgou hoje o calendário oficial dos maiores torneios de esports de 2027, reunindo datas e locais de competições como a Copa CBLOL e os Majors de Counter‑Strike 2.",
+   "O documento destaca que algumas etapas serão realizadas em território brasileiro, reforçando a crescente presença do país no cenário competitivo internacional.",
+   "Com as datas definidas, equipes, patrocinadores e fãs podem se programar com antecedência para acompanhar os eventos ao longo do ano."
+  ],
+  "tipo": "evento",
+  "tags": [
+   "esports",
+   "cblol",
+   "cs2",
+   "tournaments",
+   "Brazil"
+  ],
+  "publicado_em": "2027-01-01T01:06:17+00:00",
+  "fontes": [
+   {
+    "nome": "Mais Esports",
+    "link": "https://maisesports.com.br/data-dos-principais-campeonatos-de-esports-de-2027"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://media.maisesports.com.br/campeonatos_esports_2027_1fa35035ea.png",
+   "credito": "Mais Esports",
+   "link": "https://maisesports.com.br/data-dos-principais-campeonatos-de-esports-de-2027"
+  },
+  "titulo_fonte": "Data dos principais campeonatos de esports de 2027",
+  "conferida_por": 1,
+  "ia": "groq"
+ },
+ {
+  "id": "otherside-libera-codigo-de-thick-as-thieves-e-futuro-da-desenvolvedora-8485062d",
+  "editoria": "mundo",
+  "titulo": "OtherSide libera código de \"Thick as Thieves\" e futuro da desenvolvedora segue incerto",
+  "linha_fina": "Estúdio anuncia código-fonte aberto no GitHub, mas não revela planos futuros.",
+  "corpo": [
+   "A OtherSide Entertainment, liderada por Warren Spector, anunciou que o código-fonte completo de \"Thick as Thieves\" será disponibilizado como projeto open‑source no GitHub. Em post no Steam a empresa afirmou: “Vamos liberar o jogo como um projeto de código aberto, dando a oportunidade de continuar jogando, criando e experimentando”.",
+   "O repositório contém o código‑fonte, porém todos os assets de terceiros foram removidos, o que significa que algumas partes do jogo original não estão presentes. A funcionalidade de conexão peer‑to‑peer, que permite o modo cooperativo online, permanecerá ativa indefinidamente, e quem já possui o título na Steam poderá continuar a jogá‑lo.",
+   "Lançado em maio, \"Thick as Thieves\" recebeu uma recepção morna, com críticas apontando falhas no modo single‑player e sugerindo que o título poderia ter sido rotulado como acesso antecipado. Meses depois, a desenvolvedora passou por duas rodadas de demissões, ficando com menos de dez funcionários, e um porta‑voz informou à Game Developer que “não há planos atuais para a empresa trabalhar em novos jogos”.",
+   "A abertura do código pode permitir que a comunidade mantenha o jogo vivo, porém o futuro da OtherSide permanece indefinido, já que a empresa não comunicou nenhuma estratégia ou projeto adicional."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "thick as thieves",
+   "otherside",
+   "pc",
+   "open source"
+  ],
+  "publicado_em": "2027-01-01T01:06:25+00:00",
+  "fontes": [
+   {
+    "nome": "PC Gamer",
+    "link": "https://www.pcgamer.com/games/sim/warren-spectors-cancelled-stealth-game-goes-open-source-as-fate-of-studio-remains-unknown/"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://cdn.mos.cms.futurecdn.net/8BdvTPxYvGd7YKphB5fPDB-1920-80.jpg",
+   "credito": "PC Gamer",
+   "link": "https://www.pcgamer.com/games/sim/warren-spectors-cancelled-stealth-game-goes-open-source-as-fate-of-studio-remains-unknown/"
+  },
+  "titulo_fonte": "Warren Spector's cancelled stealth game goes open source as fate of studio remains unknown",
+  "conferida_por": 1,
+  "ia": "groq"
+ },
+ {
+  "id": "magic-propoe-resolucoes-para-2027-mais-modos-commander-e-reprints-a4f5d201",
+  "editoria": "cards",
+  "titulo": "Magic propõe resoluções para 2027: mais modos Commander e reprints",
+  "linha_fina": "Autor do Card Kingdom Blog lista desejos para Wizards em 2027, entre novos formatos e sets de reimpressão.",
+  "corpo": [
+   "O blog Card Kingdom divulgou, no fim de 2026, uma lista de “resoluções de Ano Novo” para Magic: The Gathering, apontando áreas que a comunidade gostaria de ver evoluir em 2027. Entre os destaques estão a ampliação de modos alternativos de Commander, como Two‑Headed Giant Commander, Archenemy Commander e o fan‑made Treachery, que já recebem apoio informal de jogadores experientes.",
+   "O texto também ressalta que 2026 foi um ano de produção histórica, com lançamentos de novos sets, mecânicas como tokens de planeswalker e \"prepared spells\", além de crossovers com propriedades como Marvel Super Heroes, Strixhaven, Lorwyn e Teenage Mutant Ninja Turtles. A parceria com a Burger King, que trouxe um Deck Box temático, também foi citada como exemplo de expansão de mídia.",
+   "Como crítica, o autor aponta que o ritmo intenso de lançamentos de Standard pode cansar o público, sugerindo que Wizards invista mais em sets de reimpressão e produtos fora dos boosters. Ele lembra que o último set focado em reimpressões foi Foundations, lançado há dois anos, e pede que a empresa retome essa linha para aliviar a “corrida de novos cards”.",
+   "Por fim, o artigo enfatiza que, embora a maioria das sugestões sejam especulativas, elas refletem um desejo coletivo de diversificar a experiência de Commander e equilibrar a oferta de produtos, contribuindo para manter a comunidade engajada nos próximos anos."
+  ],
+  "tipo": "rumor",
+  "tags": [
+   "magic",
+   "wizards-of-the-coast",
+   "commander",
+   "cards"
+  ],
+  "publicado_em": "2027-01-01T01:06:55+00:00",
+  "fontes": [
+   {
+    "nome": "Card Kingdom Blog",
+    "link": "https://blog.cardkingdom.com/magics-new-years-resolutions-for-2027/"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://blog.cardkingdom.com/wp-content/uploads/2026/12/Header-1200x675-px-4.jpg",
+   "credito": "Card Kingdom Blog",
+   "link": "https://blog.cardkingdom.com/magics-new-years-resolutions-for-2027/"
+  },
+  "titulo_fonte": "Magic’s New Year’s Resolutions for 2027",
+  "conferida_por": 1,
+  "ia": "groq"
+ },
+ {
+  "id": "freshly-baked-games-descarta-sequencias-e-mira-em-jogo-estilo-resident-f084cbbf",
+  "editoria": "mundo",
+  "titulo": "Freshly Baked Games descarta sequências e mira em jogo estilo Resident Evil",
+  "linha_fina": "Estúdio quer manter universo único e agora pensa em ação inspirada nos clássicos da franquia de terror.",
+  "corpo": [
+   "A surpreendente RPG retro‑inspirada Queen's Domain ganhou destaque em 2026, e agora seus criadores, Freshly Baked Games, deixaram claro que não pretendem produzir uma sequência direta. Em entrevista ao Polygon, o co‑fundador Eric Berger afirmou que a filosofia do estúdio é evitar sequências e, em vez disso, criar títulos interligados dentro de um mesmo universo.",
+   "Berger explicou que a decisão de não seguir com sequências foi tomada “bem cedo” e que a equipe prefere explorar novas histórias dentro desse mundo compartilhado. Apesar de não haver um próximo Queen's Domain, ele garantiu que ainda há muito a contar nos cantos desse cenário, mantendo a coerência de um universo conectado.",
+   "A novidade mais empolgante, porém, é a direção que o próximo projeto tomará: um jogo de ação inspirado nos títulos Resident Evil 4 e 5. Berger descreveu que a ideia é adotar o estilo mais agressivo desses clássicos, focando em combate direto e em mecânicas que permitam ao jogador “empilhar stats até o espaço”, algo que ele considera ausente em muitos RPGs atuais.",
+   "\"Um dos nossos princípios fundamentais é criar experiências que deem ao jogador a sensação de ser absurdamente poderoso,\" disse Berger, reforçando que, embora admire a obra da FromSoftware, quer ver mais RPGs que priorizem a escalada de poder ao invés de curvas de dificuldade implacáveis.",
+   "Com a comunidade ainda devorando os segredos de Queen's Domain, os olhos já se voltam para o próximo título da Freshly Baked Games, que promete misturar a estética retro‑RPG com a adrenalina dos shooters de terror da era Resident Evil."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "PC",
+   "indie",
+   "RPG",
+   "Freshly Baked Games",
+   "Queen's Domain"
+  ],
+  "publicado_em": "2027-01-01T01:07:27+00:00",
+  "fontes": [
+   {
+    "nome": "PC Gamer",
+    "link": "https://www.pcgamer.com/games/rpg/queens-domain-devs-agreed-on-no-sequels-but-want-to-make-a-resident-evil-style-game-next/"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://cdn.mos.cms.futurecdn.net/jmCS9j6pR7FX2n63Ys63QF-1920-80.jpg",
+   "credito": "PC Gamer",
+   "link": "https://www.pcgamer.com/games/rpg/queens-domain-devs-agreed-on-no-sequels-but-want-to-make-a-resident-evil-style-game-next/"
+  },
+  "titulo_fonte": "Queen's Domain devs agreed on no sequels, but want to make a Resident Evil-style game next",
+  "conferida_por": 1,
+  "ia": "groq"
+ },
+ {
+  "id": "os-100-cards-mais-caros-de-magic-lista-revela-precos-a-partir-de-us-11-cf1f1111",
+  "editoria": "cards",
+  "titulo": "Os 100 cards mais caros de Magic: lista revela preços a partir de US$116",
+  "linha_fina": "Draftsim detalha método, valores e onde comprar as cartas mais valiosas do jogo.",
+  "corpo": [
+   "A Draftsim publicou, em 31 de dezembro de 2026, um ranking dos 100 cards mais caros de Magic: The Gathering, considerando apenas as versões base legais. A seleção exclui edições especiais, promos, variantes de arte ou quaisquer impressões limitadas, baseando‑se nos preços listados no Scryfall (em USD) e, quando necessário, convertidos de euros. Essa filtragem garante que o valor reflita o custo da impressão mais barata disponível, evitando distorções por versões mais raras ou comemorativas.",
+   "A lista inicia em US$116, com “Borrowing the East Wind” ocupando a 100ª posição. Logo abaixo, “Sun Ce, Young Conquerer” (US$119), “Lady Zhurong, Warrior Queen” (US$120), “Land Equilibrium” (US$123), “Argivian Archaeologist” (US$124) e “Zhou Yu, Chief Commander” (US$125) completam o top 95‑100. O artigo ainda menciona que cartas como “Power Artifact” já ultrapassam a faixa de três cifras, enquanto exemplares do famoso “Power 9”, como “Sol Ring” da Alpha, podem chegar a US$3.300, embora versões mais acessíveis de alguns desses cards os tenham sido excluídos da lista.",
+   "Para quem pretende adquirir essas joias, a Draftsim recomenda a loja AncestralMTG, destacada pela reputação sólida no comércio de cartas ultra‑raras, incluindo itens de teste de playtest e os próprios “Power 9”. A loja atua como referência segura para colecionadores que desejam investir nos cards mais valiosos do mercado atual."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "magic",
+   "mtg",
+   "cards",
+   "collector",
+   "trading"
+  ],
+  "publicado_em": "2027-01-01T01:07:37+00:00",
+  "fontes": [
+   {
+    "nome": "Draftsim",
+    "link": "https://draftsim.com/top-100-most-expensive-mtg-cards/"
+   }
+  ],
+  "cartas": [
+   {
+    "nome": "Borrowing the East Wind",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/9/6/96ba9014-d750-4924-aa6f-8b9f421807f9.jpg?1783946102",
+    "arte": "https://cards.scryfall.io/art_crop/front/9/6/96ba9014-d750-4924-aa6f-8b9f421807f9.jpg?1783946102",
+    "link": "https://scryfall.com/card/ptk/133/borrowing-the-east-wind",
+    "credito": "Scryfall · arte de Gao Yan",
+    "citada": "Borrowing the East Wind"
+   },
+   {
+    "nome": "Sun Ce, Young Conquerer",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/6/f/6f5f375f-38b0-413e-8099-64044cad98a3.jpg?1783942232",
+    "arte": "https://cards.scryfall.io/art_crop/front/6/f/6f5f375f-38b0-413e-8099-64044cad98a3.jpg?1783942232",
+    "link": "https://scryfall.com/card/me3/52/sun-ce-young-conquerer",
+    "credito": "Scryfall · arte de Yang Guangmai",
+    "citada": "Sun Ce, Young Conquerer"
+   },
+   {
+    "nome": "Lady Zhurong, Warrior Queen",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/0/0/009661e7-c704-43a1-82e3-7da0b609844e.jpg?1783946101",
+    "arte": "https://cards.scryfall.io/art_crop/front/0/0/009661e7-c704-43a1-82e3-7da0b609844e.jpg?1783946101",
+    "link": "https://scryfall.com/card/ptk/139/lady-zhurong-warrior-queen",
+    "credito": "Scryfall · arte de Miao Aili",
+    "citada": "Lady Zhurong, Warrior Queen"
+   },
+   {
+    "nome": "Land Equilibrium",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/5/1/51c5df75-746c-4e4b-84f1-76b689d317d7.jpg?1783942234",
+    "arte": "https://cards.scryfall.io/art_crop/front/5/1/51c5df75-746c-4e4b-84f1-76b689d317d7.jpg?1783942234",
+    "link": "https://scryfall.com/card/me3/40/land-equilibrium",
+    "credito": "Scryfall · arte de Jesper Myrfors",
+    "citada": "Land Equilibrium"
+   },
+   {
+    "nome": "Argivian Archaeologist",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/0/e/0e765567-4f45-4571-aa20-0d127fc522e0.jpg?1783942967",
+    "arte": "https://cards.scryfall.io/art_crop/front/0/e/0e765567-4f45-4571-aa20-0d127fc522e0.jpg?1783942967",
+    "link": "https://scryfall.com/card/me1/3/argivian-archaeologist",
+    "credito": "Scryfall · arte de Amy Weber",
+    "citada": "Argivian Archaeologist"
+   },
+   {
+    "nome": "Zhou Yu, Chief Commander",
+    "jogo": "magic",
+    "imagem": "https://cards.scryfall.io/normal/front/6/e/6e2cf83b-417d-41ca-8e65-86aa65180c40.jpg?1783946117",
+    "arte": "https://cards.scryfall.io/art_crop/front/6/e/6e2cf83b-417d-41ca-8e65-86aa65180c40.jpg?1783946117",
+    "link": "https://scryfall.com/card/ptk/65/zhou-yu-chief-commander",
+    "credito": "Scryfall · arte de Xu Xiaoming",
+    "citada": "Zhou Yu, Chief Commander"
+   }
+  ],
+  "imagem": {
+   "url": "https://draftsim.com/wp-content/uploads/2024/02/Time-Walk-Illustration-by-Amy-Weber-1024x529.png",
+   "credito": "Draftsim",
+   "link": "https://draftsim.com/top-100-most-expensive-mtg-cards/"
+  },
+  "titulo_fonte": "The 100 Most Expensive and Must-Have Cards in All of Magic",
+  "conferida_por": 1,
+  "ia": "groq"
+ },
+ {
+  "id": "pokemon-tcg-live-inicia-celebracao-de-2027-com-recompensas-ae566eaa",
+  "editoria": "brasil",
+  "titulo": "Pokémon TCG Live inicia celebração de 2027 com recompensas",
+  "linha_fina": "De 31/12/2026 a 4/2/2027, logins concedem acessórios temáticos e créditos",
+  "corpo": [
+   "A Nintendo anunciou que o Pokémon TCG Live entrará em uma fase de celebração para receber 2027. O período oficial vai de 31 de dezembro de 2026, às 14h (horário de Brasília), até 4 de fevereiro de 2027, também às 14h (BRT).",
+   "Durante o evento, os jogadores que efetuarem login receberão acessórios temáticos, pontos de experiência e créditos que podem ser usados para ampliar suas coleções de cartas digitais. Os itens são distribuídos de forma automática ao entrar no jogo dentro do intervalo de datas, sem custo adicional.",
+   "A iniciativa vale para toda a base de usuários do Pokémon TCG Live, independentemente da plataforma utilizada, e tem o objetivo de incentivar a participação da comunidade brasileira e global na virada de ano. Aproveite para entrar no jogo e garantir os presentes antes que o evento termine."
+  ],
+  "tipo": "evento",
+  "tags": [
+   "pokemon",
+   "tcg",
+   "nintendo",
+   "mobile",
+   "pc"
+  ],
+  "publicado_em": "2027-01-01T01:07:45+00:00",
+  "fontes": [
+   {
+    "nome": "Nintendo Blast",
+    "link": "https://www.nintendoblast.com.br/2026/12/pokemon-tcg-live-recompensas-especiais.html"
+   }
+  ],
+  "cartas": [],
+  "imagem": null,
+  "titulo_fonte": "Pokémon TCG Live terá recompensas especiais para celebrar a chegada de 2027",
+  "conferida_por": 1,
+  "ia": "groq"
+ },
+ {
+  "id": "melty-blood-twi-lumina-ganha-trailer-e-apresenta-satsuki-yumizuka-como-f64765c4",
+  "editoria": "brasil",
+  "titulo": "Melty Blood: TWI‑LUMINA ganha trailer e apresenta Satsuki Yumizuka como jogável",
+  "linha_fina": "Aniplex e TYPE‑MOON divulgam abertura oficial e trailer focado na estreia de Satsuki.",
+  "corpo": [
+   "A Aniplex, em parceria com a TYPE‑MOON, lançou nesta semana dois novos vídeos de Melty Blood: Type Lumina. O material inclui a animação de abertura oficial do jogo e um trailer dedicado a Satsuki Yumizuka, personagem que chega ao elenco jogável da nova edição.",
+   "O trailer destaca Satsuki em ação, revelando seu estilo de combate e confirmando sua inclusão no roster. Esta é a primeira vez que a personagem aparece como opção jogável em Melty Blood, ampliando ainda mais a lista de combatentes disponíveis para os fãs da série."
+  ],
+  "tipo": "anuncio",
+  "tags": [
+   "melty blood",
+   "type-moon",
+   "aniplex",
+   "fighting game"
+  ],
+  "publicado_em": "2027-01-01T01:08:32+00:00",
+  "fontes": [
+   {
+    "nome": "Nintendo Blast",
+    "link": "https://www.nintendoblast.com.br/2026/12/melty-blood-twi-lumina-trailer-combate.html"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://lh3.googleusercontent.com/--f9SqODZ2-0/azbE66WOMYI/AAAAAAAAj4M/MCwr9iUP7NQA7xCPfQcDPodn5zQ4d3GVgCNcBGAsYHQ/s1600/melty-blood-twi-lumina-trailer-combate.png",
+   "credito": "Nintendo Blast",
+   "link": "https://www.nintendoblast.com.br/2026/12/melty-blood-twi-lumina-trailer-combate.html"
+  },
+  "titulo_fonte": "Melty Blood: TWI-LUMINA: novo trailer apresenta combate de Satsuki Yumizuka",
+  "conferida_por": 1,
+  "ia": "groq"
+ },
+ {
+  "id": "suzuki-xbee-recebe-visual-eletrico-de-zinogre-em-nova-colaboracao-com-74ddb54a",
+  "editoria": "brasil",
+  "titulo": "Suzuki Xbee recebe visual elétrico de Zinogre em nova colaboração com Monster Hunter",
+  "linha_fina": "Suzuki e Capcom unem forças para transformar o Xbee em um carro inspirado no temido monstro elétrico de Monster Hunter.",
+  "corpo": [
+   "Suzuki e Capcom anunciaram que o SUV compacto Xbee ganhará pintura inspirada no monstro elétrico Zinogre de Monster Hunter. A revelação foi feita nas redes sociais da montadora após votação popular, depois de ter sido apresentada inicialmente no Tokyo Auto Salon 2026.",
+   "Zinogre, presente desde 2010, é conhecido pelos seus poderes elétricos. O Xbee, lançado em 2017, terá o visual adaptado ao monstro, marcando a primeira colaboração onde um único monstro define o design do veículo. Não foi divulgada data de lançamento nem detalhes de preço ou disponibilidade.",
+   "Essa não é a primeira parceria entre as duas empresas. Em edições anteriores da Tokyo Auto Salon, a Suzuki já exibiu versões temáticas de veículos de Monster Hunter, como um Jimny off‑road e a moto DR‑Z4S. Também promoveram torneios de Street Fighter 6 com uma moto GSX‑8R inspirada na lutadora Juri.",
+   "Para quem quer jogar, os títulos Monster Hunter Rise + Sunbreak, Monster Hunter World: Iceborne Master Edition e Monster Hunter Wilds estão disponíveis na loja digital Nuuvem, conforme links da matéria original."
+  ],
+  "tipo": "anuncio",
+  "tags": [
+   "Monster Hunter",
+   "Suzuki",
+   "Capcom",
+   "crossover",
+   "automóveis"
+  ],
+  "publicado_em": "2027-01-01T01:08:50+00:00",
+  "fontes": [
+   {
+    "nome": "Adrenaline",
+    "link": "https://www.adrenaline.com.br/games/novo-crossover-de-monster-hunter-vai-levar-o-visual-do-zinogre-para-um-carro/"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/suzuki-capcom-xbee-zinogre-monster-hunter.jpg",
+   "credito": "Adrenaline",
+   "link": "https://www.adrenaline.com.br/games/novo-crossover-de-monster-hunter-vai-levar-o-visual-do-zinogre-para-um-carro/"
+  },
+  "titulo_fonte": "Novo crossover de Monster Hunter vai levar o visual do Zinogre para… Um carro",
+  "conferida_por": 1,
+  "ia": "groq"
+ },
+ {
   "id": "programador-usa-ia-para-zerar-super-mario-bros-em-menos-de-um-minuto-bf8696d8",
   "editoria": "brasil",
   "titulo": "Programador usa IA para zerar Super Mario Bros. em menos de um minuto",
@@ -16556,310 +17142,6 @@
    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiJLtWwaIkGnSSk0zCx9ZNgodeqVdyF53kjxd5SnjFghu1WcXdp_5IutJerlDHQtecDMO2oi7uyqy9Hha5JExElZbh1I8bb0gj0hbFdChvwrVi28X1Zl1dglwM31lug1FLj7AMN-HC1uW2ffM0wH8wdpp_7cLn4CpUvkf1deNHYV42s2hlfD8mQ7J0HCxBD/s1600/IMG_0936.png",
    "credito": "Nintendo Blast",
    "link": "https://www.nintendoblast.com.br/2026/12/metroid-ravenous-direct-anunciado-para-7de-janeiro-de-2027.html"
-  }
- },
- {
-  "id": "remake-de-star-wars-kotor-nao-usa-ia-generativa-na-criacao-confirmam-d-34e13912",
-  "editoria": "mundo",
-  "titulo": "Remake de Star Wars: KOTOR não usa IA generativa na criação, confirmam diretores",
-  "linha_fina": "Desenvolvedores garantem que arte, assets e códigos do jogo estão sendo feitos exclusivamente por humanos.",
-  "corpo": [
-   "Em meio às discussões cada vez mais frequentes sobre o uso de inteligência artificial generativa na indústria dos videogames, a equipe responsável pelo remake de Star Wars: Knights of the Old Republic decidiu tomar um caminho 100% tradicional. Durante o The Game Awards, os diretores do projeto garantiram que a tecnologia não faz parte da produção do jogo.",
-   "Os co-diretores Ivan Zorkić e Uroš Banješević confirmaram ao site Kotaku que nenhuma IA generativa está sendo utilizada no desenvolvimento, o que inclui desde a criação de arte e assets até a programação dos códigos. Brincando com o universo da franquia, Zorkić afirmou que eles adoram Droids, mas que apenas humanos estão trabalhando na construção do game.",
-   "A declaração chama a atenção por vir da Saber Interactive, estúdio que já enfrentou críticas pelo uso da tecnologia para escrever diálogos em outro projeto, o jogo Rideshare Stimulator. Na época, a empresa afirmou que não possui uma política geral que imponha ou proíba o uso de IA em seus títulos, deixando as decisões a cargo das equipes.",
-   "Além do posicionamento sobre a produção, os desenvolvedores abordaram outro assunto recente que movimentou a comunidade. Um trailer vazado que indicava a chegada do remake de KOTOR no dia do lançamento ao serviço Game Pass da Xbox tratava-se de um erro, e a Saber esclareceu que não há acordos fechados com a assinatura da Microsoft até o momento."
-  ],
-  "tipo": "noticia",
-  "tags": [
-   "Star Wars",
-   "KOTOR Remake",
-   "Saber Interactive",
-   "IA",
-   "Games"
-  ],
-  "publicado_em": "2026-12-15T20:39:04+00:00",
-  "fontes": [
-   {
-    "nome": "Game Informer",
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdUVfZ3JDT1psTFk4WUMydldzVFY0ZEYzcDJkVE5reTdMT1RBZGdpVUhBLWxjTFBCUk5WQkNiMlVleVQybFNjLTI2VUZ4YW53Um9USDBfQmlsQUx2a2lBYW1mQVR6cUxuLVZGSTduRUJ0blVIVFNFTUdTT280N1d1WXh3aE5ybkNZcmc?oc=5"
-   },
-   {
-    "nome": "Eurogamer",
-    "link": "https://www.eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-ai"
-   }
-  ],
-  "titulo_fonte": "Star Wars: Knights of the Old Republic Remake Preview: Making The Old Republic Feel New Again",
-  "conferida_por": 2,
-  "imagem": {
-   "url": "https://assetsio.gnwcdn.com/kotor-remake-hk-47-screen-1.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-   "credito": "Eurogamer",
-   "link": "https://www.eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-ai"
-  }
- },
- {
-  "id": "jean-mago-acerta-com-a-team-solid-para-a-disputa-do-circuito-desafiant-32741c0a",
-  "editoria": "brasil",
-  "titulo": "Jean Mago acerta com a Team Solid para a disputa do Circuito Desafiante 2027",
-  "linha_fina": "Jogador integrará a equipe no próximo ano segundo informações da imprensa.",
-  "corpo": [
-   "O cenário brasileiro de League of Legends promete movimentações importantes para os próximos anos. O jogador Jean Mago fechou um acordo com a Team Solid e defenderá a organização durante a temporada de 2027.",
-   "A contratação coloca o jogador como um dos reforços da equipe para a disputa do Circuito Desafiante de 2027, fortalecendo a line-up da Team Solid no circuito nacional de eSports."
-  ],
-  "tipo": "rumor",
-  "tags": [
-   "League of Legends",
-   "eSports BR",
-   "Team Solid",
-   "Jean Mago",
-   "Circuito Desafiante"
-  ],
-  "publicado_em": "2026-12-15T20:38:15+00:00",
-  "fontes": [
-   {
-    "nome": "Terra",
-    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWkprLVJmZUljdmg3Y20xcVFudmp4QVNvbWhic2dZRHhONFRacXRkYnp2bTNWV015bzdOUFZIWElBX1ZWemtHS25RdjNQY0JnN2ctOWc0dl9IU05kNGREZlFhWXhGOHpteFpLc3pDOXN2V2NxdHNkX3NUVGJtT3RXN1VaSEExZjNqVjFJcnhjVzhZVFR6NUxGenM4SWlfOEZZS1A4MzhRcWt2aFYwNHI4SmV1akFuMTVpODlGUkZidFJDOFdFZzNDYXlqZVM3ckpWQXlPcGxQaE9JUQ?oc=5"
-   },
-   {
-    "nome": "Sheep Esports",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPekxieUxGeG95RjN4QUVoQU5lRkFoUnFhMEdjUnhDOTh1Y3FSV1Q3QnJKWmxoMTJNekxORHhSUWJfcUJIOHR3MmFkTlRyRlVYTnRoWjBWbkNTa0xyRmJuTlB2UllTak1DQnowYi12RHJ1M3h6dmZ0MUIteDRHUjNZcmVqQlpZWjJvRW9DWGMteTRtemVuOTdNbmNSVmdzUEtGRmJQV2FWR0R4UEM4dDB4bQ?oc=5"
-   }
-  ],
-  "titulo_fonte": "Jean Mago acerta com a Team Solid e defenderá a equipe em 2027",
-  "conferida_por": 2,
-  "imagem": null
- },
- {
-  "id": "rahul-kohli-decide-abandonar-a-atuacao-em-games-apos-reacoes-a-saros-493037a8",
-  "editoria": "brasil",
-  "titulo": "Rahul Kohli decide abandonar a atuação em games após reações a 'Saros'",
-  "linha_fina": "O ator britânico desabafou sobre a toxicidade de parte dos jogadores e revelou que não pretende voltar a trabalhar em jogos.",
-  "corpo": [
-   "O ator britânico Rahul Kohli revelou que não pretende voltar a trabalhar na indústria de videogames. Apesar de ter tido um ano de destaque ao protagonizar Saros, novo título da Housemarque, as reações negativas e os ataques dirigidos a ele por parte de jogadores irritados fizeram com que ele desanimasse de aceitar novos papéis no setor.",
-   "Durante uma participação no programa Point it Out, da Polygon, em conversa com o ator Troy Baker, Kohli explicou sua decisão. Ele afirmou que gosta muito do meio interativo e da liberdade criativa que a captura de movimentos proporciona aos atores, mas sente que a comunidade gamer acabou sendo dominada por comportamento tóxico e assédio constante a desenvolvedores e artistas."
-  ],
-  "tipo": "noticia",
-  "tags": [
-   "Saros",
-   "Rahul Kohli",
-   "Housemarque",
-   "Games",
-   "Indústria"
-  ],
-  "publicado_em": "2026-12-15T20:37:51+00:00",
-  "fontes": [
-   {
-    "nome": "Rolling Stone Brasil",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZ2U3S3kyc0kwcXU3OUs0RFZzanZ6am5ZekZqaHNUclg1el9GS2RpTmpJTlNnRzRJVVdTMGx2Y2xnNEJxb2pOdXVpQjdNZFRfYk14V0NCazhXa0JjaERMdGVqTWVBOXIzcTJ6NlJtaFFvLVFCaWdqVnEzVlI2czVfMHhuaTNycDhMMy1rSFV5WjNDSXZvcFRlMzdCT3hFaXV3NUlFQVBiWXRPT0xOaVdUWmhqNno?oc=5"
-   },
-   {
-    "nome": "IGN Brasil",
-    "link": "https://br.ign.com/saros/158544/nao-gosto-da-comunidade-rahul-kohli-afirma-que-fas-irritados-de-saros-o-fizeram-desistir-de-atuar-em"
-   }
-  ],
-  "titulo_fonte": "Rahul Kohli desiste de atuar em games após ‘Saros’: ‘Não gosto dessa comunidade’",
-  "conferida_por": 2,
-  "imagem": {
-   "url": "https://sm.ign.com/t/ign_br/news/i/i-dont-lik/i-dont-like-the-community-rahul-kohli-says-angry-saros-fans_e6hf.1200.png",
-   "credito": "IGN Brasil",
-   "link": "https://br.ign.com/saros/158544/nao-gosto-da-comunidade-rahul-kohli-afirma-que-fas-irritados-de-saros-o-fizeram-desistir-de-atuar-em"
-  }
- },
- {
-  "id": "pubg-mobile-brasileira-alpha7-conquista-3o-lugar-no-mundial-de-2026-efc7f2bd",
-  "editoria": "brasil",
-  "titulo": "PUBG Mobile: Brasileira Alpha7 conquista 3º lugar no Mundial de 2026",
-  "linha_fina": "Equipe verde-amarela se destacou no campeonato internacional disputado na Turquia.",
-  "corpo": [
-   "O cenário brasileiro de esports garantiu mais um resultado de peso no circuito internacional. A Alpha7 Esports teve uma atuação de destaque durante o Mundial de PUBG Mobile de 2026, realizado na Turquia, e encerrou sua participação na terceira colocação da competição.",
-   "Com o pódio garantido, a organização brasileira reafirma sua força entre os principais times do battle royale para dispositivos móveis no mundo. A campanha na Turquia consolida mais um capítulo importante para a cena nacional de PUBG Mobile em torneios globais."
-  ],
-  "tipo": "esports",
-  "tags": [
-   "PUBG Mobile",
-   "Alpha7 Esports",
-   "Esports",
-   "Brasil"
-  ],
-  "publicado_em": "2026-12-15T20:37:11+00:00",
-  "fontes": [
-   {
-    "nome": "Alternativa Nerd",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTGFUVnVBZ1FET3N6QVl2TlRyZGdmakpwbkZiWld0YUg3ZU1QZm9pcE9sSXBtU25DanlpUzVjb2FnSHFfaURYUFUxSGU3SFZzLVdjMXQ1REQ0MVFrXzJMZVQ1c0xnUjAyUU9zOW91U251dmRsQzdqVTNpTW1zV0RYOXd4Tk9JM2huelhjdU0yeHJBQQ?oc=5"
-   },
-   {
-    "nome": "GameHall",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4tV0RUeEdWeElhNHpha29vT1BLTjF2RmNaN3N0QzhveDYwZnVQdDE1M1R6RXBKckNTSkRjb2lRTVFEdl9PNlNmaG01eEpYTHhPckE5dE4xS2hQSVZjQ2ZXYnloNE40NjhfWER6OFhqONIBd0FVX3lxTE1HMngyVUNOYXZnWk9lcXlrbXJZcXMxcjRKSmhGcFh6d1lhM2xVTlNKb3FjaGY3QllpQVBuRXQwWXZYaENUSTRHZl9HSE1JTFNZVTV5NzZUMlJVLVprM3NkYWFtOEc0WmpVcmFlODRMeUpUd0RjR2dv?oc=5"
-   },
-   {
-    "nome": "jwave.com.br",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaUlONWl2Y1EyMVlxTkxwR3h2QU5LMVBVUkpxOXM3aUVJNmRvQVJFcVUwRy1VRTI4cWJrODdVSnRISU1lS1U1NEo1eWFRQVRhc2JVdUFBeHVjbzNkRUV0akpzbGF0VmZ1Q2RlVEJWYm4tLWowNFpqM1U5TDBtQ2JDc0MwYy1fdElQbTBzdWtfR3l1aXFJSFhzdFhlS1R2R2pVQzg2TnE3aw?oc=5"
-   }
-  ],
-  "titulo_fonte": "Alpha7 brilha no Mundial de PUBG MOBILE na Turquia",
-  "conferida_por": 3,
-  "imagem": null
- },
- {
-  "id": "warner-bros-games-e-digital-favela-levam-acao-gamer-para-paraisopolis-f507064f",
-  "editoria": "brasil",
-  "titulo": "Warner Bros. Games e Digital Favela levam ação gamer para Paraisópolis",
-  "linha_fina": "Parceria entre as empresas promoveu uma experiência especial de jogos na comunidade paulistana.",
-  "corpo": [
-   "A Warner Bros. Games Brasil se uniu à Digital Favela para realizar uma ativação gamer especial na comunidade de Paraisópolis, em São Paulo. A iniciativa buscou aproximar o público local do universo dos jogos eletrônicos por meio de uma experiência imersiva diretamente na favela.",
-   "A parceria focou em levar entretenimento e interatividade para os moradores, promovendo o acesso à cultura gamer. Detalhes adicionais sobre futuros desdobramentos ou novas edições da ação ainda não foram divulgados pelas empresas."
-  ],
-  "tipo": "evento",
-  "tags": [
-   "Warner Bros Games",
-   "Digital Favela",
-   "Paraisopolis",
-   "Brasil",
-   "Eventos"
-  ],
-  "publicado_em": "2026-12-15T20:36:35+00:00",
-  "fontes": [
-   {
-    "nome": "Live MKT News",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQb0hTOGZwWnhRVzNnM2pyMzhEeUtyVnM5QUtUQzJtOE93eXVmeGR4ZmQ2aHpONHBPc185NXRFcXZQQmhBajB1V2pfYzQyQ0VUdWcyMkVyRFpjbjVMLXZsM3NOaVZwNEpZWGZiYXREU2tmejQwY1M0eVhFa2Nwb0RIV015R3FmRDZwaG9rTWlOUzBZb0JfaEM2LXlReWQ0ME9iVTlKdA?oc=5"
-   },
-   {
-    "nome": "Propmark",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeGp5ZGlIV0Q1VW15ckpTVjlKcFp1Y2d1Z091NnhTaGdPb2xEbmNTZG1RczJwWU9VTjB1RzVTREhkTlRiSi1kSUl6c0hSRzRHaF8wSnpFTVQ4UGFacFBmUHBXYnEzZm9yY1QzTmE3N1FEdHBObXN6QTNZbDdfODh5Y3k0eEQyQ04xUnF2NkpSQmtvZU1RdGU3NC04X3JuRER4RFZvbmtaeWo?oc=5"
-   },
-   {
-    "nome": "Creativosbr •",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQclMxQnV4YjhfVEswRFg0eWI1SXg0bUVzSnQxX2puZHMtSU03MUNxdXBUZGhlaTFISVExX05LbDBDS1JnOHJFeXlvQk5zcDVaOU9sMUQyLTB6MFRhTjFrVHRsRUpCLVZIdGNrVnREcmVsai1LZDVHa1E0YU5DX2x5MFE2M2hKaEN2aU1JNTI5Rm5XZzVLZHBmRHd5Y3NNY05FSmtnRk1sUVlCQQ?oc=5"
-   }
-  ],
-  "titulo_fonte": "Warner Bros. Games e Digital Favela levam experiência gamer a Paraisópolis",
-  "conferida_por": 3,
-  "imagem": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Cidade_de_Parais%C3%B3polis_com_o_Machad%C3%A3o_ao_fundo.jpg/1280px-Cidade_de_Parais%C3%B3polis_com_o_Machad%C3%A3o_ao_fundo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "credito": "aisfer / CC BY-SA 4.0, via Wikimedia Commons",
-   "link": "https://commons.wikimedia.org/wiki/File:Cidade_de_Parais%C3%B3polis_com_o_Machad%C3%A3o_ao_fundo.jpg",
-   "tema": "Paraisópolis"
-  }
- },
- {
-  "id": "magic-the-gathering-desbane-duas-cartas-poderosas-no-formato-commander-7a31d14e",
-  "editoria": "cards",
-  "titulo": "Magic: The Gathering desbane duas cartas poderosas no formato Commander",
-  "linha_fina": "Griselbrand está entre as cartas liberadas em uma grande atualização de regras do formato.",
-  "corpo": [
-   "O formato Commander de Magic: The Gathering passou por uma mudança relevante em suas regras. A Wizards of the Coast anunciou o desbanimento de duas cartas de alto poder para a modalidade, incluindo o lendário demônio Griselbrand.",
-   "A decisão altera o metagame do formato mais popular do card game, permitindo que os jogadores voltem a utilizar essas cartas em seus baralhos. A mudança marca uma grande atualização nas diretrizes que regem o Commander."
-  ],
-  "tipo": "atualizacao",
-  "tags": [
-   "Magic: The Gathering",
-   "MTG",
-   "Commander",
-   "Wizards of the Coast",
-   "Card Games"
-  ],
-  "publicado_em": "2026-12-15T20:35:05+00:00",
-  "fontes": [
-   {
-    "nome": "ICv2",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTWV0eHlSdXd6Njh0R3VhTjl0SE1rNU14N1ozdEhPNGExZkZJejRVMzNTY0FDNG1VMVB5UUg4c0kzRVJjTHdXWVE3cDZ6THBzWllJZW9MS3hSR3RMOEJkdFlwQUJFQlVwZUN4d21CRnVMNHV5MEhRSnNlcW9GeUtzQXo4VU56ZVRjV09BOFYzdHVpd3pXdmZMZER1TEdXcXRkbWlB?oc=5"
-   },
-   {
-    "nome": "VICE",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWVRXaVdBNVNfVS0zOG91TU1FQ1IyTFhJa0FpVkMwOHpGY1dHYTZkWFc2N082S2RPNElPYUNlOVpDM0x0eGtyWDQxd2dmYkZxQ1ZjY2o4amlvU2FicWdsNkVCYl9Pbm1TZUV5VE9HLWNIZEZmNTJrYjhCcUpDazVZQWJacExaUDMwU3o4bllLZ2labkNnT2hmbDgyaw?oc=5"
-   },
-   {
-    "nome": "Polygon.com",
-    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQb3I1dkFuaVBTUEN1WmVISUZiVFFvTW1FSGdROVVGeW5oeWdzcklrcjNjLUtRYXFqNDBQTnUyY0lPSXVUMnk3UUVtTGI4VG1VcjFHSFRQTmxJVUMzYWtaanJJU0ZzdF9kMnVzb3EwcmM1dDdobURESnc4REk1S3BOblZpSnBWUQ?oc=5"
-   },
-   {
-    "nome": "Star City Games",
-    "link": "https://articles.starcitygames.com/magic-the-gathering/two-iconic-creatures-finally-unbanned-in-commander/"
-   }
-  ],
-  "titulo_fonte": "Two Powerhouse 'Magic: The Gathering' Commander Cards Unbanned",
-  "conferida_por": 3,
-  "imagem": {
-   "url": "https://scg-static.starcitygames.com/articles/2026/12/aedf8d43-sylvan-primordial-card-733x1024.webp",
-   "credito": "Star City Games",
-   "link": "https://articles.starcitygames.com/magic-the-gathering/two-iconic-creatures-finally-unbanned-in-commander/"
-  },
-  "oculta": true
- },
- {
-  "id": "historia-da-bungie-e-criacao-de-halo-vao-virar-comedia-satirica-nos-ci-e62e4ffb",
-  "editoria": "mundo",
-  "titulo": "História da Bungie e criação de Halo vão virar comédia satírica nos cinemas",
-  "linha_fina": "Intitulado 'Halo’d', o filme vai retratar o início do estúdio em Chicago e sua relação conturbada com a Microsoft.",
-  "corpo": [
-   "A trajetória do estúdio Bungie e o nascimento da franquia Halo serão adaptados para as telonas, mas não no formato de ficção científica tradicional. O longa 'Halo’d' será uma comédia satírica focada na história dos fundadores da empresa, desde seus primeiros dias como uma pequena desenvolvedora em Chicago até a venda para a Microsoft.",
-   "O roteiro é baseado na reportagem \"The Complete, Untold History of Halo\", publicada em 2017 pela revista Vice. A trama promete abordar com bom humor como um grupo de amigos criou um dos maiores sucessos da indústria dos games e quase se destruiu no processo ao se integrar ao ecossistema da gigante de tecnologia.",
-   "A produção contará com roteiro reescrito por David Schneider (de 'A Morte de Stalin') em parceria com Kevin Leahy, partindo do texto original de Sam Mazany. O ator Ólafur Darri Ólafsson está confirmado no elenco, embora seu papel ainda não tenha sido divulgado. As gravações estão programadas para começar em 2027."
-  ],
-  "tipo": "anuncio",
-  "tags": [
-   "Halo",
-   "Bungie",
-   "Microsoft",
-   "Cinema",
-   "Games"
-  ],
-  "publicado_em": "2026-12-15T20:33:50+00:00",
-  "fontes": [
-   {
-    "nome": "Polygon",
-    "link": "https://www.polygon.com/halo-bungie-origin-movie-satirical-comedy/"
-   },
-   {
-    "nome": "GameSpot",
-    "link": "https://www.gamespot.com/articles/a-new-halo-movie-is-on-the-way-but-its-not-what-you-think/"
-   }
-  ],
-  "titulo_fonte": "Halo Is Officially Getting a Movie, but Not in the Way We Expected",
-  "conferida_por": 2,
-  "imagem": {
-   "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/halo-3.jpg?w=1600&h=900&fit=crop",
-   "credito": "Polygon",
-   "link": "https://www.polygon.com/halo-bungie-origin-movie-satirical-comedy/"
-  }
- },
- {
-  "id": "executivo-da-epic-games-diz-que-ia-podera-criar-jogo-no-nivel-de-gta-6-4a65afdb",
-  "editoria": "brasil",
-  "titulo": "Executivo da Epic Games diz que IA poderá criar jogo no nível de GTA 6 em poucos meses",
-  "linha_fina": "Daniel Vogel, COO da empresa, comentou nas redes sociais sobre o avanço da tecnologia no desenvolvimento de games.",
-  "corpo": [
-   "O diretor de operações (COO) da Epic Games, Daniel Vogel, surpreendeu a comunidade ao comentar sobre o potencial da inteligência artificial na indústria dos games. Segundo o executivo, a criação de um título com o porte e a complexidade de Grand Theft Auto 6 pode estar ao alcance da tecnologia em questão de meses.",
-   "A declaração foi feita no X (antigo Twitter), em resposta a uma publicação que questionava quanto tempo a IA levaria para reproduzir um trabalho que exigiu cerca de uma década de desenvolvimento da Rockstar Games. Para Vogel, GTA é uma obra-prima composta por recursos decomponíveis, e nenhum desses elementos estaria fora do alcance dos modelos de inteligência artificial no futuro próximo."
-  ],
-  "tipo": "noticia",
-  "tags": [
-   "Epic Games",
-   "GTA 6",
-   "Inteligencia Artificial",
-   "Tecnologia",
-   "Games"
-  ],
-  "publicado_em": "2026-12-15T20:32:54+00:00",
-  "fontes": [
-   {
-    "nome": "Proddigital POP",
-    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOa01iemxIU0xhMkl3SUJNcXVVSGVkR0Q4dkxEZGFNekJqTk1YNDJFSHVuQmpBSGp4enlXVm13d1NfNks3Y1dDcVltVTFCeDJkY3BnNDlRNDVYYXZZUU91X3lobW82UzVKeTBmQ3A2b09tTG81akxtM2tfWVlaZ0pwRFFkQm9kVVhOMmh2NGdUQ2h6YTFKMk1YNGpxYmQzTzlZaUsxRnpmVER6UkQ2ckU5b3F6WkxKU3JUVXROcTF0SmJnZXR3WmpDZ25ZTXZIakhibkFhQ01DMklVWHM?oc=5"
-   },
-   {
-    "nome": "SINDPD",
-    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAtU05wd1BpUjVtaDhjRVpIMXB6Vm5SQnRlM05xcVdmc05ubEVBUGZMQlRCZVh4ZnBPVE9DS0NNcFNxSThRRUprVXlHdjZkOGhnbEpVZllBZXFtaXh1cDRGMkpRZw?oc=5"
-   },
-   {
-    "nome": "IGN Brasil",
-    "link": "https://br.ign.com/grand-theft-auto-vi/158541/diretor-de-operacoes-da-epic-games-afirma-que-criar-um-jogo-como-gta-6-nao-esta-fora-do-alcance-da-i"
-   }
-  ],
-  "titulo_fonte": "Executivo da Epic Games afirma que IA poderá criar um jogo como GTA 6 em poucos meses",
-  "conferida_por": 3,
-  "imagem": {
-   "url": "https://sm.ign.com/t/ign_br/news/e/epic-games/epic-games-coo-says-making-a-game-like-gta-6-is-not-out-of-r_rbcm.1200.jpg",
-   "credito": "IGN Brasil",
-   "link": "https://br.ign.com/grand-theft-auto-vi/158541/diretor-de-operacoes-da-epic-games-afirma-que-criar-um-jogo-como-gta-6-nao-esta-fora-do-alcance-da-i"
   }
  }
 ]
