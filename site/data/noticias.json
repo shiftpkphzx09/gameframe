@@ -1,5 +1,416 @@
 [
  {
+  "id": "impressora-3d-roda-gta-vice-city-a-quase-45-fps-de-forma-nativa-1820e12b",
+  "editoria": "brasil",
+  "titulo": "Impressora 3D roda GTA: Vice City a quase 45 FPS de forma nativa",
+  "linha_fina": "Modificação usa o chip interno da máquina para rodar clássicos da Rockstar sem streaming de PC.",
+  "corpo": [
+   "Os desenvolvedores Paweł Jarczak e Damian Borkowski conseguiram fazer Grand Theft Auto: Vice City rodar nativamente em uma impressora 3D Snapmaker U1, alcançando média de 44,75 quadros por segundo. A façanha não envolve streaming de vídeo nem conexão com PC: o processamento gráfico é feito de verdade pelos componentes internos do aparelho.",
+   "A execução é possível graças ao hardware da impressora, que conta com uma GPU Arm Mali-G52 — componente comumente encontrado em celulares e caixas de TV. Para tirar proveito dessa sobra de poder, a dupla desenvolveu o firmware FluidU1. Outro facilitador é o display embutido de 3,5 polegadas, que possui resolução modesta de 480 x 320 pixels, aliviando bastante o peso para o chip.",
+   "Para rodar no sistema, os jogos foram recompilados diretamente para a arquitetura ARM em vez de emulados. No caso de Vice City, o projeto aproveita a base do reVC, engenharia reversa feita por fãs. Nos testes dos criadores, o título atingiu quase a taxa máxima de atualização da tela, limitada a 45 Hz. Além dele, GTA III e GTA: San Andreas também funcionaram no dispositivo, mantendo médias em torno de 28 FPS.",
+   "Apesar do feito impressionante, a estabilidade ainda varia. Em sessões com carregamentos e cenas mais pesadas, Vice City teve quedas para cerca de 34 FPS e fechou por proteção de memória após um minuto, enquanto San Andreas chegou a bater 21 FPS. O procedimento também é voltado para entusiastas: exige compilar arquivos de uma cópia original do jogo clássico no Linux e utilizar o firmware experimental, sendo compatível até o momento apenas com o controle DualSense."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "GTA Vice City",
+   "Mods",
+   "Hardware",
+   "Snapmaker U1"
+  ],
+  "publicado_em": "2027-01-02T16:19:17+00:00",
+  "fontes": [
+   {
+    "nome": "Critical Hits",
+    "link": "https://criticalhits.com.br/tech/snapmaker-u1-roda-gta-vice-city-a-quase-45-fps-sem-pc/"
+   },
+   {
+    "nome": "Adrenaline",
+    "link": "https://www.adrenaline.com.br/games/impressora-3d-roda-gta-vice-city-snapmaker-u1/"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://www.adrenaline.com.br/wp-content/uploads/2027/01/impressora-3d-roda-gta-vice-city-snapmaker-u1.jpg",
+   "credito": "Adrenaline",
+   "link": "https://www.adrenaline.com.br/games/impressora-3d-roda-gta-vice-city-snapmaker-u1/"
+  },
+  "titulo_fonte": "Snapmaker U1 roda GTA: Vice City a quase 45 FPS sem PC",
+  "conferida_por": 2,
+  "ia": "gemini"
+ },
+ {
+  "id": "industria-de-games-fecha-2026-com-mais-de-13-9-mil-demissoes-75b34a0a",
+  "editoria": "brasil",
+  "titulo": "Indústria de games fecha 2026 com mais de 13,9 mil demissões",
+  "linha_fina": "Número representa um aumento de 51% em relação ao ano anterior, segundo levantamento da ASGC.",
+  "corpo": [
+   "A indústria global de games encerrou o ano de 2026 com um aumento significativo nos cortes de pessoal. Ao todo, foram registradas 13.924 demissões ao longo do ano, o que representa uma alta de 51% em relação a 2025, quando o setor havia contabilizado 9.197 desligamentos. Os dados foram divulgados em um balanço publicado no dia 29 de dezembro por Amir Satvat, fundador da ASGC, comunidade que monitora o mercado de trabalho do setor desde 2022.",
+   "O total de postos de trabalho perdidos em 2026 só fica atrás do registrado em 2024, ano em que 15.631 profissionais foram demitidos. O levantamento aponta que ocorreram 232 rodadas de demissões durante o ano passado, sendo que apenas as cinco maiores responderam por 29% de todos os cortes efetuados.",
+   "Entre as reestruturações de maior impacto citadas pelo relatório está a da divisão de jogos da Microsoft, onde a CEO do Xbox, Asha Sharma, anunciou em julho o corte de cerca de 1.600 vagas e a saída de quatro estúdios da marca. Em outubro, a Electronic Arts também realizou cortes e fechou a BioWare — resultando no cancelamento do próximo Mass Effect. Segundo dados da Bloomberg, cerca de 50 das 400 demissões previstas na EA afetariam a equipe do estúdio.",
+   "A BioWare faz parte da lista de 67 estúdios que fecharam ou suspenderam atividades em 2026, grupo que também inclui a Gravity Well. Para 2027, as projeções iniciais de Satvat e da ASGC indicam que o setor pode chegar a 20 mil demissões e ao fechamento de até 83 empresas."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "Indústria de Games",
+   "ASGC",
+   "Xbox",
+   "Electronic Arts",
+   "BioWare"
+  ],
+  "publicado_em": "2027-01-02T16:25:34+00:00",
+  "fontes": [
+   {
+    "nome": "Critical Hits",
+    "link": "https://criticalhits.com.br/games/industria-de-games-registra-13-924-demissoes-em-2026/"
+   },
+   {
+    "nome": "GameVicio",
+    "link": "https://www.gamevicio.com/noticias/2027/01/demissoes-industria-games-2026/"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://criticalhits.com.br/wp-content/uploads/2027/01/industria-de-games-registra-13-924-demissoes-em-2026-featured.webp",
+   "credito": "Critical Hits",
+   "link": "https://criticalhits.com.br/games/industria-de-games-registra-13-924-demissoes-em-2026/"
+  },
+  "titulo_fonte": "Indústria de games registra 13.924 demissões em 2026",
+  "conferida_por": 2,
+  "ia": "gemini"
+ },
+ {
+  "id": "ceo-do-xbox-afirma-que-ia-trara-mudancas-dificeis-mas-aposta-em-jogos-db496e09",
+  "editoria": "mundo",
+  "titulo": "CEO do Xbox afirma que IA trará mudanças difíceis, mas aposta em jogos melhores",
+  "linha_fina": "Asha Sharma projeta avanços para a indústria em 2027 e defende que tecnologia ajudará a baratear hardware.",
+  "corpo": [
+   "A CEO do Xbox, Asha Sharma, compartilhou suas perspectivas para a indústria de games em relação ao avanço da inteligência artificial. Segundo a executiva, o setor passará por transformações complexas, mas o resultado final pode ser positivo, permitindo a criação de mais jogos de qualidade e o surgimento de hardwares mais acessíveis no futuro.",
+   "Sharma destacou que as barreiras de custos e complexidade na produção de jogos começaram a ruir recentemente e devem diminuir ainda mais rápido em 2027. Ela reconheceu que o aumento drástico na oferta de títulos já traz grandes desafios para a descoberta de novos games e para a própria sustentabilidade econômica do mercado, exigindo um esforço coletivo para ajudar desenvolvedores a encontrarem seus públicos.",
+   "Além do desenvolvimento de softwares, a comandante da marca Xbox relacionou o setor de games ao avanço dos sistemas de IA. Para ela, a experiência histórica da indústria em extrair o máximo de desempenho de componentes acessíveis e otimizar capacidade computacional servirá de lição para os próximos passos das tecnologias de inteligência artificial."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "Xbox",
+   "Asha Sharma",
+   "IA",
+   "Microsoft",
+   "Industria de Games"
+  ],
+  "publicado_em": "2027-01-02T16:26:02+00:00",
+  "fontes": [
+   {
+    "nome": "GamesRadar",
+    "link": "https://www.gamesradar.com/platforms/xbox/xbox-ceo-asha-sharma-says-change-will-be-hard-for-the-industry-as-ai-grows-but-we-could-have-more-great-games-more-affordable-hardware/"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://cdn.mos.cms.futurecdn.net/3NukmoAMMaZ6pHxrNLZKBW-1920-80.jpg",
+   "credito": "GamesRadar",
+   "link": "https://www.gamesradar.com/platforms/xbox/xbox-ceo-asha-sharma-says-change-will-be-hard-for-the-industry-as-ai-grows-but-we-could-have-more-great-games-more-affordable-hardware/"
+  },
+  "titulo_fonte": "Xbox CEO Asha Sharma says \"change will be hard\" for the industry as AI grows, but \"we could have more great games, more affordable hardware\"",
+  "conferida_por": 1,
+  "ia": "gemini"
+ },
+ {
+  "id": "marvel-s-midnight-suns-entra-em-promocao-com-90-de-desconto-no-pc-e-co-8abbf195",
+  "editoria": "brasil",
+  "titulo": "Marvel’s Midnight Suns entra em promoção com 90% de desconto no PC e consoles",
+  "linha_fina": "RPG tático com heróis da Marvel pode ser adquirido a partir de R$ 29,99 nas lojas digitais brasileiras.",
+  "corpo": [
+   "Os fãs de estratégia e quadrinhos têm uma boa oportunidade para atualizar a biblioteca. O RPG tático Marvel’s Midnight Suns recebeu um corte de preço de 90% nas principais plataformas digitais no Brasil, permitindo adquirir a edição básica por R$ 29,99 na Steam, no PlayStation 4 e no Xbox One.",
+   "Para quem joga nos consoles mais recentes, como PlayStation 5 e Xbox Series X|S, as versões aprimoradas saem a partir de R$ 34,99. Já a edição Lendária está custando R$ 49,95 no PC e nos consoles da atual geração. Essa opção mais completa inclui o passe de temporada, garantindo a chegada de Deadpool, Venom, Morbius e Tempestade ao elenco, além de missões e trajes inéditos.",
+   "Os prazos de validade variam conforme a loja digital. Na Steam, os preços promocionais ficam ativos até 4 de janeiro. Na PlayStation Store, o encerramento está agendado para 9 de janeiro, às 4h59 no horário de Brasília. Já no Xbox, o usuário precisa consultar a data limite diretamente na página do produto desejado.",
+   "Criado pela Firaxis Games e publicado pela 2K, o game combina lutas táticas baseadas em cartas com mecânicas de relacionamento entre os heróis na base da equipe. Na pele de Hunter, é possível montar um time ao lado de nomes como Homem-Aranha, Doutor Estranho, Blade e Magia. No PC, a Steam confirma que o título traz menus e legendas em português do Brasil."
+  ],
+  "tipo": "promocao",
+  "tags": [
+   "Marvel's Midnight Suns",
+   "Steam",
+   "PlayStation",
+   "Xbox",
+   "Promoção"
+  ],
+  "publicado_em": "2027-01-02T16:28:06+00:00",
+  "fontes": [
+   {
+    "nome": "Critical Hits",
+    "link": "https://criticalhits.com.br/ofertas/marvels-midnight-suns-ganha-desconto-de-90-e-custa-r-2999/"
+   },
+   {
+    "nome": "GameHall",
+    "link": "https://gamehall.com.br/marvel-midnight-suns-90-desconto-steam-ps5-xbox-janeiro-2027/"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://criticalhits.com.br/wp-content/uploads/2027/01/marvels-midnight-suns-ganha-desconto-de-90-e-custa-r-2999-featured.jpg",
+   "credito": "Critical Hits",
+   "link": "https://criticalhits.com.br/ofertas/marvels-midnight-suns-ganha-desconto-de-90-e-custa-r-2999/"
+  },
+  "titulo_fonte": "Marvel’s Midnight Suns ganha desconto de 90% e custa R$ 29,99",
+  "conferida_por": 2,
+  "ia": "gemini"
+ },
+ {
+  "id": "explosao-de-jogos-feitos-por-ia-esta-quebrando-a-descoberta-de-games-a-554a07bc",
+  "editoria": "mundo",
+  "titulo": "Explosão de jogos feitos por IA está 'quebrando' a descoberta de games, alerta CEO do Xbox",
+  "linha_fina": "Asha Sharma aponta que a facilidade de criação reduziu barreiras, mas sobrecarregou o mercado.",
+  "corpo": [
+   "A CEO do Xbox, Asha Sharma, alertou que a descoberta de novos jogos está enfrentando sérios problemas devido à explosão de títulos criados com modelos de inteligência artificial. Em uma mensagem de Ano Novo publicada no X, a executiva chegou a declarar que é possível que mais games tenham sido criados no último mês de dezembro do que em toda a história da indústria anterior a 2026.",
+   "O grande motor desse volume foi o avanço de ferramentas de IA generativa e modelos de linguagem, que permitiram que pessoas com pouca ou nenhuma experiência em desenvolvimento passassem a criar ou clonar jogos facilmente. O impacto já se reflete na Steam, onde quase 60% dos novos lançamentos de dezembro de 2026 continham declaração de uso de IA. A enxurrada de submissões foi tão alta que a Valve precisou cancelar a edição de fevereiro de 2027 do evento Next Fest e estuda apertar as regras para publicação de novos jogos.",
+   "Apesar do momento ser desafiador e encarecer o processo de encontrar jogadores em um dia que continua tendo apenas 24 horas, Sharma acredita que a democratização tornará a indústria maior. Para a executiva, embora nem tudo vá valer a pena ser jogado, o meio se tornará mais rico conforme mais pessoas puderem criar, cabendo à indústria ajudar os bons projetos a encontrarem seu público."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "Xbox",
+   "IA",
+   "Asha Sharma",
+   "Steam",
+   "Indústria"
+  ],
+  "publicado_em": "2027-01-02T16:28:29+00:00",
+  "fontes": [
+   {
+    "nome": "Video Games Chronicle",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOS0hHZ3RIaWNoaG9ObHNES0x4S3ZGb2lqMENxalk4Q192Q1BXQ2ZVMnB4a3RQbS1UajlxN0IzSTJ5Q01Yb2t1WTROQWl5N0s4UU1DQ0RMVG5CRVVqdkU3N1lNMTgtaEVCYzBzSTREbTMxX0NQZElWS3lSclNVeUQtWjJwLXNNcmNHUUVFcEFuOW1pcEVTVkhIUDFOck9EVU9uSlNlTFlYNVowR0dKUndDaDJ3?oc=5"
+   },
+   {
+    "nome": "VGC",
+    "link": "https://www.videogameschronicle.com/news/xbox-ceo-warns-game-discovery-is-breaking-due-to-explosion-in-ai-games/"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://www.videogameschronicle.com/files/2027/01/vgc-social-split-template.jpg",
+   "credito": "VGC",
+   "link": "https://www.videogameschronicle.com/news/xbox-ceo-warns-game-discovery-is-breaking-due-to-explosion-in-ai-games/"
+  },
+  "titulo_fonte": "Xbox CEO warns game discovery is ‘breaking’ due to explosion in AI games",
+  "conferida_por": 2,
+  "ia": "gemini"
+ },
+ {
+  "id": "bloodpulse-chega-a-steam-em-meados-de-2027-com-tiros-mutaveis-83f41d99",
+  "editoria": "brasil",
+  "titulo": "BLOODPULSE chega à Steam em meados de 2027 com tiros mutáveis",
+  "linha_fina": "Roguelite da AzoresDeep permite trocar efeitos dos disparos em tempo real.",
+  "corpo": [
+   "A AzoresDeep revelou BLOODPULSE, um roguelite de ação que chega à Steam com previsão de lançamento para meados de 2027. O jogo traz um sistema inovador que permite modificar os efeitos dos projéteis durante o combate, sem abrir menus de pausa.",
+   "No título, o jogador controla uma pequena criatura que tenta fugir de uma instalação que se reconstrói a cada partida. Fragmentos flutuantes, os chamados Shards, definem propriedades dos disparos — um pode fazer ricochete, outro gera explosão — e podem ser combinados em tempo real.",
+   "A estrutura da instalação oferece mais de 90 configurações de salas distribuídas em quatro andares, além de armas, ataques especiais e amuletos para personalizar a estratégia. Em algumas áreas aparece a “Red Night”, um modo de ondas sucessivas que coloca o risco de continuar ou sair com os recursos.",
+   "A publicação ficará a cargo da RedloopWire e a versão para PC suportará teclado, mouse e controle. Até o momento, a Steam ainda não indica preço, data exata ou suporte a texto em português brasileiro.",
+   "Interessados podem já colocar BLOODPULSE na lista de desejos da Steam enquanto aguardam mais detalhes."
+  ],
+  "tipo": "anuncio",
+  "tags": [
+   "bloodpulse",
+   "azoresdeep",
+   "roguelite",
+   "steam",
+   "pc"
+  ],
+  "publicado_em": "2027-01-02T16:29:19+00:00",
+  "fontes": [
+   {
+    "nome": "Critical Hits",
+    "link": "https://criticalhits.com.br/games/bloodpulse-chega-a-steam-em-2027-com-tiros-que-mudam-durante-a-luta/"
+   },
+   {
+    "nome": "GameHall",
+    "link": "https://gamehall.com.br/bloodpulse-roguelite-acao-trailer-steam-2027/"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://criticalhits.com.br/wp-content/uploads/2027/01/bloodpulse-chega-a-steam-em-2027-com-tiros-que-mudam-durante-a-luta-featured.webp",
+   "credito": "Critical Hits",
+   "link": "https://criticalhits.com.br/games/bloodpulse-chega-a-steam-em-2027-com-tiros-que-mudam-durante-a-luta/"
+  },
+  "titulo_fonte": "BLOODPULSE chega à Steam em 2027 com tiros que mudam durante a luta",
+  "conferida_por": 2,
+  "ia": "groq"
+ },
+ {
+  "id": "mtggoldfish-analisa-combo-que-gera-vantagem-de-milhar-em-magic-18353107",
+  "editoria": "cards",
+  "titulo": "MTGGoldfish analisa combo que gera vantagem de milhar em Magic",
+  "linha_fina": "Artigo questiona como um formato pode ser equilibrado com a presença de um combo poderoso.",
+  "corpo": [
+   "A MTGGoldfish publicou um artigo intitulado “Single Scoop: How Good Can a Format Be if This Combo Exists??” em que discute um combo que gera considerável vantagem de cartas, usando a carta “Cruel Calculation” para criar um efeito de milhar (\"mill\"). O texto levanta a questão de quão saudável um formato pode ser quando tal combo está disponível.",
+   "Além do combo, a matéria traz dados da temporada 20 do Commander Clash, apresentando estatísticas de jogos, cartas mais usadas e tendências de duração das partidas. Também inclui um resumo do “Magic: The Gathering Wrapped 2026”, destacando fatos e números relevantes do último ano.",
+   "A publicação ainda destaca o formato Pauper, que restringe o baralho a cartas comuns, e menciona a carta “Raffine”, que já dominou o Standard em ocasiões anteriores. O conteúdo faz parte de um programa semanal de discussão, apresentado por Crim (TheAsianAvenger), Seth (SaffronOlive) e Richard (BlackTuna)."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "magic",
+   "mtg",
+   "pauper",
+   "commander",
+   "mtggoldfish"
+  ],
+  "publicado_em": "2027-01-02T16:33:42+00:00",
+  "fontes": [
+   {
+    "nome": "MTGGoldfish",
+    "link": "https://www.mtggoldfish.com/articles/single-scoop-how-good-can-a-format-be-if-this-combo-exists"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://images1.mtggoldfish.com/featured_images/11883/rona_featured.webp",
+   "credito": "MTGGoldfish",
+   "link": "https://www.mtggoldfish.com/articles/single-scoop-how-good-can-a-format-be-if-this-combo-exists"
+  },
+  "titulo_fonte": "Single Scoop: How Good Can a Format Be if This Combo Exists??",
+  "conferida_por": 1,
+  "ia": "groq"
+ },
+ {
+  "id": "thirty-flights-of-loving-thriller-em-montagem-que-antecede-gta-6-f6958f57",
+  "editoria": "mundo",
+  "titulo": "Thirty Flights of Loving: thriller em montagem que antecede GTA 6",
+  "linha_fina": "Blendo Games usa cortes rápidos e ausência de diálogos para contar uma história em 30 minutos.",
+  "corpo": [
+   "A coluna \"Weird Weekend\" da PC Gamer dedicou a última edição a Thirty Flights of Loving, pequeno thriller de primeira‑person da Blendo Games, que vem ganhando atenção por tratar a narrativa como um filme, usando montagem e jump‑cuts ao invés de cutscenes tradicionais.",
+   "O jogo, que pode ser concluído em menos de meia‑hora, elimina indicadores de objetivo, diálogos e UI. O jogador avança apenas pelas imagens que surgem, sentindo-se como um espectador que acompanha a vida do protagonista, Citizen Abel, de forma fragmentada e visual.",
+   "Segundo o diretor Brendon Chung, a ideia era apresentar o trio criminoso – Abel, Anita e Borges – sem uma única palavra falada. Em poucos segundos, o título mostra cada personagem em papéis diferentes (demolidor, mecânico, atirador etc.), permitindo que o jogador compreenda suas funções apenas pelas imagens.",
+   "Um dos momentos mais comentados é a sequência da decolagem de um hidroavião que, num instante, corta para um depósito ensanguentado e para Anita apontando um UZI. Chung descreve essa mudança brusca como um \"smash cut\" intencional, projetado para confundir e, ao mesmo tempo, envolver o cérebro do jogador.",
+   "A abordagem lembra o primeiro Half‑Life, que também guiava o jogador sem marcadores, mas vai além ao transformar a própria jogabilidade em uma ferramenta de edição cinematográfica. Técnicas que hoje aparecem em títulos de grande orçamento, como GTA 6, já estavam sendo experimentadas por Blendo Games há quase duas décadas."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "indie",
+   "pc",
+   "blendo games",
+   "cinematics",
+   "thirty flights of loving"
+  ],
+  "publicado_em": "2027-01-02T16:34:59+00:00",
+  "fontes": [
+   {
+    "nome": "PC Gamer",
+    "link": "https://www.pcgamer.com/games/grand-theft-auto/long-before-gta-6-was-cutting-to-the-chase-with-slick-montages-there-was-thirty-flights-of-loving/"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://cdn.mos.cms.futurecdn.net/EuGgEeAKFvpXo7h7VCTN6b-1920-80.jpg",
+   "credito": "PC Gamer",
+   "link": "https://www.pcgamer.com/games/grand-theft-auto/long-before-gta-6-was-cutting-to-the-chase-with-slick-montages-there-was-thirty-flights-of-loving/"
+  },
+  "titulo_fonte": "Long before GTA 6 was cutting to the chase with slick montages, there was Thirty Flights of Loving",
+  "conferida_por": 1,
+  "ia": "groq"
+ },
+ {
+  "id": "calendario-dos-25-jogos-mais-esperados-de-2027-ja-tem-datas-definidas-e1d27117",
+  "editoria": "brasil",
+  "titulo": "Calendário dos 25 jogos mais esperados de 2027 já tem datas definidas",
+  "linha_fina": "A lista da Adrenaline traz 25 títulos com lançamentos previstos entre janeiro e dezembro de 2027.",
+  "corpo": [
+   "A Adrenaline compilou, em 2 de janeiro de 2027, os 25 jogos que as próprias desenvolvedoras já confirmaram para o próximo ano. A seleção abrange títulos de PC, PS5, Xbox Series e o recém‑lançado Nintendo Switch 2, seguindo a ordem cronológica dos lançamentos sem estabelecer ranking.",
+   "No primeiro semestre, sete estreias estão previstas em apenas 40 dias. O ano começa com Stranger Than Heaven em 15 de janeiro (PS5, Xbox Series e PC) e segue com Metroid Ravenous e Until Dawn 2 em 28 de janeiro, ambos exclusivos do Switch 2 e PS5, respectivamente. Fevereiro traz Metro 2039 (4), Tomb Raider: Legacy of Atlantis (12) e Persona 4 Revival (18), sendo este último chegando ao Switch 2 somente em maio.",
+   "Março e abril são marcados por Fable (23), State of Decay 3 (2), The Duskbloods (18), Exodus (7), Final Fantasy VII Revelation (8) e Mega Man: Dual Override (23). Em maio, o destaque é God of War Laufey (20), enquanto junho encerra a primeira metade com Squadron 42 (30).",
+   "A lista inclui ainda lançamentos previstos para o segundo semestre, como Resident Evil Veronica, Kingdom Hearts IV, Pokémon Ventos e Ondas e outros títulos ainda sem data fixa. Como todo calendário de lançamentos, está sujeito a alterações, mas oferece um panorama sólido para quem quer programar as maratonas de 2027."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "games",
+   "2027",
+   "lançamentos"
+  ],
+  "publicado_em": "2027-01-02T16:35:37+00:00",
+  "fontes": [
+   {
+    "nome": "Adrenaline",
+    "link": "https://www.adrenaline.com.br/games/jogos-mais-esperados-2027/"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://www.adrenaline.com.br/wp-content/uploads/2027/01/jogos-mais-esperados-2027-26.jpg",
+   "credito": "Adrenaline",
+   "link": "https://www.adrenaline.com.br/games/jogos-mais-esperados-2027/"
+  },
+  "titulo_fonte": "Os 25 jogos mais esperados de 2027",
+  "conferida_por": 1,
+  "ia": "groq"
+ },
+ {
+  "id": "ceo-da-xbox-alerta-sobre-impacto-da-ia-nos-jogos-em-2027-bfe8dda0",
+  "editoria": "mundo",
+  "titulo": "CEO da Xbox alerta sobre impacto da IA nos jogos em 2027",
+  "linha_fina": "Asha Sharma fala dos benefícios e dos desafios da inteligência artificial para a indústria.",
+  "corpo": [
+   "A CEO da Xbox, Asha Sharma, publicou na última jornada de Ano Novo um comunicado extenso nas redes sociais, abordando como a inteligência artificial (IA) deve moldar o futuro dos games em 2027.",
+   "No texto, Sharma reconheceu o potencial positivo da IA, mas também apontou desafios, como a dificuldade de descoberta em meio a um volume crescente de novos títulos e a possibilidade de que \"nem tudo valerá a pena jogar\".",
+   "Ela encerrou ressaltando a importância de a indústria \"acertar\" ao integrar essas tecnologias, reforçando o compromisso da Xbox em equilibrar inovação e qualidade para os jogadores."
+  ],
+  "tipo": "noticia",
+  "tags": [
+   "Xbox",
+   "Microsoft",
+   "IA",
+   "gaming"
+  ],
+  "publicado_em": "2027-01-02T16:35:45+00:00",
+  "fontes": [
+   {
+    "nome": "Pure Xbox",
+    "link": "https://www.purexbox.com/news/2027/01/xbox-ceo-issues-statement-about-how-gaming-will-be-affected-by-ai-in-2027"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://images.purexbox.com/0e65379875ca7/large.jpg",
+   "credito": "Pure Xbox",
+   "link": "https://www.purexbox.com/news/2027/01/xbox-ceo-issues-statement-about-how-gaming-will-be-affected-by-ai-in-2027"
+  },
+  "titulo_fonte": "Xbox CEO Issues Statement About How 'Gaming Will Be Affected By AI In 2027'",
+  "conferida_por": 1,
+  "ia": "groq"
+ },
+ {
+  "id": "remake-de-star-wars-kotor-2-pode-virar-realidade-diz-chris-avellone-f352dfed",
+  "editoria": "mundo",
+  "titulo": "Remake de Star Wars: KOTOR 2 pode virar realidade, diz Chris Avellone",
+  "linha_fina": "Designer afirma que seria viável se mantiver a história e reintegrar conteúdo cortado",
+  "corpo": [
+   "Um entrevista gravada com o designer chefe Chris Avellone, divulgada recentemente, indica que ele estaria disposto a voltar à série para um remake de Star Wars: Knights of the Old Republic II, desde que o projeto seja conduzido da maneira correta.",
+   "Avellone ressaltou que o foco deveria ser em melhorias de qualidade de vida e em não alterar excessivamente a narrativa, além de restaurar o conteúdo que foi cortado na fase original devido ao curto ciclo de desenvolvimento da Obsidian, que resultou na exclusão de diálogos, locais e cenas importantes.",
+   "Ele ainda agradeceu à comunidade de modders por ter recuperado parte desse material, reconhecendo que isso ajudou a manter viva a experiência completa do jogo.",
+   "Em paralelo, a Saber Interactive, responsável pelo remake de Star Wars: Knights of the Old Republic, comentou que um remake da sequência é \"muito mais provável do que não\", reforçando a possibilidade de um novo título, embora ainda não haja anúncio oficial.",
+   "Até o momento não há confirmação oficial de nenhum estúdio ou da Lucasfilm, portanto a proposta permanece como rumor alimentado por declarações de desenvolvedores."
+  ],
+  "tipo": "rumor",
+  "tags": [
+   "Star Wars",
+   "KOTOR",
+   "Obsidian",
+   "Saber Interactive",
+   "RPG"
+  ],
+  "publicado_em": "2027-01-02T16:36:02+00:00",
+  "fontes": [
+   {
+    "nome": "GamesRadar",
+    "link": "https://www.gamesradar.com/games/rpg/star-wars-knights-of-the-old-republic-2-remake-would-be-worth-it-to-restore-the-rpgs-cut-content-former-lead-designer-says/"
+   }
+  ],
+  "cartas": [],
+  "imagem": {
+   "url": "https://cdn.mos.cms.futurecdn.net/xtNZwkm8Vne9iZu6a5MBmh-1920-80.jpg",
+   "credito": "GamesRadar",
+   "link": "https://www.gamesradar.com/games/rpg/star-wars-knights-of-the-old-republic-2-remake-would-be-worth-it-to-restore-the-rpgs-cut-content-former-lead-designer-says/"
+  },
+  "titulo_fonte": "Star Wars: Knights of the Old Republic 2 remake would be worth it to restore the RPG's cut content",
+  "conferida_por": 1,
+  "ia": "groq"
+ },
+ {
   "id": "payday-3-esta-gratuito-na-epic-games-store-ate-7-de-janeiro-2b59e39f",
   "editoria": "brasil",
   "titulo": "PAYDAY 3 está gratuito na Epic Games Store até 7 de janeiro",
@@ -16514,434 +16925,5 @@
   "titulo_fonte": "Ex-líder criativo da Bungie retorna a Halo pela Methodical Games, da Activision",
   "conferida_por": 1,
   "ia": "groq"
- },
- {
-  "id": "squadron-42-chega-ao-pc-em-30-de-junho-de-2027-apos-14-anos-de-espera-0610544d",
-  "editoria": "mundo",
-  "titulo": "Squadron 42 chega ao PC em 30 de junho de 2027 após 14 anos de espera",
-  "linha_fina": "Campanha single-player de Star Citizen tem data oficial de lançamento",
-  "corpo": [
-   "A desenvolvedora Cloud Imperium Games confirmou que Squadron 42, a campanha single‑player do universo Star Citizen, será lançada para PC em 30 de junho de 2027. O título, anunciado pela primeira vez no Kickstarter de 2012, chega 14 anos depois da sua revelação inicial, marcando um dos lançamentos mais esperados da comunidade de simuladores espaciais.",
-   "Situado no ano de 2945, o jogo coloca o jogador como recruta da United Empire of Earth (UEE) Navy, embarcado em uma gigantesca nave‑capital. A trama promete decisões rápidas, relacionamentos a bordo e missões que podem mudar o rumo da própria legião. O elenco de vozes e captura de movimentos reúne nomes de peso da Hollywood, como Mark Hamill, Gary Oldman, Gillian Anderson, Ben Mendelsohn, Henry Cavill, Andy Serkis, John Rhys‑Davies, entre outros.",
-   "Squadron 42 surge enquanto o projeto principal, Star Citizen, ainda está em fase alpha e já ultrapassou a impressionante marca de US$ 1,1 bilhão em financiamento coletivo. O investimento colossal, iniciado em 2012, fez do jogo um dos mais caros da história, mas a campanha single‑player foi desenvolvida como um spin‑off narrativo independente, inspirado nos clássicos da série Wing Commander.",
-   "\"Blending spectacular, expansive set pieces with intimate, character‑driven narratives,\" afirma o press release oficial, destacando a combinação de grandes cenários espaciais com histórias focadas nos personagens. O jogo promete alternar entre combate de caças, batalhas espaciais e missões a pé em estações e outposts, oferecendo ao jogador liberdade tática e estratégica.",
-   "Com o anúncio, a Cloud Imperium Games busca um ponto de virada de relações públicas após anos de desenvolvimento prolongado. A data de 30 de junho de 2027 coloca Squadron 42 como o primeiro grande título da empresa a sair do estágio de acesso antecipado, trazendo esperanças de que o universo de Star Citizen finalmente tenha um desfecho narrativo concreto."
-  ],
-  "tipo": "anuncio",
-  "tags": [
-   "star citizen",
-   "squadron 42",
-   "pc",
-   "cloud imperium games",
-   "space"
-  ],
-  "publicado_em": "2026-12-16T22:12:36+00:00",
-  "fontes": [
-   {
-    "nome": "PC Gamer",
-    "link": "https://www.pcgamer.com/games/sim/squadron-42-star-citizens-singleplayer-campaign-is-finally-set-to-launch-in-june-2027-15-years-after-it-was-announced/"
-   },
-   {
-    "nome": "GamesRadar",
-    "link": "https://www.gamesradar.com/games/action/after-14-years-star-citizen-devs-are-finally-releasing-a-game-a-spin-off-to-their-unfinished-space-mmo-thats-also-been-over-a-decade-in-the-making/"
-   }
-  ],
-  "cartas": [],
-  "imagem": {
-   "url": "https://cdn.mos.cms.futurecdn.net/xujwArJRuRerpwz6BhxiUn-1920-80.jpg",
-   "credito": "PC Gamer",
-   "link": "https://www.pcgamer.com/games/sim/squadron-42-star-citizens-singleplayer-campaign-is-finally-set-to-launch-in-june-2027-15-years-after-it-was-announced/"
-  },
-  "titulo_fonte": "Squadron 42, Star Citizen's singleplayer campaign, is finally set to launch in June 2027—15 years after it was announced",
-  "conferida_por": 2,
-  "ia": "groq"
- },
- {
-  "id": "warcraft-pode-antecipar-tendencias-para-o-futuro-do-commander-em-magic-eb0a05a3",
-  "editoria": "cards",
-  "titulo": "Warcraft pode antecipar tendências para o futuro do Commander em Magic",
-  "linha_fina": "MTGGoldfish aponta paralelos entre a evolução de Warcraft e a do formato Commander.",
-  "corpo": [
-   "Um artigo recente da MTGGoldfish, datado de 16 de dezembro de 2026, sugere que a evolução de Warcraft pode oferecer pistas sobre a direção que o formato Commander de Magic: The Gathering seguirá. A matéria destaca que “Warcraft’s evolution and Magic’s evolution have strong parallels” e questiona se o futuro conteúdo de “WOW Forever” pode ser um vislumbre das próximas mudanças no Commander.",
-   "A publicação não traz anúncios oficiais da Wizards of the Coast nem detalhes concretos sobre cartas, mecânicas ou lançamentos. Trata‑se de uma especulação baseada em observações de tendências entre os dois universos, portanto o texto deve ser considerado um rumor até que a empresa confirme qualquer novidade."
-  ],
-  "tipo": "rumor",
-  "tags": [
-   "magic",
-   "warcraft",
-   "commander",
-   "mtg"
-  ],
-  "publicado_em": "2026-12-16T22:13:03+00:00",
-  "fontes": [
-   {
-    "nome": "MTGGoldfish",
-    "link": "https://www.mtggoldfish.com/articles/warcraft-reveals-commander-s-future"
-   }
-  ],
-  "cartas": [],
-  "imagem": {
-   "url": "https://images1.mtggoldfish.com/featured_images/11837/thumb_wow_commander_2_featured.webp",
-   "credito": "MTGGoldfish",
-   "link": "https://www.mtggoldfish.com/articles/warcraft-reveals-commander-s-future"
-  },
-  "titulo_fonte": "Warcraft Reveals Commander's Future",
-  "conferida_por": 1,
-  "ia": "groq",
-  "oculta": true,
-  "editado_em": "2026-12-16T22:42:40+00:00"
- },
- {
-  "id": "commander-clash-ao-vivo-na-magiccon-atlanta-gera-caos-entre-o-publico-c220812d",
-  "editoria": "cards",
-  "titulo": "Commander Clash ao vivo na MagicCon Atlanta gera caos entre o público",
-  "linha_fina": "Podcast revela desbannings de Griselbrand e Sylvan Primordial e destaca novo formato de Pauper e partidas de Commander de quatro jogadores.",
-  "corpo": [
-   "O MagicCon de Atlanta trouxe ao vivo o Commander Clash, um torneio que mistura a tradicional partida de Commander com a presença barulhenta do público, gerando momentos de caos e diversão.",
-   "O episódio 282 do Commander Clash Podcast, apresentado por Crim (TheAsianAvenger), Seth (SaffronOlive) e Richard (BlackTuna), analisou os recentes desbannings de Griselbrand e Sylvan Primordial, explicando o impacto dessas cartas no formato.",
-   "O evento também renovou o sistema de brackets e destacou o formato Pauper, onde apenas cartas comuns são permitidas, além de introduzir partidas de Commander para quatro jogadores, cada uma com um tema semanal diferente.",
-   "Os apresentadores responderam perguntas da comunidade ao vivo, reforçando a conexão entre jogadores e organizadores, e lembraram que o conteúdo é exclusivo para quem acompanha o MagicCon."
-  ],
-  "tipo": "evento",
-  "tags": [
-   "magic",
-   "commander",
-   "magiccon",
-   "podcast",
-   "mtg"
-  ],
-  "publicado_em": "2026-12-16T22:13:47+00:00",
-  "fontes": [
-   {
-    "nome": "MTGGoldfish",
-    "link": "https://www.mtggoldfish.com/articles/commander-but-the-audience-causes-chaos-commander-clash-live-magiccon-atlanta"
-   }
-  ],
-  "cartas": [
-   {
-    "nome": "Griselbrand",
-    "jogo": "magic",
-    "imagem": "https://cards.scryfall.io/normal/front/4/0/4069e510-f3f3-4668-9f13-3546fa9bc7c3.jpg?1797248856",
-    "arte": "https://cards.scryfall.io/art_crop/front/4/0/4069e510-f3f3-4668-9f13-3546fa9bc7c3.jpg?1797248856",
-    "link": "https://scryfall.com/card/inr/115/griselbrand",
-    "credito": "Scryfall · arte de Igor Kieryluk",
-    "citada": "Griselbrand"
-   },
-   {
-    "nome": "Sylvan Primordial",
-    "jogo": "magic",
-    "imagem": "https://cards.scryfall.io/normal/front/0/4/0483c869-38dc-4b0b-82f3-dd08a1ab985f.jpg?1797249755",
-    "arte": "https://cards.scryfall.io/art_crop/front/0/4/0483c869-38dc-4b0b-82f3-dd08a1ab985f.jpg?1797249755",
-    "link": "https://scryfall.com/card/gtc/136/sylvan-primordial",
-    "credito": "Scryfall · arte de Stephan Martiniere",
-    "citada": "Sylvan Primordial"
-   }
-  ],
-  "imagem": {
-   "url": "https://images1.mtggoldfish.com/featured_images/11842/CC_Live_Atlanta_featured.webp",
-   "credito": "MTGGoldfish",
-   "link": "https://www.mtggoldfish.com/articles/commander-but-the-audience-causes-chaos-commander-clash-live-magiccon-atlanta"
-  },
-  "titulo_fonte": "Commander, but the Audience Causes Chaos | Commander Clash Live MagicCon Atlanta",
-  "conferida_por": 1,
-  "ia": "groq",
-  "oculta": true,
-  "editado_em": "2026-12-16T22:46:37+00:00"
- },
- {
-  "id": "playtonic-revela-trailer-da-definitive-edition-de-yooka-laylee-e-o-imp-ceb53192",
-  "editoria": "brasil",
-  "titulo": "Playtonic revela trailer da Definitive Edition de Yooka-Laylee e o Impossible Lair para Switch 2",
-  "linha_fina": "Versão aprimorada chega em 15 de dezembro de 2026 com melhorias visuais, trilha orquestrada e upgrade gratuito para quem já tem o jogo.",
-  "corpo": [
-   "A Playtonic divulgou o trailer oficial da Definitive Edition de Yooka‑Laylee and the Impossible Lair, anunciando que o título chega ao Nintendo Switch 2 no dia 15 de dezembro de 2026. O vídeo apresenta trechos da clássica aventura da dupla Yooka e Laylee, já adaptados para o novo console da Nintendo.",
-   "O material destaca aprimoramentos visuais significativos, uma trilha sonora totalmente orquestrada e conteúdo extra que enriquece a experiência original. Além disso, a editora garantiu que quem já possui o jogo na sua versão anterior receberá a atualização de forma gratuita, sem custo adicional.",
-   "Com o selo Definitive Edition, a Playtonic promete uma experiência mais polida e completa, reforçando o compromisso da série com a qualidade e a nostalgia dos fãs de plataformas. O lançamento está programado exclusivamente para o Nintendo Switch 2, mantendo a tradição de suportar a biblioteca da console."
-  ],
-  "tipo": "anuncio",
-  "tags": [
-   "Yooka-Laylee",
-   "Nintendo Switch 2",
-   "Playtonic",
-   "platformer",
-   "trailer"
-  ],
-  "publicado_em": "2026-12-16T22:14:11+00:00",
-  "fontes": [
-   {
-    "nome": "Nintendo Blast",
-    "link": "https://www.nintendoblast.com.br/2026/12/yooka-laylee-and-the-impossible-lair-definitive-edition-confira-trailer-de-lancamento-para-nintendo-switch-2.html"
-   }
-  ],
-  "cartas": [],
-  "imagem": {
-   "url": "https://assets.nintendo.com/image/upload/ar_16:9,c_lpad,w_1240/b_white/f_auto/q_auto/store/software/switch2/70010000098659/b90891e0bf329777953ecf850cd5f7bd70608d67c387b2d4e2056b373ac64283",
-   "credito": "Nintendo Life",
-   "link": "https://www.nintendoblast.com.br/2026/12/yooka-laylee-and-the-impossible-lair-definitive-edition-confira-trailer-de-lancamento-para-nintendo-switch-2.html"
-  },
-  "titulo_fonte": "Yooka-Laylee and the Impossible Lair: Definitive Edition - confira trailer de lançamento para Nintendo Switch 2",
-  "conferida_por": 1,
-  "ia": "groq",
-  "editado_em": "2026-12-16T22:43:34+00:00"
- },
- {
-  "id": "silent-hill-townfall-chega-em-1a-pessoa-ambientado-na-escocia-dos-anos-f60e28c0",
-  "editoria": "mundo",
-  "titulo": "Silent Hill: Townfall chega em 1ª pessoa, ambientado na Escócia dos anos 90",
-  "linha_fina": "A nova entrega da série troca a clássica visão de trás por primeira pessoa e leva os jogadores à Escócia dos anos 90.",
-  "corpo": [
-   "Silent Hill: Townfall chegou ao mercado em setembro de 2026, marcando a primeira incursão da franquia em perspectiva de primeira pessoa. Além da mudança de câmera, o jogo transporta a atmosfera sombria da série para uma pequena cidade costeira da Escócia nos anos 1990, mantendo os elementos de horror que definem a saga.",
-   "Em entrevista ao GamesRadar, Jon McKellan, co‑fundador da Screen Burn Interactive e escritor‑diretor de Townfall, explicou que a equipe buscou algo \"único, diferente e novo\" quando a Konami lhes confiou o projeto. A ideia inicial era criar uma nova cidade na Europa do Norte; a escolha da Escócia veio da vontade de explorar arquitetura e sensações distintas, mantendo o clima opressor típico de Silent Hill. O diretor descreve o processo visual como a criação de \"beautiful corners\", pequenas áreas testadas para definir o visual final antes de expandir o mundo.",
-   "McKellan também revelou que os três protagonistas – Simon, Zoe e Richard – foram definidos nos primeiros três a seis meses de escrita, formando um núcleo sólido que guiou a narrativa. Segundo ele, apesar da nova localização e da mudança de perspectiva, a essência da série permaneceu intacta, oferecendo aos fãs uma experiência familiar sob uma luz totalmente diferente."
-  ],
-  "tipo": "noticia",
-  "tags": [
-   "silent hill",
-   "konami",
-   "first-person",
-   "scotland",
-   "2026"
-  ],
-  "publicado_em": "2026-12-16T22:14:20+00:00",
-  "fontes": [
-   {
-    "nome": "GamesRadar",
-    "link": "https://www.gamesradar.com/games/silent-hill/silent-hill-townfalls-jon-mckellan-on-nailing-that-town-in-a-whole-new-way-and-painting-the-familiar-in-a-different-light/"
-   }
-  ],
-  "cartas": [],
-  "imagem": {
-   "url": "https://cdn.mos.cms.futurecdn.net/rAMvL9bdo5ZueahMPXoUE-1920-80.jpg",
-   "credito": "GamesRadar",
-   "link": "https://www.gamesradar.com/games/silent-hill/silent-hill-townfalls-jon-mckellan-on-nailing-that-town-in-a-whole-new-way-and-painting-the-familiar-in-a-different-light/"
-  },
-  "titulo_fonte": "Silent Hill: Townfall's Jon McKellan on nailing 'that town' in a whole new way and painting the familiar \"in a different light\"",
-  "conferida_por": 1,
-  "ia": "groq"
- },
- {
-  "id": "dokev-da-pearl-abyss-tem-nova-data-de-lancamento-2028-7ca79aa9",
-  "editoria": "brasil",
-  "titulo": "DokeV da Pearl Abyss tem nova data de lançamento: 2028",
-  "linha_fina": "Estúdio que lançou Crimson Desert anuncia trailer de gameplay e confirma lançamento para 2028.",
-  "corpo": [
-   "A Pearl Abyss divulgou nesta sexta‑feira (16/12) um novo trailer de gameplay de DokeV, o próximo título multiplayer do estúdio responsável por Crimson Desert. O vídeo destaca a imensidão do mundo, a variedade de atividades disponíveis e o estilo de combate que mistura captura de criaturas ao estilo Pokémon com tiroteios em terceira pessoa e habilidades especiais. Conforme a descrição, todo o material foi capturado diretamente na engine do jogo, embora carregue o aviso de que se trata de um produto em desenvolvimento e a versão final pode mudar.",
-   "No final do trailer aparece a informação de que DokeV está programado para ser lançado em 2028, marcando a primeira data oficial divulgada desde que o game foi anunciado há sete anos e teve seu primeiro trailer no Game Awards de 2021. A Pearl Abyss aproveitou a oportunidade para indicar que, após a fase intensiva de updates e correções em Crimson Desert – lançado em março de 2026 – o estúdio volta seu foco ao novo projeto, que tem como público‑alvo um público mais jovem.",
-   "A empresa ainda ressalta que DokeV chegará em múltiplas versões, incluindo uma \"Enhanced Edition\" que já está disponível para compra na Nuuvem, embora ainda não haja detalhes sobre preço ou plataformas específicas. O anúncio reforça a estratégia da Pearl Abyss de diversificar seu portfólio, passando de um MMORPG de grande escala para um título que combina elementos de coleta de criaturas e ação em terceira pessoa."
-  ],
-  "tipo": "anuncio",
-  "tags": [
-   "Pearl Abyss",
-   "DokeV",
-   "Crimson Desert",
-   "2028",
-   "multiplayer"
-  ],
-  "publicado_em": "2026-12-16T22:14:40+00:00",
-  "fontes": [
-   {
-    "nome": "Adrenaline",
-    "link": "https://www.adrenaline.com.br/games/dokev-o-proximo-jogo-do-estudio-de-crimson-desert-chega-em-2028/"
-   }
-  ],
-  "cartas": [],
-  "imagem": {
-   "url": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/dokev-pearl-abyss-estreia-2028.jpg",
-   "credito": "Adrenaline",
-   "link": "https://www.adrenaline.com.br/games/dokev-o-proximo-jogo-do-estudio-de-crimson-desert-chega-em-2028/"
-  },
-  "titulo_fonte": "DokeV, o próximo jogo do estúdio de Crimson Desert, chega em 2028",
-  "conferida_por": 1,
-  "ia": "groq"
- },
- {
-  "id": "monster-jam-mania-chega-ao-switch-em-18-de-fevereiro-de-2027-b53a6997",
-  "editoria": "brasil",
-  "titulo": "Monster Jam Mania chega ao Switch em 18 de fevereiro de 2027",
-  "linha_fina": "Milestone revelou o novo título com 65 caminhões licenciados, modos variados e co‑op local para quatro jogadores, lançando em 18/02/2027.",
-  "corpo": [
-   "A Milestone confirmou oficialmente o próximo jogo da franquia Monster Jam, intitulado Monster Jam Mania. O título chega ao Nintendo Switch e ao recém‑anunciado Switch 2, com data de lançamento marcada para 18 de fevereiro de 2027, conforme divulgado pelos canais da desenvolvedora.",
-   "O jogo traz 65 veículos licenciados da categoria Monster Jam, cada um com poderes especiais. Entre as novidades, os jogadores poderão explorar uma ilha dedicada, participar de diversas modalidades de corrida e aproveitar o multiplayer multiplataforma, além de cooperação local para até quatro participantes na mesma tela.",
-   "Monster Jam Mania será o primeiro videogame oficial da série e promete combinar a adrenalina das pistas reais com mecânicas de ação e estratégia. A expectativa é que o título esteja disponível nas lojas digitais da Nintendo e, possivelmente, em formato físico, embora detalhes sobre preço ou versões em português ainda não tenham sido divulgados."
-  ],
-  "tipo": "anuncio",
-  "tags": [
-   "Monster Jam",
-   "Nintendo Switch",
-   "Milestone",
-   "racing"
-  ],
-  "publicado_em": "2026-12-16T14:48:19+00:00",
-  "fontes": [
-   {
-    "nome": "Arkade",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWEYwZ2tac19ONGRUTnM1QVZjQnZuSG5LcWJCZnVWclpzRGw2dGZ6TlF3YVpIUzhBVVpISUVfcmEtbGhyQ1doaWlaXzRha1RaaEVzYWtqNVVUTmk3eVRaVUoxRXFYdUF5dHpINVJtaFk2TG1jNmxCNTNxTXJFbDBZVGI1dkRHX0gxX2Y3a08zYV95c055S3V4U0dnX1M0QXprMEVCMXlIajVoUk8xdFFOQnh3?oc=5"
-   },
-   {
-    "nome": "Nintendo Blast",
-    "link": "https://www.nintendoblast.com.br/2026/12/monster-jam-mania-sera-lancado-para-nintendo-switch-e-switch-2-em-18-de-fevereiro.html"
-   }
-  ],
-  "cartas": [],
-  "imagem": {
-   "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj8GbaBaRQ-NPp74t7p5iZnP343Bczuo9nsdto-ZDIurAihBMh6iBI5P_sy3M2pbT7WtTIXe0C-fI1l9yzTk4WidmQL2oscLVPdSJU0DeFLBsx9OC4ee3TuilEsxDwzG7eeS0FysBo9ldRLM0DAc9Y1gpBx_rO16yWv4JBpiVGheTA4JZVZg6w9LAZgMI5i/s1600/image.png",
-   "credito": "Nintendo Blast",
-   "link": "https://www.nintendoblast.com.br/2026/12/monster-jam-mania-sera-lancado-para-nintendo-switch-e-switch-2-em-18-de-fevereiro.html"
-  },
-  "titulo_fonte": "Monster Jam Mania chega em fevereiro de 2027 como o novo videogame oficial do Monster Jam",
-  "conferida_por": 2,
-  "ia": "groq"
- },
- {
-  "id": "ea-anuncia-fusao-com-savvy-games-group-e-formara-a-savvy-entertainment-df6118f9",
-  "editoria": "mundo",
-  "titulo": "EA anuncia fusão com Savvy Games Group e formará a Savvy Entertainment",
-  "linha_fina": "A nova empresa será comandada por Andrew Wilson, atual chefe da EA.",
-  "corpo": [
-   "A Electronic Arts vai se fundir com a Savvy Games Group, da Arábia Saudita, para criar uma nova companhia batizada de Savvy Entertainment. A liderança do novo grupo ficará a cargo de Andrew Wilson, atual executivo principal da EA. A movimentação dá sequência ao processo em que o Fundo de Investimento Público (PIF) adquiriu 93% de participação na distribuidora norte-americana por meio de uma aquisição de US$ 55 bilhões, que contou também com investidores minoritários como Silver Lake e Affinity Partners.",
-   "A reestruturação ainda depende da aprovação de órgãos reguladores, mas visa alinhar a responsável por franquias de esportes a outras subsidiárias do setor de games, como a Scopely, desenvolvedora de Monopoly Go. O anúncio oficial confirma rumores sobre a fusão que circulavam recentemente no mercado."
-  ],
-  "tipo": "noticia",
-  "tags": [
-   "EA",
-   "Savvy Games Group",
-   "Negócios",
-   "Indústria"
-  ],
-  "publicado_em": "2026-12-16T14:54:14+00:00",
-  "fontes": [
-   {
-    "nome": "Deadline",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMmFRZjZVNnpXNWgtVVh3a2xDUmlnRWU3ZS11eEFTTi1rSnBKUjR6aG5WYUwyd3pXUERUZ29QZ0FZUVlqbDl4dW1kMm9LS18ySjByVTI2MmYyaHh0UEc3NERBeEo3Tm0xbkhNNFlrWE04WjNGekhxejVVeF9uamZEUWJ0MDlNZ29vVGdac0pTc0FUc2pJ?oc=5"
-   },
-   {
-    "nome": "Push Square",
-    "link": "https://www.pushsquare.com/news/2026/12/ea-to-merge-with-saudi-arabias-savvy-games-group"
-   }
-  ],
-  "cartas": [],
-  "imagem": null,
-  "titulo_fonte": "Electronic Arts Merging With Saudi Arabia’s Savvy Games",
-  "conferida_por": 2,
-  "ia": "gemini"
- },
- {
-  "id": "magic-the-gathering-anuncia-novas-colecoes-secret-lair-em-parceria-com-b9d1a2f3",
-  "editoria": "cards",
-  "titulo": "Magic: The Gathering anuncia novas coleções Secret Lair em parceria com a Marvel",
-  "linha_fina": "Linha especial 'Doomsdrop' traz estampas temáticas com o vilão Doutor Destino e outros personagens.",
-  "corpo": [
-   "A Wizards of the Coast anunciou o lançamento de três novas coleções da linha Secret Lair de Magic: The Gathering em colaboração com a Marvel. A série de lançamentos, batizada de \"Doomsdrop\", coloca o vilão Doutor Destino em destaque nas artes e no tema das cartas.",
-   "As coleções Secret Lair são edições limitadas do famoso card game que trazem ilustrações alternativas e reimpressões especiais voltadas para colecionadores e jogadores. Mais detalhes sobre o conteúdo exato de cada um dos três pacotes temáticos da Marvel serão revelados pela fabricante."
-  ],
-  "tipo": "anuncio",
-  "tags": [
-   "Magic: The Gathering",
-   "MTG",
-   "Secret Lair",
-   "Marvel",
-   "Wizards of the Coast"
-  ],
-  "publicado_em": "2026-12-16T14:55:26+00:00",
-  "fontes": [
-   {
-    "nome": "Critical Hits",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQl9jcGlHMldRYjczQzZ6UlQwRmU4NWdWdEExaWs5cHFDSDk1Z3dQcFRGM0Ytam5TdUx3dmlrNldFaGxmN2IxeGZrejdCaU04RmpBdzlEaEwzbk5oNHdDUEZPZ0RyYTlnSXpMNDYydEY1b2lXTE1yVG5GQTBGVFEzX1lOVjBOQjl5N21hTl9tNVRXbDV2aFdISmQ4TVpLcU9HQmc4MU5n?oc=5"
-   },
-   {
-    "nome": "Hypebeast",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZEhERDNCTkpyZWdWbW9JMjcyWWJORG5sWW5vQ19tUDlyWnRCV2d4Q0tURGdBbHFEQ19CNExmRElqdmxHSVJkeDVFWXA3eklpUFJBX2FGdGszQ1U2bzlmcWplTzNjQlUwUVNBck5lSmlQZ3NkLXpYRzFhSzVlYldyWVczdHYxYjJHNUJDUVRBRVhyczduMEhHaS1CQkZPUnRsUnhOTkNnR0Q?oc=5"
-   },
-   {
-    "nome": "Thunder Wave",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQlBTdEFjekoxZzRUeXg5TUZMZUNGWFMzU0NERFA5dnZsLVRTbTFBb0Z6NTE4WExmLU92czNNSktkTUtWWXd1enl5d3dTaUdpeTkxWC04b3IxbVdpRUpMdkN3ZHRHWDg2TFpBZmFSTVpjQ1VKYjZGZDNmNzBLVnhmTnh4VkxETVN0eUZ0aHctV0JDc2Vx?oc=5"
-   }
-  ],
-  "cartas": [],
-  "imagem": {
-   "url": "https://scg-static.starcitygames.com/articles/2026/12/c9574650-g7y6d2uyktcb-733x1024.webp",
-   "credito": "Star City Games",
-   "link": "https://articles.starcitygames.com/magic-the-gathering/magic-reveals-full-contents-of-secret-lair-doomsdrop/"
-  },
-  "titulo_fonte": "Magic: The Gathering anuncia três coleções Secret Lair da Marvel",
-  "conferida_por": 3,
-  "ia": "gemini",
-  "oculta": true
- },
- {
-  "id": "classico-dos-arcades-ridge-racer-2-chega-ao-arcade-archives-em-17-de-d-d3c74840",
-  "editoria": "brasil",
-  "titulo": "Clássico dos arcades, Ridge Racer 2 chega ao Arcade Archives em 17 de dezembro",
-  "linha_fina": "Jogo de corrida de 1994 da Namco ganha relançamento com novos recursos e suporte a telas divididas.",
-  "corpo": [
-   "A Hamster Corporation confirmou a chegada de Ridge Racer 2 à linha Arcade Archives a partir de 17 de dezembro. O clássico de corrida da Namco, lançado originalmete para os fliperamas em 1994, estará disponível para PlayStation 4, PlayStation 5, Xbox Series X|S, PC e Nintendo Switch — com listagem oficial variando entre 17 e 18 de dezembro para as plataformas da Nintendo, incluindo o Switch 2.",
-   "A versão Arcade Archives 2, voltada para os consoles mais recentes (PS5, Xbox Series, Switch 2 e PC), traz novidades como multiplayer local em tela dividida para até quatro jogadores, modo Time Attack e suporte a taxas de atualização variáveis (VRR). Já as edições para a geração anterior e Switch contarão com recursos tradicionais da linha, incluindo salvamento a qualquer momento, opção de retroceder a jogabilidade, ajustes de controle e placares online nos modos Hi Score e Caravan.",
-   "No mercado norte-americano, os preços foram definidos em US$ 14,99 para a versão Arcade Archives padrão e US$ 16,99 para a Arcade Archives 2, com opção de upgrade por US$ 2,99 para quem adquirir a edição anterior na mesma plataforma. Os valores oficiais para o mercado brasileiro ainda não foram anunciados."
-  ],
-  "tipo": "lancamento",
-  "tags": [
-   "Ridge Racer 2",
-   "Arcade Archives",
-   "Namco",
-   "Nintendo Switch",
-   "PlayStation"
-  ],
-  "publicado_em": "2026-12-16T14:55:47+00:00",
-  "fontes": [
-   {
-    "nome": "Nintendo Blast",
-    "link": "https://www.nintendoblast.com.br/2026/12/ridge-racer-2-lancado-17-dezembro-arcade-archives.html"
-   },
-   {
-    "nome": "GameVicio",
-    "link": "https://www.gamevicio.com/noticias/2026/12/ridge-racer-2-arcade-archives-switch/"
-   }
-  ],
-  "cartas": [],
-  "imagem": {
-   "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEien0qI3g3L4jZiXIQvRLGD_nPaz57THYw20mG_Tm-D7aOCPT9WGj3hFn8cTv8SnRZRt2tpsqcokkj5c1FVud4GItqOK2ycHjCZ_eRL0aU-0Blecr2CAAwy0p2OS0BK8CkpJwtRubXau5MWdgtqSI6tjYFMTqE3i34ITVBqnZfkdXO9Lqf6WP6gSQhiTVc/s1600/Ridge-Racer-2-AA.jpg",
-   "credito": "Nintendo Blast",
-   "link": "https://www.nintendoblast.com.br/2026/12/ridge-racer-2-lancado-17-dezembro-arcade-archives.html"
-  },
-  "titulo_fonte": "Ridge Racer 2 será lançado em 17 de dezembro pela série Arcade Archives",
-  "conferida_por": 2,
-  "ia": "gemini"
- },
- {
-  "id": "pragmata-ultrapassa-3-milhoes-de-copias-vendidas-no-mundo-todo-0bcd317e",
-  "editoria": "mundo",
-  "titulo": "Pragmata ultrapassa 3 milhões de cópias vendidas no mundo todo",
-  "linha_fina": "Capcom celebra o sucesso da sua nova franquia com ilustração especial do diretor.",
-  "corpo": [
-   "Lançado em abril de 2026, Pragmata alcançou a marca de mais de três milhões de cópias vendidas em todo o mundo. A confirmação veio diretamente da Capcom através de um comunicado nas redes sociais, no qual a produtora agradeceu ao público pelo apoio ao novo projeto.",
-   "Para celebrar o feito, a empresa disponibilizou uma arte especial criada pelo diretor Cho Yonghee, acompanhada por uma fala da personagem Diana celebrando o carinho recebido pelos jogadores. A marca reforça o desempenho positivo da Capcom no ano, que também contou com outros lançamentos de destaque como Onimusha: Way of the Sword, Resident Evil Requiem e Monster Hunter Stories 3."
-  ],
-  "tipo": "noticia",
-  "tags": [
-   "Pragmata",
-   "Capcom",
-   "Vendas",
-   "Games"
-  ],
-  "publicado_em": "2026-12-16T14:58:30+00:00",
-  "fontes": [
-   {
-    "nome": "Push Square",
-    "link": "https://www.pushsquare.com/news/2026/12/ps5-fan-favourite-pragmata-reaches-another-sales-milestone"
-   },
-   {
-    "nome": "Nintendo Life",
-    "link": "https://www.nintendolife.com/news/2026/12/pragmata-has-just-hit-another-sales-milestone"
-   }
-  ],
-  "cartas": [],
-  "imagem": {
-   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/9699288b90d0aad320e998f107b59edd27e9ea61/ss_9699288b90d0aad320e998f107b59edd27e9ea61.1920x1080.jpg",
-   "credito": "Divulgação via Steam",
-   "link": "https://store.steampowered.com/app/3357650/"
-  },
-  "titulo_fonte": "PS5 Fan Favourite Pragmata Reaches Another Sales Milestone",
-  "conferida_por": 2,
-  "ia": "gemini"
  }
 ]
